@@ -384,9 +384,9 @@ def sh_dive(t):     # into Jess's phone speaker (the top of the phone, in front 
     start = YOU_STAND + Vector((0.55, -1.15, 1.48)); spk = p + up * 0.068
     end = spk + n * 0.012
     return cam_of(start.lerp(end, u), (head_of("YOU")).lerp(spk, min(1.0, u * 1.6)), lerp(40, 22, u), spk)
-def sh_toolate(t):  # hard cut back: wide two-shot from the road side; You lunges, Jess twirls away
-    m = (YOU_STAND + JESS_STAND) / 2
-    return cam_of(Vector((m.x + 0.1, 0.65, 1.32)), m + Vector((0, 0, 1.15)), 27, m + Vector((0, 0, 1.4)))
+def sh_toolate(t):  # hard cut back: wide two-shot from the road side; You lunges, Jess twirls away (toward the lens); slow push
+    m = (YOU_STAND + JESS_STAND) / 2; u = ease(ramp(t, T_BACK, E["L18"] + 0.3))
+    return cam_of(Vector((m.x + 0.1 + 0.1 * u, 0.65, 1.32)), m + Vector((0.05 * u, 0, 1.15 + 0.03 * u)), lerp(27, 28.5, u), m + Vector((0, 0, 1.4)))
 def sh_nosvc(t):    # tight on her screen (bars drain, No Service), then up and over the phone to her face
     p, n, up = phone_nup(JPH); hJ = head_of("JESS"); u = ramp(t, E["L18"] + 1.25, S["L19"] + 0.25)
     near = p + n * 0.17 + up * 0.02
@@ -555,7 +555,7 @@ def set_frame(t, cam_loc=None):
     spin = ramp(t, S["L12"] - 0.15, S["L12"] + 0.35)
     locY = wy.lerp(YOU_STAND, stopped); hY_ = lerp(-90, H_YOU, spin)
     twirl = ramp(t, T_TWIRL, T_TWIRL + 0.6) * (1 - ramp(t, E["L18"] - 0.2, E["L18"] + 0.4))
-    locJ = wj.lerp(JESS_STAND, stopped); hJ_ = lerp(-90, H_JESS, ramp(t, T_STOP, T_STOP + 0.7)) - 140 * twirl
+    locJ = wj.lerp(JESS_STAND, stopped); hJ_ = lerp(-90, H_JESS, ramp(t, T_STOP, T_STOP + 0.7)) + 75 * twirl   # turns her phone shoulder away from You, face to the lens
     if t < T_STOP + 0.1:
         drive(Y, "YOU", locY, hY_, "f_walk_stroll_01", t * VSPD / 0.85); drive(J, "JESS", locJ, hJ_, "f_walk_stroll_01", t * VSPD / 0.85 + 0.45)
     else:
