@@ -368,11 +368,11 @@ def sh_text(t):     # over her right shoulder onto the code text; slow push-in
     return cam_of(eye.lerp(p + (eye - p) * 0.7, u), p, 34, p)
 def sh_charmed(t):  # Jess close, walking, reading off the phone in front of her face
     hJ = head_of("JESS"); u = ramp(t, S["L06"] + 1.0, S["L09"])
-    return cam_of(hJ + Vector((-1.0 + 0.15 * u, -0.3, -0.22)), hJ + Vector((0, 0, -0.14)), 42, hJ)
+    return cam_of(hJ + Vector((-1.0 + 0.15 * u, -0.3, -0.22)), hJ + Vector((0, 0, -0.045)), 42, hJ)   # eyes ~40%: clear of the code boxes
 def sh_tell(t):     # medium on Jess juggling her bags; snap push-in on the phone when the voice pushes back
     hJ = head_of("JESS"); p = JPH.matrix_world.translation
     snap = ramp(t, T_TELL - 0.02, T_TELL + 0.22) * (1 - ramp(t, S["L11"] - 0.1, S["L11"] + 0.3))
-    tgt = (hJ + Vector((0, 0, -0.2))).lerp(p.lerp(hJ, 0.4), snap)
+    tgt = (hJ + Vector((0, 0, -0.2))).lerp(p.lerp(hJ, 0.75), snap)   # her eyes stay below the code boxes
     return cam_of(hJ + Vector((-1.35, -0.5, -0.22)), tgt, lerp(36, 62, snap), tgt)
 def sh_clock(t):    # whip round to You: she has stopped dead; on "Oi, camera" she glares straight down the lens
     hY = head_of("YOU"); u = ramp(t, S["L12"] - 0.05, S["L12"] + 0.3)
