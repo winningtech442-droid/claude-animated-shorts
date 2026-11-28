@@ -223,9 +223,10 @@ const alfRich: Shot = {
 };
 const matePoint: Shot = {
   id: 'mate-point', t0: C5_T1, t1: C6_T1, sw: 1, overlay: RAIN,
-  cam: [[0, cam([0.75, 2.05, 2.15], [0.4, 1.45, -2.0], 46)], [C6_T1 - C5_T1, cam([0.7, 2.1, 1.85], [0.45, 2.3, -16], 38), 'io']],
+  // Mate, three-quarters to camera, swings his arm out across the car park (to frame right): "them".
+  cam: [[0, cam([-0.35, 1.62, 2.75], [0.6, 1.5, 0.4], 42)], [C6_T1 - C5_T1, cam([-0.2, 1.62, 2.45], [0.6, 1.52, 0.4], 42), 'io']],
   set: () => <CarBoot>{bootProps}</CarBoot>,
-  cast: [{ who: 'mate', seed: 2.2, keys: [[0, { x: 0.45, z: 0.5, ry: PI - 0.1, face: 'thinking', shR: [100, 6], elR: 6, handR: 'point', shL: [10, 10], elL: 20 }]] }],
+  cast: [{ who: 'mate', seed: 2.2, keys: [[0, { x: 0.45, z: 0.5, ry: 0.35, face: 'thinking', shR: [40, 10], elR: 40, shL: [10, 10], elL: 20, headTurn: 0 }], [0.25, { shR: [95, 6], elR: 0, handR: 'point', face: 'shock', headTurn: 40 }, 'back']] }],
 };
 
 // ================= the twist: the back office. The grade flickers to the real world; the Owner and the receipt ======

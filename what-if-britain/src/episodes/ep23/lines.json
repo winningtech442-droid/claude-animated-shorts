@@ -4,286 +4,311 @@
   "speaker": "narrator",
   "text": "If you split a hundred-dollar jacket into four payments, you might think nobody's making money, because there's no interest, but you might be surprised to know that\u2013",
   "start": 0.0,
-  "end": 7.107,
+  "end": 8.208,
   "exaggeration": 0.5,
   "cfg": 0.5,
   "fx": {
    "cut": "that@0.55",
    "tempo": "1.08"
   },
-  "placeholder": true
+  "file": "voice/01_narrator.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 2,
   "speaker": "mate",
   "text": "...You said *split* it.",
-  "start": 8.307,
-  "end": 9.485,
+  "start": 9.408,
+  "end": 10.648,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/02_mate.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 3,
   "speaker": "producer",
   "text": "Did he just *rip* the jacket?",
-  "start": 9.985,
-  "end": 11.689,
+  "start": 11.148,
+  "end": 12.548,
   "exaggeration": 0.8,
   "cfg": 0.3,
   "fx": {
    "talkback": true
   },
-  "placeholder": true
+  "file": "voice/03_producer.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 4,
   "speaker": "narrator",
   "text": "Split the *payments*! Not the jacket!",
-  "start": 11.939,
-  "end": 13.886,
+  "start": 12.798,
+  "end": 14.846,
   "exaggeration": 0.8,
   "cfg": 0.3,
   "fx": {},
-  "placeholder": true
+  "file": "voice/04_narrator.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 5,
   "speaker": "producer",
   "text": "B***** hell. He's *switching*!",
-  "start": 14.186,
-  "end": 15.787,
+  "start": 15.146,
+  "end": 16.356,
   "exaggeration": 0.9,
   "cfg": 0.3,
   "fx": {
    "talkback": true,
    "bleep": "Bloody"
   },
-  "placeholder": true
+  "file": "voice/05_producer.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 6,
   "speaker": "alfie",
   "text": "Where's the *cash* drawer?",
-  "start": 16.987,
-  "end": 18.301,
+  "start": 17.556,
+  "end": 19.071,
   "exaggeration": 0.7,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/06_alfie.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 7,
   "speaker": "mate",
   "text": "Why's everyone carrying a *sofa*?",
-  "start": 18.801,
-  "end": 20.447,
+  "start": 19.571,
+  "end": 21.651,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/07_mate.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 8,
   "speaker": "narrator",
   "text": "And what if Britain's tills only took pay *later*?",
-  "start": 23.047,
-  "end": 25.498,
+  "start": 24.251,
+  "end": 27.121,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/08_narrator.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 9,
   "speaker": "mate",
   "text": "It's all *free*!",
-  "start": 27.398,
-  "end": 28.299,
+  "start": 29.021,
+  "end": 30.121,
   "exaggeration": 0.8,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/09_mate.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 10,
   "speaker": "alfie",
   "text": "It's not free. It's *later*!",
-  "start": 28.499,
-  "end": 30.159,
+  "start": 30.321,
+  "end": 32.39,
   "exaggeration": 0.7,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/10_alfie.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 11,
   "speaker": "alfie",
   "text": "How many payments *is* that?",
-  "start": 31.559,
-  "end": 33.095,
+  "start": 33.79,
+  "end": 35.518,
   "exaggeration": 0.7,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/11_alfie.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 12,
   "speaker": "mate",
   "text": "Twelve things, times four... *forty-eight*?",
-  "start": 33.395,
-  "end": 35.744,
+  "start": 35.818,
+  "end": 38.098,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/12_mate.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 13,
   "speaker": "rep",
   "text": "And you missed *one*.",
-  "start": 36.144,
-  "end": 37.349,
+  "start": 38.498,
+  "end": 39.348,
   "exaggeration": 0.7,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/13_rep.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 14,
   "speaker": "mate",
   "text": "A *late* fee?",
-  "start": 37.649,
-  "end": 38.496,
+  "start": 39.648,
+  "end": 40.715,
   "exaggeration": 0.8,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/14_mate.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 15,
   "speaker": "nan",
   "text": "In my day, we called this the *never-never*.",
-  "start": 39.696,
-  "end": 42.12,
+  "start": 41.915,
+  "end": 44.375,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/15_nan.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 16,
   "speaker": "alfie",
   "text": "The *never-what*?",
-  "start": 42.32,
-  "end": 43.108,
+  "start": 44.575,
+  "end": 45.59,
   "exaggeration": 0.7,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/16_alfie.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 17,
   "speaker": "nan",
   "text": "You *never* finish paying.",
-  "start": 43.308,
-  "end": 44.649,
+  "start": 45.79,
+  "end": 47.62,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/17_nan.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 18,
   "speaker": "alfie",
   "text": "Then who's getting *rich*?",
-  "start": 44.949,
-  "end": 46.263,
+  "start": 47.92,
+  "end": 49.48,
   "exaggeration": 0.8,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/18_alfie.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 19,
   "speaker": "owner",
   "text": "...that the *shop* pays them.",
-  "start": 47.663,
-  "end": 49.145,
+  "start": 50.88,
+  "end": 52.46,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/19_owner.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 20,
   "speaker": "alfie",
   "text": "You pay *eight* dollars?",
-  "start": 49.945,
-  "end": 51.232,
+  "start": 53.26,
+  "end": 54.926,
   "exaggeration": 0.8,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/20_alfie.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 21,
   "speaker": "owner",
   "text": "Up to eight, *every* hundred.",
-  "start": 51.432,
-  "end": 53.053,
+  "start": 55.126,
+  "end": 56.966,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/21_owner.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 22,
   "speaker": "mate",
   "text": "So why *offer* it?",
-  "start": 53.353,
-  "end": 54.477,
+  "start": 57.266,
+  "end": 58.586,
   "exaggeration": 0.7,
   "cfg": 0.4,
   "fx": {},
-  "placeholder": true
+  "file": "voice/22_mate.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 23,
   "speaker": "owner",
   "text": "Because you buy *more*.",
-  "start": 54.777,
-  "end": 56.036,
+  "start": 58.886,
+  "end": 60.256,
   "exaggeration": 0.6,
   "cfg": 0.5,
   "fx": {},
-  "placeholder": true
+  "file": "voice/23_owner.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 24,
   "speaker": "producer",
   "text": "Don't let him *scan* it!",
-  "start": 57.036,
-  "end": 58.436,
+  "start": 61.256,
+  "end": 62.246,
   "exaggeration": 1.1,
   "cfg": 0.3,
   "fx": {
    "talkback": true
   },
-  "placeholder": true
+  "file": "voice/24_producer.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  },
  {
   "i": 25,
   "speaker": "rep",
   "text": "This pin's still on the never-never... your *grandad* owes three paym\u2013",
-  "start": 58.586,
-  "end": 62.254,
+  "start": 62.396,
+  "end": 64.478,
   "exaggeration": 1.2,
   "cfg": 0.3,
   "fx": {
    "cut": "payments@0.45"
   },
-  "placeholder": true
+  "file": "voice/25_rep.wav",
+  "placeholder": "kokoro scratch (huggingface.co blocked); tools/cast_voice.py with Chatterbox replaces this"
  }
 ]
