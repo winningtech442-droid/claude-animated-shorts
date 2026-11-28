@@ -406,7 +406,7 @@ def orbit(t, t0, t1, a0, a1, r=2.0, z=1.42, lens=30):
 def sh_hand(t): return orbit(t, S["L23"], S["L24"], -25, -5)
 def sh_site(t):     # insert: You's phone in Jess's hands, the network's fraud page, her thumb taps "Call fraud team"
     p, n, up = phone_nup(NEW); return cam_of(p + n * 0.2 + up * 0.02, p, 30, p)
-def sh_fixcall(t): return orbit(t, E["L24"] + 0.1, T_DEADINS, -5, 25, 1.9)
+def sh_fixcall(t): return orbit(t, T_EAR2 - 0.3, T_DEADINS, -5, 25, 1.9)
 def sh_ring(t):     # insert over her shoulder: bars back, 'Your Bank?' rings
     p, n, up = phone_nup(JPH); hJ = head_of("JESS")
     eye = hJ + (p - hJ) * 0.25 + Vector((0.1, 0.1, 0.1)); return cam_of(eye, p, 34, p)
@@ -439,7 +439,7 @@ SHOTS = [("open", -1, S["L02"] + 0.4, sh_open), ("walk", S["L02"] + 0.4, S["L04"
          ("clock", S["L12"], DIVE, sh_clock), ("dive", DIVE, T_DEN, sh_dive), ("den", T_DEN, T_BACK, sh_den),
          ("toolate", T_BACK, E["L18"] + 0.3, sh_toolate), ("nosvc", E["L18"] + 0.3, T_SIMINS, sh_nosvc), ("simins", T_SIMINS, T_REVEAL, sh_simins),
          ("reveal", T_REVEAL, S["L22"], sh_reveal), ("shriek", S["L22"], S["L23"], sh_shriek), ("hand", S["L23"], S["L24"], sh_hand),
-         ("site", S["L24"], E["L24"] + 0.1, sh_site), ("fixcall", E["L24"] + 0.1, T_DEADINS, sh_fixcall), ("deadins", T_DEADINS, T_BARS, sh_deadins),
+         ("site", S["L24"], T_EAR2 - 0.3, sh_site), ("fixcall", T_EAR2 - 0.3, T_DEADINS, sh_fixcall), ("deadins", T_DEADINS, T_BARS, sh_deadins),
          ("ring", T_BARS, T_ANSWER, sh_ring), ("payoff", T_ANSWER, S["L30"], sh_payoff), ("horror", S["L30"], S["L31"], sh_horror),
          ("smug", S["L31"], T_END + 5, sh_smug)]
 def shot_at(t):
@@ -637,7 +637,9 @@ def set_frame(t, cam_loc=None):
         elif t < T_GIVE1:
             meet = (chY + chJ) / 2 + Vector((0, 0, -0.08)); hand_to(J, "R", bone_world(J["arm"], "Bip01 R Hand").lerp(meet, ramp(t, T_GIVE0, T_GIVE1)), (0, 0, -0.5))
         elif t < T_RETURN:
-            if t < T_EAR2 - 0.3: hold(J, "R", NEW, chJ + FJ * 0.32 + RJ * 0.05 + Vector((0, 0, 0.1)), hJn + Vector((0, 0, 0.03)))
+            rp_ = chJ + FJ * 0.32 + RJ * 0.05 + Vector((0, 0, 0.1)); ke = ramp(t, T_EAR2 - 0.3, T_EAR2)   # reads it, then lifts it to her ear
+            if ke <= 0: hold(J, "R", NEW, rp_, hJn + Vector((0, 0, 0.03)))
+            elif ke < 1: ear = at_ear(J, "R", NEW); hold(J, "R", NEW, rp_.lerp(ear, ke), hJn + Vector((0, 0, 0.03)))
             else: at_ear(J, "R", NEW)
         else:
             hip = chJ + RJ * 0.2 + FJ * 0.02 + Vector((0, 0, -0.38)); hand_to(J, "R", hip, (0, 0, -0.4))
@@ -720,7 +722,9 @@ def render_frame(f, path):
     sc.render.filepath = os.path.abspath(path)
     if os.environ.get("DBG") == "2":
         print("DBG", f, shot, tuple(round(v, 3) for v in cam.location), "dYOU", round((cam.location - head_of("YOU")).length, 3),
-              "dJESS", round((cam.location - head_of("JESS")).length, 3), "dHOOD", round((cam.location - head_of("HOOD")).length, 3), flush=True); return
+              "dJESS", round((cam.location - head_of("JESS")).length, 3), "dHOOD", round((cam.location - head_of("HOOD")).length, 3),
+              "dEXTRA", round(min((cam.location - bone_world(c["arm"], b_)).length for c in EXTRAS + [RIDER] for b_ in ("Bip01 Head", "Bip01 Spine2", "Bip01 Pelvis")), 3),
+              "dBODY", round(min((cam.location - bone_world(C[w]["arm"], b_)).length for w in ("YOU", "JESS") for b_ in ("Bip01 Spine2", "Bip01 Pelvis", "Bip01 L Hand", "Bip01 R Hand", "Bip01 L Forearm", "Bip01 R Forearm")), 3), flush=True); return
     t0 = time.time(); bpy.ops.render.render(write_still=True); print(f"rendered {path} shot={shot} t={t:.2f} {time.time() - t0:.1f}s", flush=True)
 
 F_END = int(math.ceil(T_END * FPS))
