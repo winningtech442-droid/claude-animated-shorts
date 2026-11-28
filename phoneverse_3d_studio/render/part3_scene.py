@@ -434,8 +434,8 @@ def sh_simins(t):   # den insert: his phone lights up with Jess's number; the la
 def sh_deadins(t):  # den insert: his phone dies; he shakes it
     p = HPH.matrix_world.translation; return cam_of(p + Vector((0.35, 0.5, 0.12)), p, 34, p)
 
-SHOTS = [("open", -1, S["L02"] + 0.4, sh_open), ("walk", S["L02"] + 0.4, S["L04"], sh_walk), ("callside", S["L04"], T_TEXT, sh_callside),
-         ("text", T_TEXT, S["L06"] + 1.0, sh_text), ("charmed", S["L06"] + 1.0, S["L09"], sh_charmed), ("tell", S["L09"], S["L12"], sh_tell),
+SHOTS = [("open", -1, S["L02"] + 0.4, sh_open), ("walk", S["L02"] + 0.4, S["L04"], sh_walk), ("callside", S["L04"], T_TEXT + 0.1, sh_callside),
+         ("text", T_TEXT + 0.1, S["L06"] + 1.0, sh_text), ("charmed", S["L06"] + 1.0, S["L09"], sh_charmed), ("tell", S["L09"], S["L12"], sh_tell),
          ("clock", S["L12"], DIVE, sh_clock), ("dive", DIVE, T_DEN, sh_dive), ("den", T_DEN, T_BACK, sh_den),
          ("toolate", T_BACK, E["L18"] + 0.3, sh_toolate), ("nosvc", E["L18"] + 0.3, T_SIMINS, sh_nosvc), ("simins", T_SIMINS, T_REVEAL, sh_simins),
          ("reveal", T_REVEAL, S["L22"], sh_reveal), ("shriek", S["L22"], S["L23"], sh_shriek), ("hand", S["L23"], S["L24"], sh_hand),
@@ -705,6 +705,8 @@ def set_cam(t):
     cam.data.lens = lens; cam.data.dof.focus_distance = max(0.03, (foc - p).length)
     cam.data.dof.aperture_fstop = (8.0 if k < 1.0 else 5.6) if name in CLOSE else 2.8
     fill_d.energy = 3 if name in DEN_SHOTS else (6 if name in CLOSE else 90)
+    fill_d.color = (0.92, 0.95, 1.0) if name == "text" else (1.0, 0.9, 0.82)
+    if name == "text": fill_d.energy = 60     # her hand under the phone reads as her own skin tone
     if name == "nosvc": fill_d.energy = lerp(6, 90, ramp(t, E["L18"] + 1.25, S["L19"] + 0.25))   # her face gets the full key
     return name
 
