@@ -4,7 +4,7 @@
 # (after 2), the pin fires (after 5), the shoppers with sofas (after 7), the title card (after 8), the trolley on Alfie's
 # foot (after 10), the LATE FEE sticker (after 14), Mate points at the store (after 18), the receipt (after 19).
 # BAIT: the polished explainer, quick and bright; it keeps going up so the cut lands mid-thought (the rip).
-narrator|0.5|0.5|1.2|If you split a hundred-dollar jacket into four payments, you might think nobody's making money, because there's no interest, but you might be surprised to know that the shop|cut=that@0.55,tempo=1.08
+narrator|0.5|0.5|1.2|If you split a hundred-dollar jacket into four payments, you might think nobody's making money, because there's no interest, but you might be surprised to know that the shop|cut=that@0.55,tempo=1.21
 # REDIRECTION: sheepish, holding a quarter of a jacket.
 mate|0.6|0.5|0.5|...You said *split* it.
 # REVEAL: the Booth. The producer is off-mic, on talkback.
