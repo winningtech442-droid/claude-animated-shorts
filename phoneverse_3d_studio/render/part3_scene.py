@@ -412,12 +412,12 @@ def sh_ring(t):     # insert over her shoulder: bars back, 'Your Bank?' rings
     eye = hJ + (p - hJ) * 0.25 + Vector((0.1, 0.1, 0.1)); return cam_of(eye, p, 34, p)
 def sh_payoff(t):   # slow push-in on Jess as she answers, then hangs up on the 'bank'
     hJ = head_of("JESS"); u = ramp(t, T_ANSWER, S["L30"])
-    return cam_of(hJ + Vector((-0.6, -0.85 + 0.2 * u, -0.08)), hJ + Vector((0, 0, -0.08)), lerp(40, 48, u), hJ)
+    return cam_of(hJ + Vector((-0.6, -0.85 + 0.2 * u, -0.08)), hJ + Vector((0, 0, -0.02)), lerp(40, 48, u), hJ)
 def sh_horror(t):   # reverse on You: horrified
-    hY = head_of("YOU"); return cam_of(hY + Vector((0.6, -0.75, -0.1)), hY + Vector((0.02, 0, -0.08)), 44, hY)
+    hY = head_of("YOU"); return cam_of(hY + Vector((0.6, -0.75, -0.1)), hY + Vector((0.02, 0, -0.02)), 44, hY)
 def sh_smug(t):     # Jess, smug for the first time in the series. Hard cut.
     hJ = head_of("JESS"); u = ramp(t, S["L31"], T_END)
-    return cam_of(hJ + Vector((-0.62, -0.72 + 0.12 * u, -0.06)), hJ + Vector((0, 0, -0.06)), lerp(46, 52, u), hJ)
+    return cam_of(hJ + Vector((-0.62, -0.72 + 0.12 * u, -0.06)), hJ + Vector((0, 0, 0.0)), lerp(46, 52, u), hJ)   # faces ~35%: clear of the app bar
 # ---------------------------------------------------------------- den shots
 def hs_frame():
     return HS.matrix_world
