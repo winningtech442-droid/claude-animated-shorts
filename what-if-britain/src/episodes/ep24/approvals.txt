@@ -1,2 +1,4 @@
 # EP24 Out of Gas: approvals (STUDIO-RULES section 0)
 2026-11-28 script: APPROVED by the user as written (SCRIPT.md of 28 Nov), including the Grandad's-meter-key cliffhanger. Storage figure to be re-read on the National Gas portal before voicing.
+2026-11-28 guest voice: the Storekeeper APPROVED by the user (voices/storekeeper.wav, settings in voices/cast.json).
+2026-11-28 fact update after approval: storage line changed to 'Under a quarter full. Last year, forty percent.' (23 % on 28 Nov). Told the user.

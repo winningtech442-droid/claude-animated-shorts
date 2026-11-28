@@ -1,0 +1,380 @@
+[
+{
+"text": "If",
+"start": 0.0,
+"end": 0.16,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 0.16,
+"end": 0.29,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "crammed",
+"start": 0.29,
+"end": 0.66,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "a",
+"start": 0.66,
+"end": 0.69,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "whole",
+"start": 0.69,
+"end": 0.98,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "winter's",
+"start": 0.98,
+"end": 1.4,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "*gas*",
+"start": 1.4,
+"end": 1.7,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "money",
+"start": 1.7,
+"end": 1.98,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "into",
+"start": 1.98,
+"end": 2.18,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "your",
+"start": 2.18,
+"end": 2.32,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "meter,",
+"start": 2.32,
+"end": 2.71,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 3.02,
+"end": 3.09,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "might",
+"start": 3.09,
+"end": 3.32,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "think",
+"start": 3.32,
+"end": 3.55,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "the",
+"start": 3.55,
+"end": 3.62,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "price",
+"start": 3.62,
+"end": 3.96,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "cap",
+"start": 3.96,
+"end": 4.27,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "caps",
+"start": 4.27,
+"end": 4.61,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "your",
+"start": 4.61,
+"end": 4.75,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "*bill*,",
+"start": 4.75,
+"end": 5.13,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "but",
+"start": 5.55,
+"end": 5.71,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 5.71,
+"end": 5.78,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "might",
+"start": 5.78,
+"end": 5.96,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "be",
+"start": 5.96,
+"end": 6.05,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "surprised",
+"start": 6.05,
+"end": 6.5,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "to",
+"start": 6.5,
+"end": 6.58,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "know",
+"start": 6.58,
+"end": 6.8,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "that\u2013",
+"start": 6.8,
+"end": 6.872,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "...It's",
+"start": 7.872,
+"end": 8.171,
+"speaker": "mate",
+"line": 2
+},
+{
+"text": "*full*.",
+"start": 8.171,
+"end": 8.691,
+"speaker": "mate",
+"line": 2
+},
+{
+"text": "Did",
+"start": 9.421,
+"end": 9.551,
+"speaker": "producer",
+"line": 3
+},
+{
+"text": "the",
+"start": 9.551,
+"end": 9.641,
+"speaker": "producer",
+"line": 3
+},
+{
+"text": "meter",
+"start": 9.641,
+"end": 9.981,
+"speaker": "producer",
+"line": 3
+},
+{
+"text": "just",
+"start": 9.981,
+"end": 10.322,
+"speaker": "producer",
+"line": 3
+},
+{
+"text": "*spit*?",
+"start": 10.322,
+"end": 10.881,
+"speaker": "producer",
+"line": 3
+},
+{
+"text": "Who",
+"start": 11.141,
+"end": 11.301,
+"speaker": "narrator",
+"line": 4
+},
+{
+"text": "gave",
+"start": 11.301,
+"end": 11.601,
+"speaker": "narrator",
+"line": 4
+},
+{
+"text": "him",
+"start": 11.601,
+"end": 11.711,
+"speaker": "narrator",
+"line": 4
+},
+{
+"text": "a",
+"start": 11.711,
+"end": 11.761,
+"speaker": "narrator",
+"line": 4
+},
+{
+"text": "*rolling*",
+"start": 11.761,
+"end": 12.281,
+"speaker": "narrator",
+"line": 4
+},
+{
+"text": "pin?",
+"start": 12.281,
+"end": 12.631,
+"speaker": "narrator",
+"line": 4
+},
+{
+"text": "Oh",
+"start": 12.941,
+"end": 13.221,
+"speaker": "producer",
+"line": 5
+},
+{
+"text": "b*****...",
+"start": 13.221,
+"end": 13.881,
+"speaker": "producer",
+"line": 5
+},
+{
+"text": "His",
+"start": 14.072,
+"end": 14.261,
+"speaker": "producer",
+"line": 5
+},
+{
+"text": "*pin*'s",
+"start": 14.261,
+"end": 14.582,
+"speaker": "producer",
+"line": 5
+},
+{
+"text": "going.",
+"start": 14.582,
+"end": 15.021,
+"speaker": "producer",
+"line": 5
+},
+{
+"text": "Why's",
+"start": 16.111,
+"end": 16.411,
+"speaker": "alfie",
+"line": 6
+},
+{
+"text": "it",
+"start": 16.411,
+"end": 16.521,
+"speaker": "alfie",
+"line": 6
+},
+{
+"text": "*snowing*",
+"start": 16.521,
+"end": 16.871,
+"speaker": "alfie",
+"line": 6
+},
+{
+"text": "indoors?",
+"start": 16.871,
+"end": 17.451,
+"speaker": "alfie",
+"line": 6
+},
+{
+"text": "Where's",
+"start": 18.181,
+"end": 18.451,
+"speaker": "mate",
+"line": 7
+},
+{
+"text": "the",
+"start": 18.451,
+"end": 18.541,
+"speaker": "mate",
+"line": 7
+},
+{
+"text": "*gas*",
+"start": 18.541,
+"end": 18.872,
+"speaker": "mate",
+"line": 7
+},
+{
+"text": "gone?",
+"start": 18.872,
+"end": 19.201,
+"speaker": "mate",
+"line": 7
+}
+]

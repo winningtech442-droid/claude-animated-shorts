@@ -19,7 +19,9 @@ Every fact the episode states, where it appears, and its source. Re-check anythi
    - [PreparedBritain storage explainer, updated 24 Nov 2026](https://www.preparedbritain.co.uk/guides/uk-gas-storage-days),
      reading the [National Gas data portal](https://data.nationalgas.com/) and the
      [DESNZ Statutory Security of Supply Report, Dec 2025](https://assets.publishing.service.gov.uk/media/693bddf4c72b0f8ccf33d68d/statutory-security-of-supply-report-2025.pdf).
-   - Before voicing: re-read the storage figure on the National Gas portal (it moves daily) and update the line.
+   - Re-read 28 Nov 2026 (PreparedBritain tracker, National Gas daily data): 8.0 TWh of 35.5 TWh = 23 % on gas day
+     28 Nov, against 14.1 TWh (about 40 %) on 28 Nov 2025. Script line: "Under a quarter full. Last year, forty percent."
+   - Before rendering the gauge: re-read the storage figure on the National Gas portal (it moves daily) and update the line.
 5. **Most gas arrives every day by pipe and ship**: five-year average 43 % UK North Sea, 35 % Norway pipeline,
    21 % LNG by ship, 1 % interconnectors. (Pipe tags on the quay, ~0:34; optional.)
    - DESNZ Statutory Security of Supply Report, Dec 2025 (via the PreparedBritain page above).

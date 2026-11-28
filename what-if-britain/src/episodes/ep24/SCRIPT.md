@@ -29,7 +29,7 @@ Status: script APPROVED 28 Nov 2026 · test render PENDING
 | The price cap limits unit rates and standing charges, not the total bill | Nan, in the twist (0:49) | Ofgem, 25 Nov 2026 |
 | Typical bill £1,723 → £2,166 a year from 1 Jan 2027 (+£443, +26 %) | Nan's letter in the queue (0:41) | Ofgem, 25 Nov 2026 |
 | Wholesale gas prices have roughly tripled | Price board on the quay (0:36) | Ofgem, 25 Nov 2026, note 3 |
-| GB gas storage 29 % full vs 43 % a year ago; it only ever covers a small share of winter gas | The Storekeeper (0:29) | National Gas data, 23 Nov 2026; DESNZ, Dec 2025 |
+| GB gas storage under a quarter full (23 % on 28 Nov) vs about 40 % a year ago | The Storekeeper (0:29) | National Gas data, 28 Nov 2026; DESNZ, Dec 2025 |
 
 ## Script
 Format: `SPEAKER (tone, exaggeration): line`. `SEE:` is what the viewer watches happen. `*word*` turns red in the captions.
@@ -66,10 +66,10 @@ SEE: The WHAT IF BRITAIN title card slams in.
 ### 0:27 ACTIVE LADDER
 **Beat 1 · Scene 2: windy cliff, East Yorkshire coast.** SEE: Alfie and Mate stagger through sideways sleet to a
 huge round gas tank. The Storekeeper (bloated belly, thin legs, hi-vis) pours tea from a flask on top of it. Alfie
-bangs the tank with his fist: a long, hollow BONG. The gauge on its side is nearly at the bottom: "29 %".
+bangs the tank with his fist: a long, hollow BONG. The gauge on its side is nearly at the bottom: "23 %" (re-read on render day).
 STOREKEEPER (cheerful, 0.6): You're stood on Britain's gas *store*.
 ALFIE (shouting over the wind, 0.8): Why's it *empty*?
-STOREKEEPER (0.6): Twenty-nine percent. Last year, forty-*three*.
+STOREKEEPER (0.6): Under a *quarter* full. Last year, forty percent.
 ALFIE (0.7): Then where's the rest *from*?
 STOREKEEPER (pointing out to sea, 0.6): Pipes and *ships*. Every single day.
 
@@ -101,6 +101,8 @@ His pin flares violently. The Post Office lights strobe.
 PRODUCER (off-mic, shouting, 1.1): Cut his *feed*! Now!
 NAN (shocked, 1.2): Your grandad fitted this meter in nineteen seventy-fi-
 CUT TO BLACK
+
+> Fact update, 28 Nov 2026 (after approval): storage fell from 29 % to 23 %; the Storekeeper now says "Under a quarter full. Last year, forty percent." so the line holds as it keeps falling.
 
 ## Voice sheet (after the script is approved)
 `speaker|exaggeration|cfg|pause|text`, one line per row, saved as `src/episodes/ep24/voice.txt`.

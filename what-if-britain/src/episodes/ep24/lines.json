@@ -1,0 +1,87 @@
+[
+ {
+  "i": 1,
+  "speaker": "narrator",
+  "text": "If you crammed a whole winter's *gas* money into your meter, you might think the price cap caps your *bill*, but you might be surprised to know that\u2013",
+  "start": 0.0,
+  "end": 6.872,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {
+   "cut": "that@0.55",
+   "tempo": "1.08"
+  },
+  "file": "voice/01_narrator.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "mate",
+  "text": "...It's *full*.",
+  "start": 7.872,
+  "end": 8.701,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/02_mate.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "producer",
+  "text": "Did the meter just *spit*?",
+  "start": 9.201,
+  "end": 10.891,
+  "exaggeration": 0.8,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/03_producer.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "narrator",
+  "text": "Who gave him a *rolling* pin?",
+  "start": 11.141,
+  "end": 12.641,
+  "exaggeration": 0.7,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/04_narrator.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "producer",
+  "text": "Oh b*****... His *pin*'s going.",
+  "start": 12.941,
+  "end": 15.111,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true,
+   "bleep": "bloody"
+  },
+  "file": "voice/05_producer.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "alfie",
+  "text": "Why's it *snowing* indoors?",
+  "start": 16.011,
+  "end": 17.581,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_alfie.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "mate",
+  "text": "Where's the *gas* gone?",
+  "start": 18.181,
+  "end": 19.291,
+  "exaggeration": 0.8,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/07_mate.wav"
+ }
+]

@@ -150,6 +150,26 @@
         }
       ],
       "approved": "2026-11-27"
+    },
+    "storekeeper": {
+      "episode": "EP24 Out of Gas",
+      "role": "the gas-store keeper: bloated belly on thin legs, hi-vis, cheerful",
+      "kokoro": {
+        "blend": {
+          "bm_lewis": 0.6,
+          "bm_george": 0.4
+        },
+        "speed": 1.0,
+        "pitch_semitones": 1.5
+      },
+      "tested": [
+        {
+          "exaggeration": 0.6,
+          "cfg": 0.5,
+          "line": "You're stood on Britain's gas store."
+        }
+      ],
+      "approved": "2026-11-28"
     }
   }
 }
