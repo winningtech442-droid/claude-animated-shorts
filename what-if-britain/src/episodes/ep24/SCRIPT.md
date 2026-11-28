@@ -1,6 +1,6 @@
 # EP24: Out of Gas (What the World Wants, 1 of 10)
 
-Status: script DRAFT 28 Nov 2026 · test render PENDING
+Status: script APPROVED 28 Nov 2026 · test render PENDING
 
 ## The card (read this first)
 - **Premise:** Alfie crams a winter's gas money into his meter and gets spat into a Britain that has actually run out
