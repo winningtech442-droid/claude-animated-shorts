@@ -94,7 +94,7 @@ const alfFoot: Actor = {
   who: 'lead', seed: 0.3, pin: pinLive,
   keys: [
     [0, { x: 0.15, z: 0.95, ry: 0.5, face: 'worried', shL: [10, 10], elL: 20, shR: [10, 10], elR: 20 }],
-    [FOOT, { face: 'scream', spine: 14, hipR: [55, 10], knR: 85, shL: [70, 40], elL: 20, shR: [70, 40], elR: 20, handL: 'open', handR: 'open', y: 0.1 }, 'out'],
+    [FOOT + 0.06, { face: 'scream', spine: 14, hipR: [55, 10], knR: 85, shL: [70, 40], elL: 20, shR: [70, 40], elR: 20, handL: 'open', handR: 'open', y: 0.1 }, 'out'],
     [FOOT + 0.3, { y: 0.0, face: 'angry', spine: 8 }],
     [FOOT + 0.6, { y: 0.08 }], [FOOT + 0.9, { y: 0, face: 'angry', shR: [60, 10], elR: 70, handR: 'point', hipR: [30, 8], knR: 60 }],
     [B2_T1 - B1_T1, { face: 'angry' }],
@@ -103,7 +103,7 @@ const alfFoot: Actor = {
 const foot: Shot = {
   id: 'foot', t0: B1_T1, t1: B2_T1, sw: 1,
   cam: [[0, cam([1.6, 1.25, 2.9], [0.15, 0.95, 0.95], 44)], [B2_T1 - B1_T1, cam([1.45, 1.4, 2.6], [0.1, 1.2, 0.95], 44), 'lin']],
-  shake: [[FOOT, 0.9]],
+  shake: [[FOOT, 0.4]],
   set: (c) => <SaleFloor sw={1} later>{bigTrolley(lerp(-0.85, -0.5, prog(c.ts, 0, FOOT, 'out')), 0.95)}{sleeveHat(0.15, 0.95, 0.5, 1.88 + (c.ts > FOOT && c.ts < FOOT + 0.3 ? 0.1 : 0))}</SaleFloor>,
   cast: [alfFoot],
 };

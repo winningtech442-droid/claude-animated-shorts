@@ -1,6 +1,6 @@
 # EP23: Pay Later (global edition)
 
-Status: script APPROVED 28 Nov 2026 (rev 1) · guest voices APPROVED 28 Nov · shots and sound built (Kokoro scratch timings) · Chatterbox voices PENDING · test render PENDING
+Status: script APPROVED 28 Nov 2026 (rev 1) · guest voices APPROVED · Kokoro fallback voices (user's choice) · test render APPROVED · full render DONE, QA PASS (64.0 s) · ready to post (post.md)
 
 Chosen 28 Nov 2026 from the daily brief. The user asked for a global target: something in demand, or a basic-but-a-bit-
 complex money idea. The pick is pay-later ("pay in 4"), timed for Cyber Monday (Mon 30 Nov). vidIQ had no credits,
