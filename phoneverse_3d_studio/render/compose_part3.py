@@ -96,6 +96,8 @@ def tag(img, t):
 BW, BH, BG = 120, 150, 14                 # one code box, and the gap between boxes
 CARD_W, CARD_H = 6 * BW + 5 * BG + 60, BH + 110
 CY = int(H * 0.215)
+def lerp(a, b, u): return a + (b - a) * u
+def ease(u): return u * u * (3 - 2 * u)
 
 
 def _box_img(ch, red, pop, alpha):
@@ -135,11 +137,13 @@ def counter(img, t):
             tile = tile.rotate(r.uniform(-260, 260) * tf, expand=True, resample=Image.BICUBIC)
             k = max(0.0, 1 - tf / 0.6); tile.putalpha(tile.getchannel("A").point(lambda v: int(v * k)))
         ov.alpha_composite(tile, (int(bx), int(by)))
-    if t >= T_CRUMBLE:       # NO SERVICE takes the boxes' place
+    if t >= T_CRUMBLE:       # NO SERVICE takes the boxes' place, then shrinks to a pill at the top edge, clear of faces
         k = min(1.0, (t - T_CRUMBLE) / 0.15) * fade; pop = 1.0 + 0.15 * math.exp(-(t - T_CRUMBLE) / 0.08)
-        f = ImageFont.truetype(BLACK, int(96 * pop)); tw = d.textlength("NO SERVICE", font=f)
-        d.rounded_rectangle((cx - tw / 2 - 40, CY - 80, cx + tw / 2 + 40, CY + 80), 40, fill=(150, 15, 25, int(225 * k)), outline=(255, 255, 255, int(110 * k)), width=4)
-        d.text((cx, CY + 4), "NO SERVICE", font=f, fill=(255, 255, 255, int(255 * k)), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0, int(255 * k)))
+        g = ease(min(1.0, max(0.0, (t - T_CRUMBLE - 1.6) / 0.35))); sc_ = lerp(1.0, 0.62, g); cy = lerp(CY, H * 0.118, g)
+        f = ImageFont.truetype(BLACK, int(96 * pop * sc_)); tw = d.textlength("NO SERVICE", font=f)
+        d.rounded_rectangle((cx - tw / 2 - 40 * sc_, cy - 80 * sc_, cx + tw / 2 + 40 * sc_, cy + 80 * sc_), 40 * sc_, fill=(150, 15, 25, int(225 * k)),
+                            outline=(255, 255, 255, int(110 * k)), width=4)
+        d.text((cx, cy + 4 * sc_), "NO SERVICE", font=f, fill=(255, 255, 255, int(255 * k)), anchor="mm", stroke_width=max(3, int(5 * sc_)), stroke_fill=(0, 0, 0, int(255 * k)))
     return Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
 
 

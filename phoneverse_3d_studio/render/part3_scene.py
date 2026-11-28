@@ -395,7 +395,7 @@ def sh_nosvc(t):    # tight on her screen (bars drain, No Service), then up and 
     return cam_of(eye, p.lerp(hJ + Vector((0, 0, -0.04)), u), lerp(30, 40, u), p.lerp(hJ, u))
 def sh_reveal(t):   # slow push-in on You: deadly calm
     hY = head_of("YOU"); u = ramp(t, T_REVEAL, S["L22"])
-    return cam_of(hY + Vector((0.6, -0.78 + 0.25 * u, -0.08)), hY + Vector((0.02, 0, -0.07)), lerp(40, 48, u), hY)
+    return cam_of(hY + Vector((0.6, -0.78 + 0.25 * u, -0.08)), hY + Vector((0.02, 0, 0.02)), lerp(40, 48, u), hY)   # her eyes ~37%: clear of NO SERVICE
 def sh_shriek(t):   # whip to Jess: MY BANK?!; the bags drop and the pigeons scatter behind her
     hJ = head_of("JESS"); u = ramp(t, S["L22"] - 0.05, S["L22"] + 0.2)
     return cam_of(hJ + Vector((-0.35 + 0.3 * (1 - u), -1.35, -0.25)), hJ + Vector((0, 0, -0.32)), 30, hJ)
