@@ -10,7 +10,7 @@
 
 **Decisions (questionnaire, 29 Nov):** see BRIEF.md, Q1-Q7. Mum leads; Mum's kitchen and the den; "the text knows things"; £ ASKED counter and a SEND bar that freezes at 99%; Mum saves herself; ends on the code word.
 
-**Length:** 176 spoken words. At Part 2-4's pace (3.24 words a second while talking) that's about 54 s of speech. Add about 16 s of action (text pings, the dive, the call, the burst-in), so it comes to **about 70 s**. If it runs over 78 s, cut L06 first, then L22-L23.
+**Length:** 177 spoken words. At Part 2-4's pace (3.24 words a second while talking) that's about 54 s of speech. Add about 16 s of action (text pings, the dive, the call, the burst-in), so it comes to **about 70 s**. If it runs over 78 s, cut L06 first, then L22-L23.
 
 ## Cast
 | Character | Model | Voice | Engine |
