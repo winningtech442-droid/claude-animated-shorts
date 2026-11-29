@@ -1,8 +1,8 @@
-# Phoneverse: "Cheers, Biscuit" Part 4, "Airplane Mode" (draft 1)
+# Phoneverse: "Cheers, Biscuit" Part 4, "Aeroplane Mode" (approved 29 Nov)
 
-**Premise:** Biscuit swipes both girls' phones off a Christmas market stall and flicks Jess's into airplane mode from her lock screen. Her dot dies. You's phone won't even open for him, and it's in the same bag.
+**Premise:** Biscuit swipes both girls' phones off a Christmas market stall and flicks Jess's into aeroplane mode from her lock screen. Her dot dies. You's phone won't even open for him, and it's in the same bag.
 
-**Real safety point:** on most phones a thief doesn't need your passcode to switch on airplane mode. They swipe down on the lock screen, tap it, and Find My stops updating. The fix takes ten seconds:
+**Real safety point:** on most phones a thief doesn't need your passcode to switch on aeroplane mode. They swipe down on the lock screen, tap it, and Find My stops updating. The fix takes ten seconds:
 1. **iPhone:** Settings › Face ID & Passcode › under **Allow Access When Locked**, turn **Control Centre** off.
 2. **Android:** in Theft protection, turn on **Offline Device Lock** (and Theft Detection Lock).
 3. If your phone shows up on a map: **don't go round there.** Give the location to the police.
@@ -13,7 +13,7 @@
 | Premise | Both phones, one swipe: Jess's goes dark, You's keeps beaming |
 | Main character | **You leads** this time: the lesson from Part 1 finally pays off. Jess is the chaos. The hooded figure ("Biscuit") is the thief |
 | Place | **A Christmas market at dusk** (new set: wooden stalls, fairy lights, mulled wine steam, crowds) and the den (Parts 2-3's set, now with a bag of phones and mince pies) |
-| Hottest angle | "One swipe, no passcode": airplane mode from the lock screen is a thief's first move. Google built Offline Device Lock to beat exactly that |
+| Hottest angle | "One swipe, no passcode": aeroplane mode from the lock screen is a thief's first move. Google built Offline Device Lock to beat exactly that |
 | Counter | **LAST SEEN**: two rows top-third. JESS: *now → 1 min → 2 min…* (grey, frozen dot). YOU: **● LIVE** (green, pulsing, moving) |
 | Ending | You's live dot leads to the den. Jess wants to storm in; You rings the police instead. Blue lights hit the den window mid-catchphrase: "Cheers, Bisc–". Hard cut |
 | Series | "PART 4" tag; You flinches at a kid on a scooter (Part 1's cyclist); "Oi, camera" for the fourth time, **said by Jess for the first time**; "Cheers, Biscuit" finally gets cut off; no spoken Part 5 tease |
@@ -53,7 +53,7 @@ Repeated words follow the house rule: said twice, the first short and the second
 ### Beat 3: one swipe (0:12-0:20)
 | # | Who | Line | Emotion | Lips |
 |---|---|---|---|---|
-| L06 | HOODED | Airplane mode. Bon *voyage*. | Walking away through the crowd, pleased with himself | OFF |
+| L06 | HOODED | Aeroplane mode. Bon *voyage*. | Walking away through the crowd, pleased with himself | OFF |
 | L07 | HOODED | …Why won't *yours* open? | Swiping again and again on You's locked phone. Flat, irritated. He shoves it in his bag anyway | OFF |
 
 ### Beat 4: two dots (0:20-0:29)
@@ -66,7 +66,7 @@ Repeated words follow the house rule: said twice, the first short and the second
 ### Beat 5: the reveal (0:29-0:40)
 | # | Who | Line | Emotion | Lips |
 |---|---|---|---|---|
-| L11 | YOU | He swiped down on your lock screen. Airplane *mode*. | Quiet, deadly calm | **ON** |
+| L11 | YOU | He swiped down on your lock screen. Aeroplane *mode*. | Quiet, deadly calm | **ON** |
 | L12 | YOU | No passcode *needed*. | Spelling it out | **ON** |
 | L13 | JESS | So anyone can just… swipe? On *my* phone? | Horrified, miming the swipe | **ON** |
 | L14 | JESS | Then why's *yours* still going?! | Outraged, pointing at the green dot | **ON** |
@@ -109,7 +109,7 @@ Repeated words follow the house rule: said twice, the first short and the second
 |---|---|---|---|---|---|---|
 | 1. Cold open (L01) | 0:00-0:03 | **Frame 1, already moving:** a gloved thumb slides down a lit lock screen; fairy lights reflect in the glass | Extreme close-up, slow push-in on the thumb | — | Crowd murmur, distant brass band, one sleigh-bell hit on "swipe" | Hood: never shown |
 | 2. The stall (L02-L05) | 0:03-0:12 | Christmas market at dusk: stalls, lights, steam. Jess slaps both phones on the mulled-wine counter. A kid on a scooter zips past and You flinches. In the background a gloved hand sweeps both phones off the counter. You turns back to an empty counter | **New opening shot:** a crane down through fairy lights onto the stall, then a two-shot over the counter. Snap zoom on the empty counter | — | Clinking mugs, scooter whizz, a soft phone-slide whoosh on the sweep | Jess: delight. You: wary, then frozen |
-| 3. One swipe (L06-L07) | 0:12-0:20 | Over Biscuit's shoulder as he walks through the crowd: he swipes down on **Jess's** lock screen and Control Centre opens. He taps the plane and the bars vanish. Then **You's** phone: he swipes down and nothing opens; again, still nothing. He shrugs and stuffs both phones in his bag | Over-the-shoulder tracking, then an insert on each screen | **LAST SEEN appears** on the airplane tap: JESS: **now** (grey); YOU: **● LIVE** | A generic chime on airplane mode (not Apple's sound); a dull "thunk" on each failed swipe | Hood: face never shown |
+| 3. One swipe (L06-L07) | 0:12-0:20 | Over Biscuit's shoulder as he walks through the crowd: he swipes down on **Jess's** lock screen and Control Centre opens. He taps the plane and the bars vanish. Then **You's** phone: he swipes down and nothing opens; again, still nothing. He shrugs and stuffs both phones in his bag | Over-the-shoulder tracking, then an insert on each screen | **LAST SEEN appears** on the aeroplane tap: JESS: **now** (grey); YOU: **● LIVE** | A generic chime on aeroplane mode (not Apple's sound); a dull "thunk" on each failed swipe | Hood: face never shown |
 | 4. Two dots (L08-L10) | 0:20-0:29 | Watch insert: a map with two phone dots in his direction. Jess's dot turns grey and stops; You's stays green and moving | Push-in on the watch face, then a wide two-shot | JESS: **1 min ago**; YOU: LIVE (moving) | Watch tap blips; heartbeat thud on "grey" | You: focused. Jess: panic |
 | 5. The reveal (L11-L15) | 0:29-0:40 | You explains, and a quick replay insert shows the swipe on Jess's screen. Jess points at the green dot. You's tiny smug smile | Slow push-in on You; a whip to Jess; back to You | JESS: **2 min ago** | **Music drops out** on "No passcode needed", then creeps back | You: calm, then smug. Jess: outrage |
 | 6. The fix (L16-L18) | 0:40-0:48 | Screen insert: Settings › Face ID & Passcode › Allow Access When Locked › **Control Centre** switches off. Android insert: Theft protection › **Offline Device Lock** switches on. Pigeons scatter on Jess's shriek | Full-screen inserts, then a wide shot for the pigeons | JESS: **3 min ago** | Toggle clicks; wing flaps | Jess: shriek |
@@ -130,7 +130,7 @@ Repeated words follow the house rule: said twice, the first short and the second
 **Studio checks:**
 - 10 beats.
 - Cuts land only on beat changes. The watch dive is one continuous move.
-- The counter sits in the top third and appears at about 0:14 (beat 3, on the airplane tap).
+- The counter sits in the top third and appears at about 0:14 (beat 3, on the aeroplane tap).
 - Captions stay at 70 % height.
 - A small "PART 4" tag shows top-left for 2 s at the start, the same style as Parts 2-3.
 
@@ -141,7 +141,7 @@ Repeated words follow the house rule: said twice, the first short and the second
   - **The fix and the den:** lifts back in, cheekier.
   - **The knock:** stops dead, then a hard cut.
 - **Sound effects:**
-  - a generic airplane-mode chime;
+  - a generic aeroplane-mode chime;
   - a dull thunk on each failed swipe;
   - a map-zoom whoosh on the dive;
   - a two-tone siren swell and a door knock.
@@ -150,7 +150,7 @@ Repeated words follow the house rule: said twice, the first short and the second
 ## Facts and sources
 | Line | Claim | Source |
 |---|---|---|
-| L01, L06, L11-L13 | Thieves switch on airplane mode from the lock screen right after a snatch, which cuts the connection Find My needs | [Engadget](https://www.engadget.com/2247577/how-to-find-iphone-when-off/) (recommends disabling Control Centre so thieves can't turn on airplane mode); [Google: Android theft protection](https://blog.google/products/android/android-theft-protection/) (built to stop thieves toggling airplane mode) |
+| L01, L06, L11-L13 | Thieves switch on aeroplane mode from the lock screen right after a snatch, which cuts the connection Find My needs | [Engadget](https://www.engadget.com/2247577/how-to-find-iphone-when-off/) (recommends disabling Control Centre so thieves can't turn on aeroplane mode); [Google: Android theft protection](https://blog.google/products/android/android-theft-protection/) (built to stop thieves toggling aeroplane mode) |
 | L07, L15, L16 | Turning off Control Centre under Allow Access When Locked stops it opening on the lock screen | [Apple: Turn on Lock Screen features](https://support.apple.com/en-my/guide/iphone/iph9a2a69136/ios); [Apple: Use a passcode](https://support.apple.com/en-us/119586) |
 | L17 | Android's Offline Device Lock locks the screen when the phone goes offline after a theft | [Google Android Help 15146908](https://support.google.com/android/answer/15146908?hl=en-GB) |
 | L09 | A phone that goes offline shows only its last known location in Find My | [Apple: If Find My is offline](https://support.apple.com/en-gb/118258) |
@@ -161,9 +161,9 @@ Repeated words follow the house rule: said twice, the first short and the second
 - **The police response is fantasy speed.** In real life police often don't come out to a Find My location at all, let alone in minutes. The caption says so, and the comments will say it louder (that argument is good for engagement, but it has to be honest).
 - **Control Centre off doesn't make a phone untrackable-proof.** A thief can still hold the side buttons to power it off, or use a foil bag. Turning it off stops the one-swipe trick and buys time. Script lines only claim what it does ("won't open"). The caption adds: newer iPhones can still be found for a while after they're switched off, via the Find My network (verify the hours on Apple's page before quoting).
 - **You's watch call** needs a cellular smartwatch. Alternatives are any device signed in at iCloud.com/find, or a friend's phone. The caption mentions this.
-- Airplane mode can leave Bluetooth on, so some phones stay findable nearby. The script says Jess's dot "goes grey", not "gone forever".
+- Aeroplane mode can leave Bluetooth on, so some phones stay findable nearby. The script says Jess's dot "goes grey", not "gone forever".
 
-**Post caption (draft):** "On most phones a thief doesn't need your passcode to switch on airplane mode. One swipe down on your lock screen and Find My stops updating. iPhone: Settings › Face ID & Passcode › Allow Access When Locked › turn Control Centre off. Android: search Settings for Theft protection and turn on Offline Device Lock and Theft Detection Lock. If your phone shows up on a map, don't go round there; give the location to the police (999 if it's happening now, 101 after). Real police rarely turn up this fast; ours are fictional. So are You, Jess and the thief. The trick is real."
+**Post caption (draft):** "On most phones a thief doesn't need your passcode to switch on aeroplane mode. One swipe down on your lock screen and Find My stops updating. iPhone: Settings › Face ID & Passcode › Allow Access When Locked › turn Control Centre off. Android: search Settings for Theft protection and turn on Offline Device Lock and Theft Detection Lock. If your phone shows up on a map, don't go round there; give the location to the police (999 if it's happening now, 101 after). Real police rarely turn up this fast; ours are fictional. So are You, Jess and the thief. The trick is real."
 
 **Pinned comment:** "Be honest: would you have gone round there yourself? 👇"
 
@@ -188,4 +188,11 @@ Repeated words follow the house rule: said twice, the first short and the second
 5. Kokoro text: "Bisc–" needs a hard cut on the audio, not a TTS fragment. Render "Cheers, Biscuit" and chop it at the "c" of "Bisc".
 6. Build the screens and the watch map before blocking the shots.
 
-*Log: 29 Nov 2026 · Phoneverse "Cheers, Biscuit" Part 4 · airplane mode from the lock screen; Control Centre off / Offline Device Lock; don't go round, ring the police · target 72 s · Worth keeping (market build needs a decision).*
+*Log: 29 Nov 2026 · Phoneverse "Cheers, Biscuit" Part 4 · aeroplane mode from the lock screen; Control Centre off / Offline Device Lock; don't go round, ring the police · target 72 s · Worth keeping (market build needs a decision).*
+
+## Production notes (after approval, 29 Nov)
+- **UK wording fix:** every line, screen and the caption now say **"Aeroplane Mode"**, which is what UK iPhones and Androids call it. "Airplane" would have been wrong for a British audience.
+- **Decisions taken on approval:** a new Christmas market set (not Oxford Street redressed). In L25 You says "Police?" while the watch shows **999**.
+- **Voices:** Kokoro for 22 lines, Chatterbox (cloned from the series' reference samples) for L05, L09, L18, L19 and L20. "Cheers, Bisc–" is a real Kokoro take chopped mid-word.
+- **Dropped:** You's scarf (it rendered as a flat patch on her back). Jess keeps the bobble hat; the stallholder has a Santa hat.
+- Code: `audio/make_audio.py`, `chatterbox_lines.py`, `check_lines.py`, `music_part4.py`, `sfx_part4.py`, `visemes.py`; studio `render/part4_scene.py`, `part4_ui.py`, `compose_part4.py`, `tools/fetch_rbx.py`.
