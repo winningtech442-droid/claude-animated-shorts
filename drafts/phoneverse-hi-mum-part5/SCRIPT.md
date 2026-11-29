@@ -10,7 +10,7 @@
 
 **Decisions (questionnaire, 29 Nov):** see BRIEF.md, Q1-Q7. Mum leads; Mum's kitchen and the den; "the text knows things"; £ ASKED counter and a SEND bar that freezes at 99%; Mum saves herself; ends on the code word.
 
-**Length:** 177 spoken words. At Part 2-4's pace (3.24 words a second while talking) that's about 54 s of speech. Add about 16 s of action (text pings, the dive, the call, the burst-in), so it comes to **about 70 s**. If it runs over 78 s, cut L06 first, then L22-L23.
+**Length:** 172 spoken words. At Part 2-4's pace (3.24 words a second while talking) that's about 53 s of speech. Add about 16 s of action (text pings, the dive, the call, the burst-in), so it comes to **about 70 s**. If it runs over 78 s, cut L06 first, then L22-L23.
 
 ## Cast
 | Character | Model | Voice | Engine |
@@ -28,14 +28,14 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 ### Beat 1: cold open (0:00-0:03)
 | # | Who | Line | Emotion | Lips |
 |---|---|---|---|---|
-| L01 | BISCUIT | I've got your daughter's phone. So now I'm texting *you*. | Low, smug, close to the mic. **The hook is a threat to the viewer.** Over gloved thumbs typing on Jess's phone (her bobble-hat selfie as wallpaper), with the ankle tag blinking at the bottom of frame | OFF |
+| L01 | BISCUIT | Hi Mumsie! I lost my phone AGAIN 🙄 this is my *new* number... | Reading it aloud as he types, in a sickly-sweet put-on "daughter" voice, smug underneath. "AGAIN" dragged with an eye-roll. Over gloved thumbs typing on Jess's phone (her bobble-hat selfie as wallpaper), with the ankle tag blinking at the bottom of frame. (The emoji is on screen only; strip it from the TTS text) | OFF |
 
 ### Beat 2: the kitchen (0:03-0:13)
 | # | Who | Line | Emotion | Lips |
 |---|---|---|---|---|
-| — | [TEXT] | "Hi Mumsie! Lost my phone AGAIN 🙄 new number x" | Ping. Mum's phone, propped on the kettle, lights up | — |
+| — | [TEXT] | "Hi Mumsie! I lost my phone AGAIN 🙄 this is my new number..." | Ping. Mum's phone, propped on the kettle, lights up | — |
 | L02 | MUM | Lost her phone *again*. Course she has. | Fond eye-roll, sliding mince pies out of the oven | **ON** |
-| L03 | MUM | "Mumsie." Only Jess calls me *Mumsie*. | Charmed, picking the phone up. **The text knows things, part 1** | **ON** |
+| L03 | MUM | *Mumsie*?.. | Picking the phone up, a puzzled squint that melts into a soft smile. **The text knows things, part 1**: the smile says only Jess calls her that | **ON** |
 | — | [TEXT] | "can u pay my phone bill? £85, new account's not set up x" | Ping. **£ ASKED: £85** | — |
 | L04 | MUM | Eighty-five quid. Fine. I *know* how phones work. | Proud, already opening the bank app | **ON** |
 
