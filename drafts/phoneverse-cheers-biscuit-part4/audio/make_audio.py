@@ -103,7 +103,7 @@ line("L04", "JESS", "market", "It's Christmas! Who nicks phones at Christmas?",
 line("L05", "YOU", "market", "...Jess. Where are our phones?", "jess... where are our [phones](+2)?", speed=0.92, gap=1.3,
      emotion="small, frozen, staring at the empty counter (after the sweep)", engine="chatterbox")
 # Beat 3: one swipe
-line("L06", "HOODED", "market", "Aeroplane mode. Bon voyage.", "aeroplane mode. bon [voyage](+2).",
+line("L06", "HOODED", "market", "Aeroplane mode. Bon voyage.", "aeroplane mode. [bon](/bɒn/) [voyage](/vwɑjˈɑʒ/).",
      speed=1.0, gap=0.9, emotion="walking away through the crowd, pleased with himself (after the chime)", **HOOD)
 line("L07", "HOODED", "market", "...Why won't yours open?", "why won't [yours](+2) open?", speed=0.92, gap=1.4,
      emotion="swiping again and again on You's locked phone, flat, irritated (after two thunks)", **HOOD)
@@ -153,12 +153,12 @@ line("L24", "HOODED", "den", "Merry Christmas to me.", "merry christmas to [me](
      emotion="smug, mouth full of mince pie", **HOOD)
 # Beat 9: the call
 line("L25", "YOU", "market", "Police? Two stolen phones. I've got a live location.",
-     "police? two stolen phones. I've got a [live](+2) location.", speed=1.0, gap=0.9,
+     "police? two stolen phones. I've got a [live](+2) location.", speed=1.0, gap=0.9, pauses={"police": 0.2},
      emotion="steady, into her watch (after the hard cut back and the call tone)")
 line("L26", "JESS", "market", "And tell them he owes me a mulled wine!", "and tell them he owes me a mulled [wine](+2)!",
      speed=1.12, pitch=1.0, gap=0.1, emotion="leaning into the watch, shouting")
 # Beat 10: the payoff (the audio is chopped inside "biscuit": the knock lands where the rest of the word would be)
-line("L27", "HOODED", "den", "...Cheers, Bisc–", "cheers, [biscuit](+2).", speed=0.95, gap=1.0, cut=("biscuit", 0.5),
+line("L27", "HOODED", "den", "...Cheers, Bisc–", "cheers, [biscuit](+2).", speed=0.95, gap=1.0, cut=("biscuit", 0.42),
      emotion="blue light floods the window mid-word, then the knock. Hard cut", **HOOD)
 END_HOLD = 0.45  # the knock, his frozen hand, then black
 
