@@ -432,8 +432,12 @@ def sh_den(t):      # out of his headset mic, back over his right shoulder onto 
 def sh_simins(t):   # den insert: his phone lights up with Jess's number; the laptop says SIM activated behind it
     u = ramp(t, T_SIMINS, T_REVEAL); p = HPH_REST
     return cam_of(p + Vector((0.12 - 0.04 * u, 0.42 - 0.08 * u, 0.3 - 0.04 * u)), p.lerp(SCR_C, 0.35), 32, p)
-def sh_deadins(t):  # den insert: his phone dies; he shakes it
-    p = HPH.matrix_world.translation; return cam_of(p + Vector((0.35, 0.5, 0.12)), p, 34, p)
+def sh_deadins(t):  # den insert over his LEFT shoulder (the phone hand is on the far side, so his arm never fills the frame):
+    hd = head_of("HOOD"); _, fdir = face_dir(HOOD); fh = Vector((fdir.x, fdir.y, 0)).normalized()   # his phone dies; he shakes it
+    rt = fh.cross(Vector((0, 0, 1))).normalized(); u = ease(ramp(t, T_DEADINS, T_BARS))
+    tg = HPH_REST.lerp(hd + fh * 0.32 + Vector((0, 0, -0.18)), ramp(t, T_DEAD, T_DEAD + 0.25))   # the un-shaken spot: the phone shakes in frame
+    eye = hd - rt * (0.35 - 0.06 * u) - fh * (0.14 - 0.04 * u) + Vector((0, 0, 0.1))
+    return cam_of(eye, tg, lerp(32, 38, u), tg)
 
 SHOTS = [("open", -1, S["L02"] + 0.4, sh_open), ("walk", S["L02"] + 0.4, S["L04"], sh_walk), ("callside", S["L04"], T_TEXT + 0.1, sh_callside),
          ("text", T_TEXT + 0.1, S["L06"] + 1.0, sh_text), ("charmed", S["L06"] + 1.0, S["L09"], sh_charmed), ("tell", S["L09"], S["L12"], sh_tell),
