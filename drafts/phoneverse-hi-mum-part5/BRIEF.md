@@ -153,3 +153,4 @@ Big emotional lines use Chatterbox, cloned from the Kokoro refs.
 |---|---|---|
 | 1 | Premise | "Biscuit's out on bail, and he's still got Jess's contacts. First stop: Mum." (He took Jess's phone in Part 4, so he has Mum's number. It's personal.) |
 | 2 | Main character | **Mum leads.** Not a passive victim: proud, gossipy, "I know how phones work, Jessica." Jess and You are the race to stop her |
+| 3 | Place | **Mum's kitchen** (bright, Christmassy: mince pies, cards on the fridge, phone propped on the kettle) + **the den** (Biscuit texting, ankle tag = bail gag). Jess and You burst into the kitchen mid-scene with presents. Twist: Jess really did get a new number after Part 4 |
