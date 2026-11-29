@@ -341,18 +341,18 @@ def sh_thumb(t):    # cold open: extreme close-up over his shoulder: a gloved th
     p, n, up = phone_nup(JPH); u = ramp(t, 0.0, S["L02"] - 0.45); _, RH = body_frame(HOOD)
     eye = p + n * lerp(0.2, 0.17, u) - RH * 0.13 + up * 0.03
     return cam_of(eye, p + up * 0.01, 36, p)
-def sh_crane(t):    # crane down through the stall's fairy lights to a two-shot over the counter (from behind the counter)
+def sh_crane(t):    # (starts under the sign board, z 2.11, and the roof) crane down through the stall's fairy lights to a two-shot over the counter (from behind the counter)
     u = ease(ramp(t, S["L02"] - 0.45, S["L02"] + 1.4)); m = mid2()
-    eye = Vector((0.05, 1.05, lerp(2.75, 1.55, u))); tgt = (m + Vector((0, 0, -0.35))).lerp(m + Vector((0, 0, -0.18)), u)
+    eye = Vector((0.05, 1.05, lerp(2.02, 1.55, u))); tgt = (m + Vector((0, 0, -0.35))).lerp(m + Vector((0, 0, -0.18)), u)
     return cam_of(eye, tgt, lerp(24, 30, u), m)
 def sh_scooter(t):  # profile two-shot from the stall's side: the scooter whips past behind them; You flinches
     m = mid2(); return cam_of(Vector((-0.55, 0.95, 1.42)), m + Vector((0.05, -0.4, -0.2)), 27, m)
 def sh_mugs(t):     # two-shot from the left: Jess hands You a mug; behind them a gloved hand sweeps the phones off the counter
     m = mid2(); u = ramp(t, S["L04"], T_TURNBACK)
     return cam_of(Vector((0.05 + 0.1 * u, -2.7, 1.5)), Vector((0.55, -0.15, 1.2)), 24, m)
-def sh_empty(t):    # over You's shoulder onto the empty counter; snap zoom
+def sh_empty(t):    # (camera kept clear of his walk-away path) over You's shoulder onto the empty counter; snap zoom
     tgt = Vector((1.02, 0.28, 1.08)); u = ramp(t, S["L05"] + 0.3, S["L05"] + 0.6)
-    eye = Vector((1.75, -1.45, 1.6)); return cam_of(eye, tgt + Vector((-0.25, -0.2, 0.25)) * (1 - u), lerp(26, 44, u), tgt)
+    eye = Vector((-0.95, -1.75, 1.6)); return cam_of(eye, tgt + Vector((-0.25, -0.2, 0.25)) * (1 - u), lerp(26, 44, u), tgt)
 def sh_swj(t):      # over his right shoulder onto Jess's phone while he walks: swipe down, the plane, dark
     p, n, up = phone_nup(JPH); _, RH = body_frame(HOOD); return cam_of(p + n * 0.18 - RH * 0.13 + up * 0.03, p, 34, p)
 def sh_walkaway(t): # tracking over his shoulder as he walks through the crowd, phone in hand
@@ -749,9 +749,23 @@ sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
 for clip in {"f_idle_neutral_01", "f_idle_nervous_01", "f_drink_idle", "m_idle_neutral_01", "m_walk_cool_01", SIT} | {c["clip"] for c in EXTRAS}: bake(clip)
 sc.frame_set(1)
 
+def clear_extras_near_cam(t, r=0.8):
+    """crowd extras walk lanes at y -2.1..-4.4, where several market cameras sit: an extra that would pass within r of the
+    lens at any moment of the current shot is kept offstage for that whole shot (no walk-through-the-lens, no mid-shot pop)"""
+    if in_den(t): return
+    name, t0, t1, fn = shot_at(t); c0 = cam.location; moved = False
+    for c in EXTRAS:
+        for k in range(int(max(0.0, t1 - t0) * 10) + 1):
+            tt = t0 + k * 0.1; x_ = (c["x0"] + c["dirn"] * c["speed"] * tt + 14) % 28 - 14
+            if math.hypot(x_ - c0.x, c["y"] - c0.y) < r: place_arm(c, OFFSTAGE, 0); moved = True; break
+    if moved: bpy.context.view_layer.update()
+    return moved
+
 def render_frame(f, path, samples=None):
     t = f / FPS
     set_frame(t); set_cam(t); set_frame(t, cam.location.copy()); shot = set_cam(t)    # pass 2: looks that aim at the lens
+    if clear_extras_near_cam(t) and os.environ.get("DBG") == "4": print("DBG4", f, shot, flush=True)
+    if os.environ.get("DBG") == "4": return
     sc.render.filepath = os.path.abspath(path)
     sc.cycles.samples = samples or a.samples
     if any(t0 <= t < t1 for t0, t1 in INSERT_SPANS): sc.cycles.samples = 4           # hidden (or blurred) under the 2D inserts
