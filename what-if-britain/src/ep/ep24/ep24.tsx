@@ -52,7 +52,7 @@ const RamPin: React.FC<{ t: number }> = ({ t }) => (t < T_HIT ? <group position=
 // ---------- 0:00 bait: close on Alfie ramming the roll into the meter, already moving on frame 1 ----------
 const cram: Shot = {
   id: 'cram', t0: 0, t1: 3.3,
-  cam: [[0, cam([0.38, 1.58, 0.45], [0.62, 1.45, -0.95], 40)], [3.3, cam([0.42, 1.56, 0.2], [0.62, 1.45, -0.95], 40), 'lin']],
+  cam: [[0, cam([0.22, 1.5, 1.35], [0.58, 1.28, -0.95], 46)], [3.3, cam([0.26, 1.5, 1.1], [0.58, 1.3, -0.95], 46), 'lin']],
   set: (c) => <Hallway rollOut={0.8 - 0.5 * prog(c.ts, 0, 3.3, 'lin')} meter="£0.00"><RamPin t={c.t} /></Hallway>,
   cast: [alfRam, mateWatch([[1.2, { headTurn: 25 }]])],
 };
@@ -67,9 +67,9 @@ const rollAt = (ts: number): [number, number, number] | null => {
 const wide: Shot = {
   id: 'wide', t0: 3.3, t1: 7.85,
   cam: [
-    [0, cam([0.3, 1.55, 1.7], [0.15, 1.15, -0.9], 46)],
-    [T_HIT - 3.3, cam([0.28, 1.52, 1.45], [0.12, 1.15, -0.9], 46), 'lin'],
-    [7.85 - 3.3, cam([0.25, 1.52, 1.42], [0.0, 1.12, -0.9], 46)],
+    [0, cam([0.25, 1.5, 2.15], [0.1, 1.0, -0.95], 54)],
+    [T_HIT - 3.3, cam([0.22, 1.5, 2.0], [0.08, 1.0, -0.95], 54), 'lin'],
+    [7.85 - 3.3, cam([0.2, 1.5, 1.98], [0.0, 0.98, -0.95], 54)],
   ],
   shake: [[T_SPIT - 3.3, 0.8], [T_HIT + 0.32 - 3.3, 1.4]],
   set: (c) => {
@@ -97,7 +97,7 @@ const wide: Shot = {
 const matePeer: Actor = {
   who: 'mate', seed: 2.2,
   keys: [
-    [0, { x: -0.12, z: -0.92, ry: PI / 2, face: 'thinking', spine: 18, shR: [55, 8], elR: 100, handR: 'fist', shL: [70, 10], elL: 40, headTurn: -10, headNod: 8 }],
+    [0, { x: -0.35, z: -0.92, ry: PI / 2, face: 'thinking', spine: 18, shR: [55, 8], elR: 100, handR: 'fist', shL: [70, 10], elL: 40, headTurn: -10, headNod: 8 }],
     [0.4, { spine: 26, headNod: 14 }],
     [1.1, { face: 'disbelief', headTurn: -25 }],
   ],
@@ -105,7 +105,7 @@ const matePeer: Actor = {
 };
 const peer: Shot = {
   id: 'peer', t0: 7.85, t1: 9.15,
-  cam: [[0, cam([0.9, 1.4, -0.8], [0.15, 1.6, -0.95], 50)], [1.3, cam([0.88, 1.4, -0.86], [0.15, 1.6, -0.95], 46), 'lin']],
+  cam: [[0, cam([0.9, 1.35, -0.8], [-0.2, 1.35, -0.95], 64)], [1.3, cam([0.88, 1.35, -0.86], [-0.2, 1.38, -0.95], 60), 'lin']],
   set: () => <Hallway rollOut={-1} meter="£0.00" coatBunch={1} />,
   cast: [matePeer],
 };
@@ -129,20 +129,20 @@ const narrUp: Actor = {
 };
 const booth1: Shot = {
   id: 'booth-prod1', t0: 9.15, t1: 10.95,
-  cam: [[0, cam([0.08, 1.48, 1.65], [0.84, 1.36, -0.15], 40)], [1.8, cam([0.2, 1.48, 1.28], [0.84, 1.38, -0.15], 40), 'lin']],
+  cam: [[0, cam([-0.35, 1.5, 2.4], [0.6, 1.2, -0.25], 44)], [1.8, cam([-0.25, 1.5, 2.2], [0.6, 1.22, -0.25], 44), 'lin']],
   set: () => <Booth />,
   cast: [producer([[0, { ...prodBase, face: 'disbelief', spine: 4 }], [0.35, { spine: 14, face: 'disbelief', headTilt: -10, headNod: 6 }], [1.8, { spine: 16 }]]), narrator],
 };
 const booth2: Shot = {
   id: 'booth-narr', t0: 10.95, t1: 12.8,
-  cam: [[0, cam([0.46, 1.74, 1.62], [0.12, 1.05, -0.52], 44)], [1.85, cam([0.32, 1.64, 1.2], [0.12, 1.05, -0.52], 44), 'lin']],
+  cam: [[0, cam([0.75, 1.75, 2.2], [0.2, 1.0, -0.5], 48)], [1.85, cam([0.65, 1.7, 2.0], [0.2, 1.0, -0.5], 48), 'lin']],
   shake: [[0.2, 0.4]],
   set: () => <Booth />,
   cast: [narrUp, producer([[0, { ...prodBase, face: 'worried', spine: 12 }]])],
 };
 const booth3: Shot = {
   id: 'booth-prod2', t0: 12.8, t1: 15.2,
-  cam: [[0, cam([0.4, 1.55, 1.22], [0.84, 1.45, -0.15], 36)], [2.4, cam([0.52, 1.55, 0.86], [0.84, 1.46, -0.15], 36), 'lin']],
+  cam: [[0, cam([0.05, 1.5, 2.1], [0.75, 1.25, -0.2], 42)], [2.4, cam([0.15, 1.5, 1.85], [0.75, 1.28, -0.2], 42), 'lin']],
   shake: [[0.15, 0.4]],
   set: () => <Booth />,
   cast: [producer([
@@ -160,7 +160,7 @@ const alfInCoats: Actor = {
 };
 const glow: Shot = {
   id: 'pin-glow', t0: 15.2, t1: 16.0,
-  cam: [[0, cam([0.25, 1.4, 0.45], [-0.3, 1.25, -0.95], 40)], [0.8, cam([0.2, 1.38, 0.2], [-0.3, 1.25, -0.95], 40), 'lin']],
+  cam: [[0, cam([0.4, 1.35, 1.5], [-0.25, 1.05, -0.95], 48)], [0.8, cam([0.36, 1.35, 1.35], [-0.25, 1.05, -0.95], 48), 'lin']],
   crack: 0.3,
   sw: (ts) => (ts < 0.3 ? 0 : 1),
   set: (c) => <Hallway sw={c.sw} rollOut={-1} meter={c.sw > 0.5 ? '----' : '£0.00'} coatBunch={1} frost={c.sw ? 0.9 : 0.25} ice={c.sw ? 0.6 : 0} snowU={c.sw ? c.ts - 0.3 + 3 : undefined} />,
@@ -186,7 +186,7 @@ const coatPile = (
 );
 const snowing: Shot = {
   id: 'snowing', t0: 16.0, t1: 17.95,
-  cam: [[0, cam([0.35, 0.95, 0.75], [-0.5, 0.78, -0.75], 40)], [1.95, cam([0.25, 0.92, 0.45], [-0.5, 0.78, -0.75], 40), 'lin']],
+  cam: [[0, cam([0.5, 1.2, 1.55], [-0.45, 0.62, -0.75], 46)], [1.95, cam([0.45, 1.18, 1.35], [-0.45, 0.62, -0.75], 46), 'lin']],
   sw: 1,
   set: (c) => <Hallway sw={1} rollOut={-1} meter="----" coatBunch={1} frost={0.95} ice={0.8 + 0.2 * prog(c.ts, 0, 1.95)} snowU={c.t - 15.5 + 3}>{coatPile}</Hallway>,
   cast: [alfSitUp],
@@ -197,16 +197,16 @@ const MX = 0.25, MZ = -0.35;
 const mateDuvet: Actor = {
   who: 'mate', seed: 2.2,
   keys: [
-    [0, { x: MX, z: MZ, ry: -0.35, face: 'worried', shR: [70, 12], elR: 70, handR: 'fist', shL: [30, 10], elL: 90, shrug: 0.7, headNod: 4 }],
-    [0.25, { shR: [95, 12], elR: 40, face: 'disbelief' }],
+    [0, { x: MX, z: MZ, ry: -0.35, face: 'worried', shR: [20, 10], elR: 60, handR: 'fist', shL: [30, 10], elL: 90, shrug: 0.7, headNod: 4 }],
+    [0.25, { shR: [25, 10], elR: 60, face: 'disbelief' }],
     [0.9, { shrug: 0.9, headTilt: 8, face: 'worried' }],
     [1.6, { headTurn: 12 }],
   ],
-  heldR: (ts) => <group position={[0, -0.1, 0.06]} rotation={[ts > 0.25 ? PI : 0, 0, 0]}><FrozenMug /></group>,
+  mute: false,
 };
 const duvet: Shot = {
   id: 'duvet', t0: 17.95, t1: TEST_END,
-  cam: [[0, cam([-0.1, 1.6, 1.3], [0.22, 1.42, -0.35], 38)], [2.05, cam([-0.05, 1.58, 1.0], [0.22, 1.44, -0.35], 38), 'lin']],
+  cam: [[0, cam([-0.2, 1.45, 2.15], [0.2, 1.05, -0.35], 46)], [2.05, cam([-0.15, 1.45, 1.95], [0.2, 1.08, -0.35], 46), 'lin']],
   shake: [[0.0, 0.3]],
   sw: 1,
   set: (c) => (
@@ -214,7 +214,7 @@ const duvet: Shot = {
       <DuvetWrap p={[MX, 0, MZ]} />
       <group position={[MX - 0.02, 1.32 + 0.03 * Math.sin(c.ts * 9), MZ + 0.45]}>
         <mesh position={[0.075, 0.0, 0]} scale={[0.05, 0.045, 0.05]}><sphereGeometry args={[1, 14, 10]} /><meshStandardMaterial color="#8D5A3B" roughness={0.7} /></mesh>
-        <group position={[0, -0.05, 0]} rotation={[-2.3 * prog(c.ts, 0.15, 0.4, 'out'), 0, 0.1]}><FrozenMug /></group>
+        <group position={[0, -0.05, 0]} rotation={[-2.3 * prog(c.ts, 0.15, 0.4, 'out'), 0, 0.1]} scale={1.6}><FrozenMug /></group>
       </group>
       {coatPile}
     </Hallway>
