@@ -25,8 +25,7 @@ CB = os.path.join(HERE, "out", "chatterbox")
 #              ("drag", text, exaggeration, caption word, target seconds, stretch region (start, end) as fractions)
 #              ("pause", seconds)
 LINES = {
-    "L23": ("MUM", [("say", "No.", 0.5, "no"), ("pause", 0.25),
-                    ("drag", ["Nooooo.", "Noo."], 0.6, "Nooo.", 0.95, (0.25, 0.85))]),
+    # L23 (Mum) is Kokoro: her cloned voice mangled the drag (Whisper heard "Chin-hoo")
     "L23b": ("YOU", [("say", "No.", 0.5, "no"), ("pause", 0.25),
                      ("drag", ["Nooooo.", "Noo."], 0.6, "Nooo.", 0.95, (0.25, 0.85))]),
 }

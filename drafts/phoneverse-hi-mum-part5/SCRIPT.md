@@ -155,3 +155,18 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 5. "Cheers, Bisc–": render the full line in Kokoro and chop it at the "c", as in Part 4, then put the tag beep over the cut.
 
 *Log: 29 Nov 2026 · Phoneverse "Cheers, Biscuit" Part 5 · "Hi Mum" new-number scam, where the text knows real details; call the new number, code word, 7726 · target 70 s · Worth keeping (old-iPad sync).*
+
+## Voicing notes (29 Nov)
+- **Rough mix:** 64.8 s with voices and music beds (no SFX yet). On the AAC preview it measures -14.8 LUFS, true peak -2.3 dBTP and loudness range 4.2 LU.
+- **Voices:**
+  - Kokoro for most lines.
+  - Chatterbox for L07, L17, L19 and L21 (4 takes each; Whisper picked the best).
+  - Drag pieces for You's L23b.
+- **L01:** Biscuit's put-on "daughter" voice is `bm_fable` at -3 +5 = **+2 semitones**.
+- **L23 (Mum):** Chatterbox's Mum clone mangled the drag (Whisper heard "Chin-hoo"), and so did plain Kokoro "no. no." (heard as a swear). The fix:
+  1. one Kokoro "no." take, onset trimmed;
+  2. the same take again, time-stretched to 0.95 s with the pitch kept.
+
+  Whisper now hears "No! No!".
+- **Mix:** the limiter ceiling is -2.5 dB, because Jess's L17 shriek overshot by 1.3 dB after AAC.
+- **Whisper flags left as they are (spelling only):** "Mumsy", "85 quids", "codeword", "7-726".

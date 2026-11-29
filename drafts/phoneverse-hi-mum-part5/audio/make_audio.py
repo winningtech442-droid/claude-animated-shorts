@@ -48,7 +48,7 @@ LEVEL = {"normal": -16.0, "shout": -14.5, "aside": -18.5, "distant": -18.0, "pho
 # ------------------------------------------------------------------ effect presets (ffmpeg filter chains)
 FX = {
     None: "",
-    "shout": "highpass=f=110,acompressor=threshold=0.08:ratio=5:attack=4:release=90:makeup=2",
+    "shout": "highpass=f=110,acompressor=threshold=0.08:ratio=5:attack=1:release=90:makeup=2,alimiter=limit=0.7:attack=1:release=40:level=false",
     "close": "highpass=f=70,lowpass=f=7000,acompressor=threshold=0.1:ratio=3:attack=10:release=150:makeup=1.5",
 }
 
@@ -56,12 +56,12 @@ L = []
 
 
 def line(id_, who, scene, text, tts, speed=1.0, pitch=0.0, level="normal", fx=None, gap=0.12, lips="ON", emotion="",
-         bleep=None, alts=(), engine="kokoro", pauses=None, cut=None):
+         bleep=None, alts=(), engine="kokoro", pauses=None, cut=None, drag=None):
     # pauses: {word: seconds} = a deliberate silence right after that word. engine="chatterbox": the take comes from
     # chatterbox_lines.py or drag_lines.py (out/chatterbox/<id>.wav). gap: seconds of air before the line (room for
     # the text pings, the dive, the call), negative = talk over the previous line.
     L.append(dict(id=id_, who=who, scene=scene, text=text, tts=tts, speed=speed, pitch=pitch, level=level, fx=fx,
-                  gap=gap, lips=lips, emotion=emotion, bleep=bleep, alts=list(alts), engine=engine, pauses=pauses or {}, cut=cut))
+                  gap=gap, lips=lips, emotion=emotion, bleep=bleep, alts=list(alts), engine=engine, pauses=pauses or {}, cut=cut, drag=drag))
 
 
 P1 = os.path.join(HERE, "..", "..", "phoneverse-found-text", "audio", "out")
@@ -76,7 +76,7 @@ line("L01", "HOODED", "den", "Hi Mumsie! I lost my phone AGAIN 🙄 this is my n
 # Beat 2: the kitchen (ping 1 before L02, ping 2 before L04)
 line("L02", "MUM", "kitchen", "Lost her phone again. Course she has.", "lost her phone [again](+2). course she has.",
      speed=1.0, gap=1.2, emotion="fond eye-roll, mince pies out of the oven")
-line("L03", "MUM", "kitchen", "Mumsie?..", "[mumsie](+2)?", speed=0.85, gap=0.35,
+line("L03", "MUM", "kitchen", "Mumsie?..", "mumsie?", speed=0.9, gap=0.35,
      emotion="puzzled squint melting into a soft smile")
 line("L04", "MUM", "kitchen", "Eighty-five quid. Fine. I know how phones work.",
      "eighty-five quid. fine. I [know](+2) how phones work.", speed=1.02, gap=1.3,
@@ -118,7 +118,7 @@ line("L16", "MUM", "kitchen", "Then forward the text to seven-seven-two-six.",
      "then forward the text to seven, seven, two, [six](+2).", speed=1.02, gap=0.25, lips="OFF",
      emotion="over the forward-to-7726 insert")
 # Beat 8: too late
-line("L17", "JESS", "kitchen", "MUM! Don't pay anything!", "Mum! Don't pay anything!", level="shout", gap=0.6,
+line("L17", "JESS", "kitchen", "MUM! Don't pay anything!", "Mum! Don't pay anything!", level="shout", fx="shout", gap=0.6,
      emotion="back door bursts open, presents everywhere, full shriek", engine="chatterbox")
 line("L18", "YOU", "kitchen", "It's not Jess, it's–", "it's not jess, it's", speed=1.15, gap=0.05,
      emotion="breathless; flinches as the kettle clicks off")
@@ -131,8 +131,8 @@ line("L21", "JESS", "kitchen", "...We've got a code word?", "we've got a code wo
 line("L22", "JESS", "kitchen", "Ooh! Can it be Biscuit?", "ooh! can it be [biscuit](+2)?", speed=1.1, pitch=1.0, gap=0.3,
      emotion="brightening instantly")
 # Mum and You together: "No." short, then "Nooo" dragged (house rule). Two takes laid 0.15 s apart
-line("L23", "MUM", "kitchen", "No. Nooo.", "no. no.", gap=0.3, emotion="in unison with You, flat then dragged. Hard cut",
-     engine="chatterbox")
+line("L23", "MUM", "kitchen", "No. Nooo.", "no.", speed=0.9, gap=0.3, drag=("dup", 0.95),
+     emotion="in unison with You, flat then dragged. Hard cut")  # Chatterbox's Mum clone mangled the drag: Kokoro
 line("L23b", "YOU", "kitchen", "No. Nooo.", "no. no.", gap=-5.0, emotion="in unison with Mum", engine="chatterbox")
 END_HOLD = 0.35  # then black
 
@@ -278,6 +278,33 @@ def make_line(pipe, ln, tts=None):
         x = x.copy(); x[cut - f:cut] *= np.linspace(1, 0, f)
         x = np.concatenate([x[:cut], np.zeros(int(secs * KSR)), x[cut:]])
         toks = [dict(t, start=t["start"] + secs, end=t["end"] + secs) if i > k else t for i, t in enumerate(toks)]
+    if ln.get("drag"):  # house rule: the repeated word's 2nd time is dragged. Stretch its vowel (pitch kept) to N s
+        k, secs = ln["drag"]
+        if k == "dup":  # the line is one word: say it, pause, then say the SAME take again, dragged (no joins to hear)
+            gap = np.zeros(int(0.25 * KSR))
+            w = toks[0]
+            c0 = int(max(0.0, w["start"] - 0.02) * KSR)  # drop the breathy onset Whisper hears as "to"
+            x = x[c0:]
+            w = dict(w, start=w["start"] - c0 / KSR, end=w["end"] - c0 / KSR)
+            x = np.concatenate([x, gap, x])
+            off = (len(x) - (len(x) - len(gap)) // 2) / KSR
+            toks = [w, dict(w, start=w["start"] + off, end=w["end"] + off)]
+            k = 1
+        t0 = toks[k]
+        i0, i1 = int(t0["start"] * KSR), int(min(len(x) / KSR, t0["end"] + 0.05) * KSR)
+        seg = x[i0:i1]
+        fac = max(0.25, min(1.0, len(seg) / KSR / secs))
+        parts, r = [], fac
+        while r < 0.5:
+            parts.append("atempo=0.5"); r /= 0.5
+        parts.append(f"atempo={r:.4f}")
+        y = ffmpeg_fx(seg, KSR, ",".join(parts))
+        f = int(0.03 * KSR); y[-f:] *= np.linspace(1, 0, f)
+        d = len(y) / KSR - len(seg) / KSR
+        x = np.concatenate([x[:i0], y, x[i1:]])
+        toks = [dict(t, end=t["end"] + d) if i == k else dict(t, start=t["start"] + d, end=t["end"] + d) if i > k else t
+                for i, t in enumerate(toks)]
+        toks[k]["text"] = "Nooo."
     if ln["bleep"]:
         hit = [t for t in toks if t["text"].lower().strip(".,!?") == ln["bleep"]]
         if hit:
@@ -455,7 +482,7 @@ def main():
     music *= dbg(duck_db)[None, :]
     mix = np.stack([voice, voice]) + music
     mix *= dbg(-14.0 - integrated(mix))
-    mix = tp_limit(mix, -1.5)  # true peak stays under -1 dBTP after encoding
+    mix = tp_limit(mix, -2.5)  # true peak stays under -1 dBTP after AAC (Jess's shout overshot by 1.3 dB at -1.5)
     write_wav(os.path.join(OUT, "music_ducked.wav"), music, bits=24)
     write_wav(os.path.join(OUT, "rough_mix.wav"), mix, bits=24)
     print(f"\nTotal {total:.1f} s | voice {integrated(np.stack([voice, voice])):.1f} LUFS | "
