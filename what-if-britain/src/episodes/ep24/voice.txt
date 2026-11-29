@@ -10,7 +10,7 @@ narrator|0.7|0.3|0.3|Who gave him a *rolling* pin?
 producer|0.9|0.3|0.9|Oh bloody... His *pin*'s going.|talkback,bleep=bloody
 # DROP: the switched hallway, snowing indoors.
 alfie|0.7|0.4|0.6|Why's it *snowing* indoors?
-mate|0.8|0.5|2.0|Where's the *gas* gone?
+mate|0.8|0.5|2.8|Where's the *gas* gone?
 # WHAT IF BRITAIN
 narrator|0.6|0.5|1.9|What if Britain actually *ran out* of gas in January?
 # LADDER beat 1: the gas store on the cliff
@@ -23,7 +23,7 @@ storekeeper|0.6|0.5|1.2|Pipes and *ships*. Every single day.
 mate|0.9|0.4|0.4|Who else is *buying* it?
 alfie|1.0|0.3|1.4|It's *tripled*!
 # LADDER beat 3: the Post Office queue
-nan|0.6|0.5|0.3|Up *four hundred* and forty-three.
+nan|0.6|0.5|0.3|Up *four* hundred and forty-three.
 alfie|0.7|0.4|1.4|But it's *capped*, isn't it?
 # TWIST
 nan|0.6|0.5|0.3|...that the price cap doesn't cap your *bill*.
@@ -33,4 +33,4 @@ alfie|0.9|0.3|0.2|So the gas never runs *out*?
 nan|0.5|0.5|0.8|No, love. The *money* does.
 # CLIFFHANGER
 producer|1.1|0.3|0.15|Cut his *feed*! Now!|talkback
-nan|1.2|0.3|0.0|Your grandad fitted this meter in nineteen seventy-five he|cut=five@0.4
+nan|1.2|0.3|0.0|Your grandad fitted this meter in nineteen seventy five he|cut=five@0.45

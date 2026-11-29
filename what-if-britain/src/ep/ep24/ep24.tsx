@@ -4,6 +4,7 @@
 import React from 'react';
 import words from '../../episodes/ep24/words.json';
 import { makeEpisode3, cam, Shot, Actor, prog, lerp } from '../kit3';
+import { ACT2, TITLE, BLACK_AT, TOTAL } from './act2';
 import { Hallway, Booth, Clipboard, Mug, FallingNote, RollingPin, NoteRoll, DuvetWrap, FrozenMug, CUP, HOOKS } from './sets';
 
 const PI = Math.PI;
@@ -71,7 +72,7 @@ const wide: Shot = {
     [T_HIT - 3.3, cam([0.22, 1.5, 2.0], [0.08, 1.0, -0.95], 54), 'lin'],
     [7.85 - 3.3, cam([0.2, 1.5, 1.98], [0.0, 0.98, -0.95], 54)],
   ],
-  shake: [[T_SPIT - 3.3, 0.8], [T_HIT + 0.32 - 3.3, 1.4]],
+  shake: [[T_SPIT - 3.3, 0.5], [T_HIT + 0.32 - 3.3, 0.6]],
   set: (c) => {
     const t = c.t;
     const land = t - (T_HIT + 0.32);
@@ -222,11 +223,23 @@ const duvet: Shot = {
   cast: [mateDuvet],
 };
 
+// QA (29 Nov): the slow move inside each shot was too small (44 % of frames read as held still). Every two-key camera
+// move starts 2.6x further back along the same path and ends on the approved framing, so each shot keeps drifting.
+const BOOST = 2.6;
+const boost = (sh: Shot): Shot => {
+  if (sh.cam.length !== 2) return sh;
+  const [[t0, c0, e0], [t1, c1, e1]] = sh.cam;
+  // start further back along the same path and end on the approved framing (never closer than it)
+  const L = (a: number[], b: number[]) => b.map((x, i) => x - (x - a[i]) * BOOST) as [number, number, number];
+  return { ...sh, cam: [[t0, { p: L(c0.p, c1.p), t: L(c0.t, c1.t), fov: c1.fov - (c1.fov - c0.fov) * BOOST }, e0], [t1, c1, e1 ?? 'lin']] };
+};
 export const ep24 = makeEpisode3({
   id: 'ep24',
-  shots: [cram, wide, peer, booth1, booth2, booth3, glow, snowing, duvet],
+  shots: [cram, wide, peer, booth1, booth2, booth3, glow, snowing, duvet, ...ACT2].map(boost),
   words: words as any,
-  total: TEST_END,
+  total: TOTAL,
+  title: TITLE,
+  blackAt: BLACK_AT,
   hook: { node: <>Winter's <span style={{ color: '#FFD43B' }}>gas money</span>?</>, until: 3.0 },
 });
 export const HOOKS_INFO = HOOKS;
