@@ -1,11 +1,16 @@
-# Phoneverse "Cheers, Biscuit" Part 4: hand-off brief
+# Phoneverse "Cheers, Biscuit" Part 5: hand-off brief
 
 Written at the end of the Part 3 session (29 Nov 2026) so a fresh session can carry on with nothing lost.
 Part 3 ("Free Upgrade", 74 s) is finished and delivered: `phoneverse_3d_studio/final/cheers_biscuit_part3.mp4`
 (gitignored; regenerate with `render/compose_part3.py --encode 0 1784`).
 
+**Part 4 already exists:** "Aeroplane Mode", made in a separate chat and rendering on branch `ccr-153d7de5-k0e2jn`.
+Read its script before anything else:
+`git fetch origin ccr-153d7de5-k0e2jn && git show FETCH_HEAD:drafts/phoneverse-cheers-biscuit-part4/SCRIPT.md`.
+Part 5 must follow on from Part 4 and must not repeat it.
+
 ## Where we are
-- The user approved **Part 4 = "Hi Mum, new number"**. Nothing else is decided yet.
+- The user approved **Part 5 = "Hi Mum, new number"**. Nothing else is decided yet.
 - **Next step:** run the script questionnaire (skill `faceless-shorts-script`), **one question at a time, each with your
   recommended answer**, then write the full script. After that, the user makes line corrections, says "voice it", and
   later says "Approved". Only then animate (skill `faceless-shorts-studio-standards`, then QC with `faceless-shorts-qc`).
@@ -34,17 +39,30 @@ Part 3 ("Free Upgrade", 74 s) is finished and delivered: `phoneverse_3d_studio/f
 | 1 | Phone snatched on Oxford Street. Months later a fake "your phone's been found" text leads to a fake Apple login | The text is phishing. With your password they lift Activation Lock | Jess types You's password into the fake page. "JESS!" | — |
 | 2 | Gang has the password. They use Find Devices on iCloud.com (no code needed) to erase her new phone | Change password, Remove Other Devices, sign out of browsers | Race against clicks. She wins and steals his line "Cheers, Biscuit." Threat text: "We know where Jess lives." Jess reveals her new password is **Biscuit124** | CLICKS TO ERASE 3→2→1, cracks |
 | 3 | Fake network "free upgrade" call. Jess reads out a code, and it moves her number to his SIM (SIM swap) | Networks never ask you to read out a code. Ring your network from another phone using the official number, then your bank | Slow-motion mistake, then the fix. A "bank" rings and Jess hangs up to ring back: "Then they won't mind, will they?" | CODE READ OUT boxes, then NO SERVICE |
+| 4 | **"Aeroplane Mode"** (separate chat). At a Christmas market at dusk, the hooded figure ("Biscuit") snatches both phones and switches Jess's to aeroplane mode from the lock screen. You's phone won't open, so it stays live | Turn off Control Centre on the lock screen (iPhone) and turn on Offline Device Lock (Android). Don't go round there yourself; ring the police | **You leads.** Her live dot leads to the den. Blue lights hit the window mid-line: "Cheers, Bisc–". Hard cut | LAST SEEN rows: JESS frozen grey, YOU ● LIVE |
 
 **Already used, so don't reuse:**
 - phishing links and password pages (1-2);
-- reading out codes (3). The WhatsApp "send me the code" takeover was rejected for this reason.
+- reading out codes (3). The WhatsApp "send me the code" takeover was rejected for this reason;
+- lock-screen settings and a physical snatch (4).
+
+**Part 4 left the gang with police at the den door.** Part 5's premise has to account for that. For example:
+- Biscuit is out on bail;
+- someone else in the gang sends the texts;
+- the texts come from phone data they'd already harvested.
+
+Put the options to the user.
+
+**Retention data from the Part 4 chat:** the channel's theft videos hold 52-58% at 3 s; scam explainers hold 18-43%.
+"Hi Mum" is a scam, so it needs a very strong visual hook in the first 3 s. Raise this with the user early in the questionnaire.
 
 **Callbacks the audience knows:**
 - **"PART N" tag** for 2 s on the cold open.
-- **"Oi, camera!"** You orders the camera and it dives through a phone, earpiece or screen into the gang's **den**. It has happened three times and is the series' signature move.
-- **The den:** hooded figure (Rocketbox Male_Adult_06, hood, gloves, headset), **face never shown**.
-- **The cyclist flinch** (You clutches her phone after the Part 1 snatch).
-- **Biscuit123/124:** Jess's predictable passwords. Save the payoff for **Part 5**, already pitched as the Biscuit124 email takeover.
+- **"Oi, camera!"** Someone orders the camera and it dives through a phone, earpiece, screen or watch into the gang's **den**. It has happened four times and is the series' signature move. In Part 4 Jess said it for the first time.
+- **The den:** hooded figure (Rocketbox Male_Adult_06, hood, gloves, headset), **face never shown**. He's called "Biscuit" from Part 4 on.
+- **The flinch:** a cyclist in Part 3 and a kid on a scooter in Part 4. You clutches her phone after the Part 1 snatch.
+- **"Cheers, Biscuit":** the catchphrase was cut off by blue lights at the end of Part 4.
+- **Biscuit123/124:** Jess's predictable passwords. The payoff is pitched as the Biscuit124 email takeover, now a **Part 6** candidate.
 - **No spoken "Part N+1" tease.** Instead, a pinned comment asks viewers what the gang should try on Jess next.
 
 **Cast:**
@@ -57,13 +75,13 @@ Part 3 ("Free Upgrade", 74 s) is finished and delivered: `phoneverse_3d_studio/f
 
 Big emotional lines use Chatterbox, cloned from the Kokoro refs.
 
-## Part 4 pitch (as approved, for the questionnaire to shape)
+## Part 5 pitch (as approved, for the questionnaire to shape)
 - **Premise:** the gang texts **Jess's mum**: "Hi Mum, lost my phone again, this is my new number. Can you pay this bill
-  for me?" After Parts 1-3 it's completely believable, because Jess really does keep losing phones and numbers. Mum is
+  for me?" After Parts 1-4 it's completely believable, because Jess really does keep losing phones and numbers. Mum is
   about to pay, and Jess and You have to stop her in time.
 - **Lesson:** never pay a "new number" without a voice check. Ring the old number, or ask something only they'd know,
   such as a **family code word**. Report scam texts by forwarding them to **7726**.
-- **What's new:** no link, no password, no code. It's a money scam aimed at someone else. New character (**Mum**: pick
+- **What's new:** no link, no password, no code, no snatch. It's a money scam aimed at someone else. New character (**Mum**: pick
   an older-looking Rocketbox model from the preview PNGs at
   `raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/<Name>/<Name>.png`, then add it
   with `RBX_EXTRA="<Name>:facial" bash .../setup_studio.sh rbx`). New main set (Mum's kitchen), plus the den. At most two locations.
@@ -84,7 +102,7 @@ Big emotional lines use Chatterbox, cloned from the Kokoro refs.
 - **Timing:** aim to post in early or mid December, while Christmas money requests are common.
 - **Unverified:** a Facebook post claimed SIM swaps were up 400%, but the original data wasn't found. Keep it out of captions.
 
-## Pipeline (copy Part 3's files as templates)
+## Pipeline (copy Part 3's files as templates; Part 4's `render/part4_scene.py` on its branch is the newest)
 **Audio**, in `drafts/phoneverse-cheers-biscuit-part3/audio/`:
 - `make_audio.py`: Kokoro lines, stems, mix and timeline.json. Run it in `.venv_kokoro`.
 - `chatterbox_lines.py`: 4 takes per big line; Whisper picks the best. Run it in `.venv_cb`.
