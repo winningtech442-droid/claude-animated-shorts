@@ -230,7 +230,7 @@ PIE = OD + Vector((-0.42, -0.6, 0.79))
 plate = cyl("dn_plate", 0.09, 0.008, PIE, mat("plate", (0.9, 0.9, 0.88), 0.3), verts=20)
 pie = empty("pie", PIE + Vector((0, 0, 0.02))); cyl("pie_b", 0.04, 0.03, (0, 0, 0), mat("pastry", (0.8, 0.55, 0.25), 0.7), verts=16, parent=pie)
 DEN_PH = {"JESS": OD + Vector((-0.12, -0.58, 0.79)), "YOU": OD + Vector((0.2, -0.56, 0.79))}
-lamp("dn_tube", "AREA", OD + Vector((0, 0.6, 3.0)), 55, (0.75, 0.9, 1.0), 1.4, OD + Vector((0, -0.6, 0.8)))
+lamp("dn_tube", "AREA", OD + Vector((0, 0.6, 3.0)), 120, (0.75, 0.9, 1.0), 1.4, OD + Vector((0, -0.6, 0.8)))
 box("dn_tube_glow", (1.2, 0.08, 0.04), OD + Vector((0, 0.6, 3.12)), emit_mat("dn_tubem", (0.8, 0.95, 1.0), 6))
 lamp("dn_rim", "AREA", OD + Vector((1.4, 1.6, 2.0)), 45, (0.5, 0.6, 1.0), 0.8, OD + Vector((0, 0, 1.2)))
 ph_glow_den = lamp("ph_glow_den", "POINT", DEN_PH["YOU"] + Vector((0, 0, 0.12)), 0.5, (0.6, 1.0, 0.75), 0.05, shadow=False); ph_glow_den.visible_camera = False
@@ -339,7 +339,7 @@ def mid2(): return (head_of("YOU") + head_of("JESS")) / 2
 # ---------------------------------------------------------------- market shots
 def sh_thumb(t):    # cold open: extreme close-up over his shoulder: a gloved thumb slides down a lit lock screen (fairy lights behind)
     p, n, up = phone_nup(JPH); u = ramp(t, 0.0, S["L02"] - 0.45); _, RH = body_frame(HOOD)
-    eye = p + n * lerp(0.2, 0.16, u) + RH * 0.15 + up * 0.03
+    eye = p + n * lerp(0.2, 0.17, u) - RH * 0.13 + up * 0.03
     return cam_of(eye, p + up * 0.01, 36, p)
 def sh_crane(t):    # crane down through the stall's fairy lights to a two-shot over the counter (from behind the counter)
     u = ease(ramp(t, S["L02"] - 0.45, S["L02"] + 1.4)); m = mid2()
@@ -351,15 +351,15 @@ def sh_mugs(t):     # two-shot from the left: Jess hands You a mug; behind them 
     m = mid2(); u = ramp(t, S["L04"], T_TURNBACK)
     return cam_of(Vector((0.05 + 0.1 * u, -2.7, 1.5)), Vector((0.55, -0.15, 1.2)), 24, m)
 def sh_empty(t):    # over You's shoulder onto the empty counter; snap zoom
-    hY = head_of("YOU"); tgt = Vector((1.0, 0.3, 1.1)); u = ramp(t, S["L05"] + 0.3, S["L05"] + 0.6)
-    eye = hY + Vector((-0.35, -0.55, 0.12)); return cam_of(eye, tgt.lerp(hY, 0.15 * (1 - u)), lerp(30, 52, u), tgt)
+    tgt = Vector((1.02, 0.28, 1.08)); u = ramp(t, S["L05"] + 0.3, S["L05"] + 0.6)
+    eye = Vector((0.15, -1.65, 1.62)); return cam_of(eye, tgt + Vector((-0.25, -0.2, 0.25)) * (1 - u), lerp(26, 44, u), tgt)
 def sh_swj(t):      # over his right shoulder onto Jess's phone while he walks: swipe down, the plane, dark
-    p, n, up = phone_nup(JPH); _, RH = body_frame(HOOD); return cam_of(p + n * 0.17 + RH * 0.15 + up * 0.03, p, 34, p)
+    p, n, up = phone_nup(JPH); _, RH = body_frame(HOOD); return cam_of(p + n * 0.18 - RH * 0.13 + up * 0.03, p, 34, p)
 def sh_walkaway(t): # tracking over his shoulder as he walks through the crowd, phone in hand
     hd = head_of("HOOD"); F, Rt = body_frame(HOOD)
     return cam_of(hd - F * 1.25 + Rt * 0.55 + Vector((0, 0, 0.12)), hd + F * 1.6 + Vector((0, 0, -0.4)), 32, hd + F * 0.4)
 def sh_swy(t):      # insert on You's phone: swipe down, nothing; again, nothing
-    p, n, up = phone_nup(NEW); _, RH = body_frame(HOOD); return cam_of(p + n * 0.17 + RH * 0.15 + up * 0.03, p, 34, p)
+    p, n, up = phone_nup(NEW); _, RH = body_frame(HOOD); return cam_of(p + n * 0.18 - RH * 0.13 + up * 0.03, p, 34, p)
 def sh_stuff(t):    # medium wide from the front: he shrugs, shoves both phones in his bag, melts into the crowd
     hd = head_of("HOOD"); F, Rt = body_frame(HOOD)
     return cam_of(hd + F * 3.2 + Rt * 0.6 + Vector((0, 0, -0.25)), hd + Vector((0, 0, -0.55)), 30, hd)
@@ -386,10 +386,10 @@ def sh_insert(t):   # compose_part4.py covers this span with the full-screen set
 def sh_shriek(t):   # wide enough for the pigeons: Jess shrieks, they scatter off the stall roof
     m = mid2(); return cam_of(Vector((m.x + 0.35, -2.75, 1.35)), m + Vector((0.2, 0.2, 0.1)), 26, m)
 def sh_slam(t):     # two-shot: Jess slams her mug down and rolls up her sleeves; You grabs her arm
-    m = mid2(); return cam_of(Vector((m.x - 0.15, -2.15, 1.42)), m + Vector((0, 0, -0.22)), 30, m)
+    m = mid2(); return cam_of(Vector((m.x + 1.2, -2.3, 1.42)), m + Vector((0, 0.1, -0.25)), 26, m)
 def sh_grab(t):
     m = mid2(); u = ramp(t, S["L20"], S["L22"])
-    return cam_of(Vector((m.x - 0.25 + 0.1 * u, -1.75 + 0.2 * u, 1.45)), m + Vector((0, 0, -0.16)), lerp(32, 36, u), m)
+    return cam_of(Vector((m.x - 1.45 + 0.15 * u, -2.0 + 0.15 * u, 1.48)), m + Vector((0, 0, -0.18)), lerp(28, 31, u), m)
 def sh_oi(t):       # Jess glares straight down the lens
     hJ = head_of("JESS"); F, Rt = body_frame(C["JESS"]); u = ramp(t, S["L22"], DIVE)
     return cam_of(hJ + F * (0.85 - 0.2 * u) + Rt * 0.12 + Vector((0, 0, -0.04)), hJ + Vector((0, 0, -0.02)), 40, hJ)
@@ -401,7 +401,7 @@ def sh_dive(t):     # from Jess's face down onto You's raised watch, then into t
     return cam_of(start.lerp(end, u), hJ.lerp(p, min(1.0, u * 1.5)), lerp(40, 26, u), p)
 def sh_call(t):     # back at the market: You talks into her watch; Jess leans in shouting
     m = mid2(); u = ramp(t, T_BACK, T_PAY)
-    return cam_of(Vector((m.x + 0.1, -1.55 + 0.15 * u, 1.48)), m + Vector((0, 0, -0.12)), lerp(34, 38, u), m)
+    return cam_of(Vector((m.x + 1.45 - 0.1 * u, -2.05 + 0.15 * u, 1.48)), m + Vector((0, 0, -0.15)), lerp(28, 31, u), m)
 # ---------------------------------------------------------------- den shots
 def sh_den(t):      # out of You's phone screen (face up on the bench), rising past his shoulder: he tips the bag out, eats a pie
     u = ease(clamp((t - T_DEN) / 1.6)); p = DEN_PH["YOU"]; hd = head_of("HOOD")
@@ -429,7 +429,7 @@ def shot_at(t):
     return SHOTS[0] if t < SHOTS[0][1] else SHOTS[-1]
 DEN_SHOTS = ("den", "payoff")
 CLOSE = ("thumb", "swj", "swy", "watch", "dive", "den")
-INSERT_SPANS = [(S["L16"] - 0.1, S["L18"] - 0.05)]     # compose shows the settings inserts; render these frames at low cost
+INSERT_SPANS = [(S["L16"] - 0.1, S["L18"] - 0.05), (S["L08"] - 0.15, S["L09"] - 0.05), (DIVE + 0.1, T_DEN)]     # compose shows the settings inserts; render these frames at low cost
 
 # =====================================================================================================================
 # screens
@@ -627,7 +627,7 @@ def set_frame(t, cam_loc=None):
     look_at(J, lookJ, 0.85)
     hY, hJ = head_of("YOU"), head_of("JESS")
     # ---- winter dressing on the bones
-    SCARF.location = OFFSTAGE; wear_head(BOBBLE, J, 0.135)
+    SCARF.location = OFFSTAGE; wear_head(BOBBLE, J, 0.2); BOBBLE.scale = (0.9, 0.9, 0.9)
     # ---- Jess: both phones in her hands, slaps them down, picks up the mugs, hands You one, slams hers down, sleeves
     if t < T_DOWN:
         k = ramp(t, T_DOWN - 0.45, T_DOWN)
@@ -736,7 +736,7 @@ def set_cam(t):
     cam.location = p; cam.rotation_euler = (tg - p).to_track_quat("-Z", "Y").to_euler()
     cam.data.lens = lens; cam.data.dof.focus_distance = max(0.03, (foc - p).length)
     cam.data.dof.aperture_fstop = (8.0 if name in ("watch", "dive") else 5.6) if name in CLOSE else 2.8
-    fill_d.energy = 4 if name in DEN_SHOTS else (8 if name in CLOSE else (12 if name in ("walkaway", "stuff") else 55))
+    fill_d.energy = 18 if name in DEN_SHOTS else (8 if name in CLOSE else (12 if name in ("walkaway", "stuff") else 55))
     return name
 
 sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = a.samples; sc.cycles.use_denoising = True
@@ -753,6 +753,11 @@ def render_frame(f, path, samples=None):
     sc.render.filepath = os.path.abspath(path)
     sc.cycles.samples = samples or a.samples
     if any(t0 <= t < t1 for t0, t1 in INSERT_SPANS): sc.cycles.samples = 2           # hidden under the settings inserts
+    if os.environ.get("DBG") == "3":
+        pp = JPH.matrix_world.translation; dirc = (cam.matrix_world.to_3x3() @ Vector((0, 0, -1))).normalized()
+        print("DBG3", f, shot, "cam", tuple(round(v, 3) for v in cam.location), "phone", tuple(round(v, 3) for v in pp),
+              "angle_to_phone", round(math.degrees(dirc.angle((pp - cam.location).normalized())), 1), "dist", round((pp - cam.location).length, 3),
+              "hood_head", tuple(round(v, 3) for v in head_of("HOOD")), flush=True); return
     if os.environ.get("DBG") == "2":
         print("DBG", f, shot, tuple(round(v, 3) for v in cam.location), "dYOU", round((cam.location - head_of("YOU")).length, 3),
               "dJESS", round((cam.location - head_of("JESS")).length, 3), "dHOOD", round((cam.location - head_of("HOOD")).length, 3), flush=True); return

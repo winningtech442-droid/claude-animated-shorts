@@ -43,7 +43,8 @@ def Wd(line, word, nth=0, end=False):
 # the same anchors as part4_scene.py
 T_PLANE = S["L06"] - 0.4
 T_STOPDOT = S["L19"] - 0.35
-DIVE = E["L22"] + 0.05; T_DEN = S["L23"] - 0.2; ZOOM = (DIVE + 0.55, T_DEN)
+DIVE = E["L22"] + 0.05; T_DEN = S["L23"] - 0.2; ZOOM = (DIVE + 0.1, T_DEN)
+WATCH_INS = (S["L08"] - 0.15, S["L09"] - 0.05)
 T_BACK = S["L25"] - 0.35; T_PAY = E["L26"] + 0.1
 T_KNOCK = E["L27"]; T_BLACK = T_KNOCK + 0.06
 T_END = E["L27"] + 0.45
@@ -110,7 +111,7 @@ def tag(img, t):
 
 def last_seen(img, t):
     """the LAST SEEN counter: from the Aeroplane Mode tap to the end; hidden under the inserts; frozen on the payoff"""
-    if t < T_PLANE + 0.1 or INS1[0] <= t < INS2[1] or ZOOM[0] <= t < ZOOM[1]: return img
+    if t < T_PLANE + 0.1 or INS1[0] <= t < INS2[1] or ZOOM[0] <= t < ZOOM[1] or WATCH_INS[0] <= t < WATCH_INS[1]: return img
     tt_ = min(t, T_PAY + 0.3)
     jm = jess_min(tt_); js = "now" if jm <= 0 else f"{jm} min ago"
     pulse = 0.5 + 0.5 * math.sin(tt_ * 6) if t < T_PAY else 0.0
@@ -150,12 +151,31 @@ def zoom(img, t):
     return full
 
 
+def watch_frame(face, bg):
+    """the watch face, big, in a dark bezel with a strap, over the scene blurred and darkened"""
+    base = bg.filter(ImageFilter.GaussianBlur(22)); base = Image.blend(base, Image.new("RGB", base.size, (0, 0, 0)), 0.45)
+    d = ImageDraw.Draw(base); fw = 820; fh = int(fw * face.height / face.width); x0, y0 = (W - fw) // 2, int(H * 0.36 - fh / 2)
+    d.rounded_rectangle((x0 - 150, y0 - 520, x0 + fw + 150, y0 + fh + 520), 120, fill=(28, 28, 32))          # strap
+    d.rounded_rectangle((x0 - 60, y0 - 60, x0 + fw + 60, y0 + fh + 60), 150, fill=(12, 12, 14), outline=(70, 70, 78), width=10)
+    m = Image.new("L", (fw, fh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, fw, fh), 110, fill=255)
+    base.paste(face.resize((fw, fh), Image.BICUBIC), (x0, y0), m)
+    return base
+
+
+def watch_insert(img, t):
+    """You checks Find My on her watch: both dots, full screen"""
+    if not (WATCH_INS[0] <= t < WATCH_INS[1]): return img
+    face = UI.watch_map(jess_min(t), you_route(t), t >= T_STOPDOT, 0.5 + 0.5 * math.sin(t * 6))
+    out = watch_frame(face, img); a_ = min(1.0, (t - WATCH_INS[0]) / 0.1)
+    return Image.blend(img, out, a_) if a_ < 1 else out
+
+
 def black(img, t):
     return Image.new("RGB", (W, H), (0, 0, 0)) if t >= T_BLACK else img
 
 
 def compose(img, t):
-    img = inserts(img, t); img = zoom(img, t); img = last_seen(img, t); img = tag(img, t); img = caption(img, t)
+    img = inserts(img, t); img = watch_insert(img, t); img = zoom(img, t); img = last_seen(img, t); img = tag(img, t); img = caption(img, t)
     return black(img, t)
 
 
