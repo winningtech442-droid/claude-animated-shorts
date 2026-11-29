@@ -15,7 +15,7 @@
 ## Cast
 | Character | Model | Voice | Engine |
 |---|---|---|---|
-| **Mum** (leads) | Rocketbox **Female_Adult_02** (pick on the casting sheet), white jumper and denim skirt, Christmas apron, reading glasses on her head | `bf_alice` -1 semitone, warm, a bit posh (to test) | Kokoro; Chatterbox for L07, L12 and L19 |
+| **Mum** (leads) | Rocketbox **Female_Adult_02** (approved), white jumper and denim skirt, Christmas apron, reading glasses on her head | `bf_alice` -1 semitone, warm, a bit posh (to test) | Kokoro; Chatterbox for L07, L12 and L19 |
 | **Jess** | Female_Adult_15, navy shirt + bobble hat, arms full of presents | `bf_isabella` +0.5 | Kokoro; Chatterbox for L17 and L21 |
 | **You** | Female_Adult_01, pink shirt, winter coat | `bf_emma` | Kokoro |
 | **Biscuit** | Male_Adult_06, hood and gloves, **ankle tag**, face never shown | `bm_fable` -3, real voice | Kokoro |
@@ -28,7 +28,7 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 ### Beat 1: cold open (0:00-0:03)
 | # | Who | Line | Emotion | Lips |
 |---|---|---|---|---|
-| L01 | BISCUIT | Hi Mumsie! I lost my phone AGAIN 🙄 this is my *new* number... | Reading it aloud as he types, in a sickly-sweet put-on "daughter" voice, smug underneath. "AGAIN" dragged with an eye-roll. Over gloved thumbs typing on Jess's phone (her bobble-hat selfie as wallpaper), with the ankle tag blinking at the bottom of frame. (The emoji is on screen only; strip it from the TTS text) | OFF |
+| L01 | BISCUIT | Hi Mumsie! I lost my phone AGAIN 🙄 this is my *new* number... | Reading it aloud as he types, in a sickly-sweet put-on "daughter" voice, smug underneath. "AGAIN" dragged with an eye-roll. Over gloved thumbs typing on a cheap burner phone. Propped beside it: **Jess's old iPad** (bobble-hat sticker on the case) showing her synced chats with "Mumsie 💕". The ankle tag blinks blinking at the bottom of frame. (The emoji is on screen only; strip it from the TTS text) | OFF |
 
 ### Beat 2: the kitchen (0:03-0:13)
 | # | Who | Line | Emotion | Lips |
@@ -44,7 +44,7 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 |---|---|---|---|---|
 | — | [TEXT] | "ta mum ❤️ also need £340 for the flat deposit. still shaking after the market 😢" | Ping. **£ ASKED: £340** | — |
 | L05 | MUM | The market! She *told* me about the market. | Worried now, hand on her chest. **The text knows things, part 2** | **ON** |
-| L06 | BISCUIT | It's all in her messages. Every little *thing*. | Smug voice-over, scrolling Jess's chats on the gloved-thumb insert | OFF |
+| L06 | BISCUIT | It's all in her messages. Every little *thing*. | Smug voice-over. Insert: a gloved finger scrolling Jess's synced chats on her old iPad (market photos, "Mumsie 💕") | OFF |
 
 ### Beat 4: the push (0:22-0:33)
 | # | Who | Line | Emotion | Lips |
@@ -58,7 +58,7 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 | # | Who | Line | Emotion | Lips |
 |---|---|---|---|---|
 | L10 | MUM | Right. Oi, camera. Who *is* this? | An order, glaring down the lens over her glasses. **The first time Mum says it** | **ON** |
-| L11 | BISCUIT | Come on, Mumsie. Press *send*. | Den. Leaning into Jess's phone, the ankle tag blinking green | OFF |
+| L11 | BISCUIT | Come on, Mumsie. Press *send*. | Den. Leaning into the burner phone, Jess's iPad glowing beside it, the ankle tag blinking green | OFF |
 | L12 | BISCUIT | Cheers, Bisc– | His own ankle tag **BEEPS** and cuts him off. He glares at it | OFF |
 
 ### Beat 6: the check (0:42-0:52)
@@ -90,17 +90,18 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 ## Beat table (what the viewer sees)
 | Beat | Time | What happens on screen | Camera | Counter | Sound | Faces and poses |
 |---|---|---|---|---|---|---|
-| 1. Cold open | 0:00-0:03 | **Frame 1, already moving:** gloved thumbs typing "Hi Mumsie" on Jess's phone; the ankle tag blinks green at the bottom of frame | Extreme close-up, slow push-in on the thumbs | **£ ASKED: £0** (white) shows from frame 1 | Keyboard ticks; one tag-blink beep | Hood never shown |
+| 1. Cold open | 0:00-0:03 | **Frame 1, already moving:** gloved thumbs typing "Hi Mumsie" on a burner, Jess's old iPad propped beside it showing her chats; the ankle tag blinks green at the bottom of frame | Extreme close-up, slow push-in on the thumbs | **£ ASKED: £0** (white) shows from frame 1 | Keyboard ticks; one tag-blink beep | Hood never shown |
 | 2. Kitchen | 0:03-0:13 | Bright Christmas kitchen: cards on the fridge, a tray of mince pies. The phone on the kettle lights up with the bubble. Mum picks it up, charmed | **Opening shot:** a crane down past fairy lights over the window onto Mum; push-in on the phone | £0 → **£85** (counts up on the ping) | Phone ping (generic); oven door; tray clatter | Mum: fond → proud |
 | 3. Text knows | 0:13-0:22 | Bubble 2 arrives. Mum's hand goes to her chest. Insert: gloved thumb scrolling Jess's real chats (market photos, the "Mumsie" contact) | Over Mum's shoulder onto the screen; insert of the gloved thumb | **£340** | Ping; heartbeat thud on "market" | Mum: worried |
 | 4. The push | 0:22-0:33 | Bubble 3. The bank app opens and the SEND bar fills under her thumb. Through the window, Jess and You come up the path with presents | Slow push-in on the thumb; rack focus to the window | **£1,250** in red; SEND bar 0 → 80% | Ping; a rising tone under the bar | Mum: gulp → doubt |
-| 5. Oi, camera | 0:33-0:42 | Mum glares down the lens. **The camera dives into the "Mumsie 💕" bubble** and comes out of Jess's phone screen in the den. Biscuit leans in; the tag beeps mid-catchphrase | **One continuous dive** (1.2 s), then over his shoulder | Counter stays; bar at 95% | Bubble-pop whoosh; laptop hum; **tag BEEP** cuts the line | Hood never shown |
+| 5. Oi, camera | 0:33-0:42 | Mum glares down the lens. **The camera dives into the "Mumsie 💕" bubble** and comes out of the burner's screen in the den. Biscuit leans in; the tag beeps mid-catchphrase | **One continuous dive** (1.2 s), then over his shoulder | Counter stays; bar at 95% | Bubble-pop whoosh; laptop hum; **tag BEEP** cuts the line | Hood never shown |
 | 6. The check | 0:42-0:52 | Kitchen: **bar frozen at 99%**. Mum lifts her thumb and taps video call. Den: the phone buzzes; he declines in a panic. Kitchen: "camera's broken" bubble. Mum counts on her fingers. CANCELLED | Hard cut back; close-up on the thumb; 1 s den insert; push-in on Mum | Bar **99%** → cracks, CANCELLED; counter greys out | Video-call ring (generic); decline blip; glass-crack on CANCELLED | Mum: suspicion → deadly |
 | 7. The fix | 0:52-1:00 | Mum to camera; insert: the message forwarded to 7726 | Slow push-in on Mum; full-screen insert | Counter greyed | Whoosh on the forward | Mum: teacher |
 | 8. Too late | 1:00-1:11 | Door bursts open; Jess drops the presents. You flinches at the kettle click. Mum bites a mince pie. "Code word." Jess freezes, then brightens. Mum and You: "No." | Wide two-shot of the door; whip to Mum; push-in on Jess; **hard cut to black** on "Nooo" | Counter fades out | Door bang; presents thud; kettle click; **music stops dead** on the cut | Jess: panic → small → delight. You: wary. Mum: smug |
 
 **Screens to build** (PIL, generic, no real bank or messaging logos):
-- *Jess's phone in the den:* a chat with "Mumsie 💕", typing; her bobble-hat selfie as wallpaper.
+- *Den:* a burner phone typing to Mum; **Jess's old iPad** (bobble-hat sticker) showing her synced chats with "Mumsie 💕" and market photos.
+- *L03 overlay:* a quick pop-up label beside Mum's face, "Only Jess calls her: Mumsie 💕" (about 1.2 s).
 - *Mum's phone:* message bubbles from an unknown number (+44 7… shown, not saved as a contact); a generic bank app with a **SEND £1,250** bar; "Video calling…"; CANCELLED; forward to 7726.
 - *Counter:* £ ASKED in the top third, white → red at £1,250 → grey after the cancel.
 
@@ -126,10 +127,10 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 | L20 | Families agreeing a code word (a "safe phrase") | Promoted by UK banks' safe-phrase campaigns. **Find a current source before captioning** |
 
 **Dramatised (flag):**
-- Biscuit reading Jess's chats needs her phone unlocked. In Part 4 it was locked and in aeroplane mode. **Fix:** a caption saying her messages were synced to her old iPad, or we just accept it. **Needs a decision.**
+- **Decided (a):** Biscuit reads Jess's chats on her **old iPad**, which is still signed in and syncing her messages. It sits beside the burner he texts from. That's real: messages sync to every device signed into the same account. The caption tip is to sign out old tablets and laptops too.
 - Mum's bank would also show a "could this be a scam?" warning. That's real; we skip it for pace.
 
-**Caption (draft):** "'Hi Mum, new number' texts often know real details, and your kid may really have a new number. So don't ring the old one; call the NEW number and hear their voice. Can't or won't talk? Don't pay. Agree a family code word. Forward scam texts to 7726 (free). Mum, Jess and the bloke on bail are fictional. The scam isn't."
+**Caption (draft):** "'Hi Mum, new number' texts often know real details, and your kid may really have a new number. So don't ring the old one; call the NEW number and hear their voice. Can't or won't talk? Don't pay. Agree a family code word. Forward scam texts to 7726 (free). And sign out of old tablets and laptops: your messages may still be syncing to them. Mum, Jess and the bloke on bail are fictional. The scam isn't."
 
 **Pinned comment:** "Does YOUR family have a code word? (Don't tell us what it is 👀)"
 
@@ -141,16 +142,16 @@ Lips: **ON** = mouth visible and synced. **OFF** = voice-over, insert or back of
 | Lead (Mum) | **Worth keeping** | She's the one who works it out, not a victim. "I *know* how phones work" sets up the reversal |
 | Ending | **Worth keeping** | A payoff, not a recap. The code word is genuinely arguable in the comments. The Biscuit tease seeds Part 6 without spending it |
 | Facts | **Keep with a flag** | 7726 and the code-word source need first-party links before posting |
-| Continuity | **Risky: needs a decision** | How Biscuit reads Jess's chats from a locked phone (see the flag above) |
+| Continuity | **Worth keeping** | The old iPad explains how the text knows things, and it's a real, bonus tip |
 | Length | **Keep with a flag** | About 70 s estimated. Measure after voicing |
 
-**Overall: Worth keeping, with one decision (how Biscuit reads Jess's chats from a locked phone).**
+**Overall: Worth keeping.**
 
 **Fix list:**
-1. Decide how Biscuit reads Jess's chats from a locked phone.
-2. Approve Mum's model (casting sheet) and test `bf_alice` -1 for her voice.
+1. ~~Locked-phone hole~~ Decided: Jess's old iPad, still syncing.
+2. ~~Mum's model~~ Female_Adult_02 approved. Test `bf_alice` -1 for her voice.
 3. Confirm the 7726, Action Fraud and code-word sources.
 4. Chatterbox for L07, L12 (chopped mid-word), L17, L19 and L21, in lowercase.
 5. "Cheers, Bisc–": render the full line in Kokoro and chop it at the "c", as in Part 4, then put the tag beep over the cut.
 
-*Log: 29 Nov 2026 · Phoneverse "Cheers, Biscuit" Part 5 · "Hi Mum" new-number scam, where the text knows real details; call the new number, code word, 7726 · target 70 s · Worth keeping (one continuity decision).*
+*Log: 29 Nov 2026 · Phoneverse "Cheers, Biscuit" Part 5 · "Hi Mum" new-number scam, where the text knows real details; call the new number, code word, 7726 · target 70 s · Worth keeping (old-iPad sync).*
