@@ -407,9 +407,10 @@ def sh_hand(t): return orbit(t, S["L23"], S["L24"], -25, -5)
 def sh_site(t):     # insert: You's phone in Jess's hands, the network's fraud page, her thumb taps "Call fraud team"
     p, n, up = phone_nup(NEW); return cam_of(p + n * 0.2 + up * 0.02, p, 30, p)
 def sh_fixcall(t): return orbit(t, T_EAR2 - 0.3, T_DEADINS, -5, 25, 1.9)
-def sh_ring(t):     # insert over her shoulder: bars back, 'Your Bank?' rings
-    p, n, up = phone_nup(JPH); hJ = head_of("JESS")
-    eye = hJ + (p - hJ) * 0.25 + Vector((0.1, 0.1, 0.1)); return cam_of(eye, p, 34, p)
+JREAD = [None]      # where Jess's phone settles to read it (set each frame by the action code)
+def sh_ring(t):     # insert over her shoulder: bars back, 'Your Bank?' rings. The eye hangs off the settled phone spot,
+    p, n, up = phone_nup(JPH); hJ = head_of("JESS"); q = JREAD[0] if JREAD[0] is not None else p   # so it never sits in her arm while she lifts it
+    eye = hJ + (q - hJ) * 0.25 + Vector((0.1, 0.1, 0.1)); return cam_of(eye, q.lerp(p, 0.3), 34, q)
 def sh_payoff(t):   # slow push-in on Jess as she answers, then hangs up on the 'bank'
     hJ = head_of("JESS"); u = ramp(t, T_ANSWER, S["L30"])
     return cam_of(hJ + Vector((-0.6, -0.85 + 0.2 * u, -0.08)), hJ + Vector((0, 0, -0.02)), lerp(40, 48, u), hJ)
@@ -513,7 +514,9 @@ def set_frame(t, cam_loc=None):
     tap = sum(0.012 * max(0.0, 1 - abs(t - (tm + 0.3)) / 0.07) for tm, _ in DIGITS)
     muting = T_MUTE <= t < S["L14"] + 0.5 or T_UNMUTE <= t < T_UNMUTE + 0.35
     cup = HS.matrix_world @ Vector((-0.17, 0.0, -0.02))
-    if muting: hand_to(HOOD, "L", cup, (0, 0, -0.5))
+    if muting:   # taps a mute key at the keyboard's left edge (reaching for the headset cup swung his arm across the lens)
+        t0_ = T_MUTE if t < T_UNMUTE else T_UNMUTE; lift = 0.035 * math.sin(min(1.0, (t - t0_) / 0.3) * math.pi)
+        hand_to(HOOD, "L", LAP_C + Vector((-0.17, -0.05, 0.035 + lift)), (0, 0, -0.5))
     else: hand_to(HOOD, "L", LAP_C + Vector((-0.08, -0.03, 0.035 - tap)), (0, 0, -0.5))
     if shake_:
         k = ramp(t, T_DEAD, T_DEAD + 0.25); hp = HPH_REST.lerp(hd + fh * 0.32 + Vector((0, 0, -0.18)), k)
@@ -599,6 +602,7 @@ def set_frame(t, cam_loc=None):
     # ---- Jess: her phone (left hand), the bags (right hand)
     hJn = head_of("JESS")
     read_p = chJ + FJ * 0.34 - RJ * 0.08 + Vector((0, 0, 0.0))     # chest height: she reads looking down, her mouth stays visible
+    JREAD[0] = read_p.copy()
     if t < T_LOWER:
         at_ear(J, "L", JPH)
     elif t < T_RING - 0.1:
