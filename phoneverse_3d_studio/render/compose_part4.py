@@ -170,12 +170,77 @@ def watch_insert(img, t):
     return Image.blend(img, out, a_) if a_ < 1 else out
 
 
+# ---------------------------------------------------------------- the phone inserts (same anchors as part4_scene.py)
+T_SWJ = S["L06"] - 1.0; T_SWY1, T_SWY2 = S["L07"] - 1.15, S["L07"] - 0.55; T_STUFF = E["L07"] + 0.15
+PH_INS = [("cold", -1, S["L02"] - 0.45), ("jess", T_SWJ - 0.15, S["L06"] + 0.35), ("you", T_SWY1 - 0.25, T_STUFF - 0.05)]
+
+
+def glove(d, tip, ang=None):
+    """a black-gloved index finger reaching in from the top right, its tip at `tip`; the hand stays off the phone"""
+    dx, dy = 0.5, -0.866                              # from the tip back up the finger, toward the top-right corner
+    R_ = 58
+    for s in range(0, 560, 5):                        # the finger, slightly thicker toward the knuckle
+        x, y = tip[0] + dx * s, tip[1] + dy * s; r = R_ + 0.05 * s
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(16, 16, 19))
+    kx, ky = tip[0] + dx * 640, tip[1] + dy * 640    # the back of the hand and two folded fingers
+    d.ellipse((kx - 260, ky - 200, kx + 260, ky + 200), fill=(13, 13, 16))
+    for j, (ox, oy) in enumerate(((-150, 120), (-60, 190))):
+        d.ellipse((kx + ox - 80, ky + oy - 70, kx + ox + 80, ky + oy + 70), fill=(18, 18, 22))
+    d.arc((tip[0] - R_ + 10, tip[1] - R_ + 10, tip[0] + R_ - 10, tip[1] + R_ - 10), 140, 260, fill=(60, 60, 68), width=7)   # sheen on the fingertip
+    d.line((tip[0] + dx * 120 - 30, tip[1] + dy * 120 - 10, tip[0] + dx * 420 - 30, tip[1] + dy * 420 - 10), fill=(40, 40, 46), width=5)
+
+
+def phone_insert(img, t):
+    k = next((s for s in PH_INS if s[1] <= t < s[2]), None)
+    if not k: return img
+    name, t0, t1 = k
+    if name == "cold":
+        pv = 0.38 * ease(clamp((t - 0.9) / 2.1)); scr = UI.control_centre(pv) if pv > 0.005 else UI.xmas_lock(); case = (235, 210, 80)
+        tip = (930, 90 + 900 * pv)
+        if t < 0.9: v = ease(clamp(t / 0.9)); tip = (lerp(1180, 930, v), lerp(-260, 90, v))   # frame 1 is already moving
+    elif name == "jess":
+        T_PLANE = S["L06"] - 0.4
+        p_ = ease(clamp((t - T_SWJ) / 0.35)); pl = ease(clamp((t - T_PLANE) / 0.15)); tp = clamp((t - T_PLANE) / 0.3) if t >= T_PLANE else 0.0
+        scr = UI.control_centre(p_, pl, tp) if t < T_PLANE + 0.9 else UI.xmas_lock(plane=True); case = (235, 210, 80)
+        if t < T_PLANE - 0.25: tip = (930, 90 + 1100 * p_)                                   # the swipe down from the top right
+        else:
+            u = ease(clamp((t - (T_PLANE - 0.25)) / 0.2)); tip = (lerp(930, 210, u), lerp(1190, 380, u) + (14 if abs(t - T_PLANE) < 0.08 else 0))
+            if t > T_PLANE + 0.35: v = ease(clamp((t - T_PLANE - 0.35) / 0.4)); tip = (lerp(210, 1500, v), lerp(380, -600, v))
+    else:
+        sk = 0.0; tip_y = 90
+        for ts in (T_SWY1, T_SWY2):
+            if ts <= t < ts + 0.5:
+                sk = clamp((t - ts) / 0.45); tip_y = 90 + 700 * math.sin(math.pi * clamp((t - ts) / 0.45))
+        scr = UI.you_lock(round(sk, 2), 1) if sk > 0 else UI.xmas_lock(who="you"); case = (90, 190, 160); tip = (930, tip_y)
+    # the phone: its case, the screen, over the market blurred and darkened; a slow push-in; a slight tilt
+    bg = img.filter(ImageFilter.GaussianBlur(26)); bg = Image.blend(bg, Image.new("RGB", bg.size, (0, 0, 0)), 0.35)
+    z = 1.0 + 0.05 * ease(clamp((t - max(t0, 0)) / max(0.5, t1 - max(t0, 0))))
+    pw = int(760 * z); ph = int(pw * 1920 / 1080)
+    phone = Image.new("RGBA", (pw + 60, ph + 60), (0, 0, 0, 0)); pd = ImageDraw.Draw(phone)
+    pd.rounded_rectangle((0, 0, pw + 60, ph + 60), 110, fill=case + (255,))
+    m = Image.new("L", (pw, ph), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, pw, ph), 90, fill=255)
+    s_img = scr.resize((pw, ph), Image.BICUBIC).convert("RGBA")
+    gl = Image.new("RGBA", s_img.size, (0, 0, 0, 0)); glove(ImageDraw.Draw(gl), (tip[0] * pw / 1080, tip[1] * ph / 1920))
+    s_img.alpha_composite(gl)
+    phone.paste(s_img, (30, 30), m)
+    gl2 = Image.new("RGBA", phone.size, (0, 0, 0, 0)); glove(ImageDraw.Draw(gl2), (30 + tip[0] * pw / 1080, 30 + tip[1] * ph / 1920))
+    gm = gl2.getchannel("A"); inside = Image.new("L", phone.size, 0); ImageDraw.Draw(inside).rounded_rectangle((0, 0, pw + 60, ph + 60), 110, fill=255)
+    from PIL import ImageChops
+    gl2.putalpha(ImageChops.subtract(gm, inside))           # the thumb also hangs off the phone's edge
+    phone.alpha_composite(gl2)
+    phone = phone.rotate(-5, expand=True, resample=Image.BICUBIC)
+    out = bg.convert("RGBA"); out.alpha_composite(phone, (int((W - phone.width) / 2), int((H - phone.height) / 2 - 40)))
+    out = out.convert("RGB")
+    a_ = min(1.0, (t - t0) / 0.08) if t0 > 0 else 1.0
+    return Image.blend(img, out, a_) if a_ < 1 else out
+
+
 def black(img, t):
     return Image.new("RGB", (W, H), (0, 0, 0)) if t >= T_BLACK else img
 
 
 def compose(img, t):
-    img = inserts(img, t); img = watch_insert(img, t); img = zoom(img, t); img = last_seen(img, t); img = tag(img, t); img = caption(img, t)
+    img = phone_insert(img, t); img = inserts(img, t); img = watch_insert(img, t); img = zoom(img, t); img = last_seen(img, t); img = tag(img, t); img = caption(img, t)
     return black(img, t)
 
 

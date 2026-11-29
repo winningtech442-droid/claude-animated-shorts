@@ -352,7 +352,7 @@ def sh_mugs(t):     # two-shot from the left: Jess hands You a mug; behind them 
     return cam_of(Vector((0.05 + 0.1 * u, -2.7, 1.5)), Vector((0.55, -0.15, 1.2)), 24, m)
 def sh_empty(t):    # over You's shoulder onto the empty counter; snap zoom
     tgt = Vector((1.02, 0.28, 1.08)); u = ramp(t, S["L05"] + 0.3, S["L05"] + 0.6)
-    eye = Vector((0.15, -1.65, 1.62)); return cam_of(eye, tgt + Vector((-0.25, -0.2, 0.25)) * (1 - u), lerp(26, 44, u), tgt)
+    eye = Vector((1.75, -1.45, 1.6)); return cam_of(eye, tgt + Vector((-0.25, -0.2, 0.25)) * (1 - u), lerp(26, 44, u), tgt)
 def sh_swj(t):      # over his right shoulder onto Jess's phone while he walks: swipe down, the plane, dark
     p, n, up = phone_nup(JPH); _, RH = body_frame(HOOD); return cam_of(p + n * 0.18 - RH * 0.13 + up * 0.03, p, 34, p)
 def sh_walkaway(t): # tracking over his shoulder as he walks through the crowd, phone in hand
@@ -413,6 +413,7 @@ def sh_payoff(t):   # slow push-in on his gloved hand over You's glowing phone; 
     tgt = p.lerp(hd, 0.35) + Vector((0, 0, 0.05))
     return cam_of(p + Vector((0.32 - 0.08 * u, -0.95 + 0.25 * u, 0.42 - 0.06 * u)), tgt, lerp(30, 36, u), p.lerp(hd, 0.2))
 
+sh_thumb = sh_swj = sh_swy = lambda t: sh_walkaway(t)   # these spans are full-screen phone inserts in compose_part4.py
 SHOTS = [("thumb", -1, S["L02"] - 0.45, sh_thumb), ("crane", S["L02"] - 0.45, S["L03"] - 0.1, sh_crane),
          ("scooter", S["L03"] - 0.1, S["L04"], sh_scooter), ("mugs", S["L04"], T_TURNBACK, sh_mugs),
          ("empty", T_TURNBACK, T_SWJ - 0.15, sh_empty), ("swj", T_SWJ - 0.15, S["L06"] + 0.35, sh_swj),
@@ -429,7 +430,8 @@ def shot_at(t):
     return SHOTS[0] if t < SHOTS[0][1] else SHOTS[-1]
 DEN_SHOTS = ("den", "payoff")
 CLOSE = ("thumb", "swj", "swy", "watch", "dive", "den")
-INSERT_SPANS = [(S["L16"] - 0.1, S["L18"] - 0.05), (S["L08"] - 0.15, S["L09"] - 0.05), (DIVE + 0.1, T_DEN)]     # compose shows the settings inserts; render these frames at low cost
+INSERT_SPANS = [(S["L16"] - 0.1, S["L18"] - 0.05), (S["L08"] - 0.15, S["L09"] - 0.05), (DIVE + 0.1, T_DEN),
+                (-1, S["L02"] - 0.45), (T_SWJ - 0.15, S["L06"] + 0.35), (T_SWY1 - 0.25, T_STUFF - 0.05)]     # compose shows the settings inserts; render these frames at low cost
 
 # =====================================================================================================================
 # screens
@@ -736,7 +738,7 @@ def set_cam(t):
     cam.location = p; cam.rotation_euler = (tg - p).to_track_quat("-Z", "Y").to_euler()
     cam.data.lens = lens; cam.data.dof.focus_distance = max(0.03, (foc - p).length)
     cam.data.dof.aperture_fstop = (8.0 if name in ("watch", "dive") else 5.6) if name in CLOSE else 2.8
-    fill_d.energy = 18 if name in DEN_SHOTS else (8 if name in CLOSE else (12 if name in ("walkaway", "stuff") else 55))
+    fill_d.energy = 5 if name in DEN_SHOTS else (8 if name in CLOSE else (12 if name in ("walkaway", "stuff") else 55))
     return name
 
 sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = a.samples; sc.cycles.use_denoising = True
@@ -752,7 +754,7 @@ def render_frame(f, path, samples=None):
     set_frame(t); set_cam(t); set_frame(t, cam.location.copy()); shot = set_cam(t)    # pass 2: looks that aim at the lens
     sc.render.filepath = os.path.abspath(path)
     sc.cycles.samples = samples or a.samples
-    if any(t0 <= t < t1 for t0, t1 in INSERT_SPANS): sc.cycles.samples = 2           # hidden under the settings inserts
+    if any(t0 <= t < t1 for t0, t1 in INSERT_SPANS): sc.cycles.samples = 4           # hidden (or blurred) under the 2D inserts
     if os.environ.get("DBG") == "3":
         pp = JPH.matrix_world.translation; dirc = (cam.matrix_world.to_3x3() @ Vector((0, 0, -1))).normalized()
         print("DBG3", f, shot, "cam", tuple(round(v, 3) for v in cam.location), "phone", tuple(round(v, 3) for v in pp),
