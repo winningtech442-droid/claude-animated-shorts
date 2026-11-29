@@ -7,6 +7,8 @@
 #   phoneverse_3d_studio/.venv_kokoro   Kokoro TTS (torch CPU)                                   -> audio/make_audio.py
 #   phoneverse_3d_studio/.venv_cb       Chatterbox TTS + faster-whisper                          -> audio/chatterbox_lines.py, check_lines.py
 #   phoneverse_3d_studio/assets/rbx     Rocketbox characters (fbx + textures) and mocap clips    -> render/rig.py
+# Network: needs download.pytorch.org + download-r2.pytorch.org allowed; run the voice scripts with
+#   HF_HUB_DISABLE_XET=1 (the Xet CAS host is blocked; plain LFS via cdn-lfs.hf.co works).
 # Add a new character with:  RBX_EXTRA="Female_Adult_05:facial Male_Adult_02:" bash .../setup_studio.sh rbx
 set -e
 export PATH="/root/.local/bin:$PATH"
@@ -19,6 +21,8 @@ if [ "$ONLY" = all ]; then
   [ -x .venv_kokoro/bin/python ] || uv venv -q -p 3.12 .venv_kokoro
   uv pip install -q -p .venv_kokoro torch --index-url https://download.pytorch.org/whl/cpu
   uv pip install -q -p .venv_kokoro kokoro soundfile numpy scipy
+  # Kokoro's phonemizer needs spaCy's English model; on its own it tries a pip install that fails in a uv venv
+  uv pip install -q -p .venv_kokoro "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
   [ -x .venv_cb/bin/python ] || uv venv -q -p 3.11 .venv_cb
   uv pip install -q -p .venv_cb chatterbox-tts faster-whisper soundfile
   command -v ffmpeg > /dev/null || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
