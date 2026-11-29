@@ -152,3 +152,4 @@ Big emotional lines use Chatterbox, cloned from the Kokoro refs.
 | # | Question | Decision |
 |---|---|---|
 | 1 | Premise | "Biscuit's out on bail, and he's still got Jess's contacts. First stop: Mum." (He took Jess's phone in Part 4, so he has Mum's number. It's personal.) |
+| 2 | Main character | **Mum leads.** Not a passive victim: proud, gossipy, "I know how phones work, Jessica." Jess and You are the race to stop her |
