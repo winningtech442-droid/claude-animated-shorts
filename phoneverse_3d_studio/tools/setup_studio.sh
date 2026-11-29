@@ -24,7 +24,7 @@ if [ "$ONLY" = all ]; then
   # Kokoro's phonemizer needs spaCy's English model; on its own it tries a pip install that fails in a uv venv
   uv pip install -q -p .venv_kokoro "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
   [ -x .venv_cb/bin/python ] || uv venv -q -p 3.11 .venv_cb
-  uv pip install -q -p .venv_cb chatterbox-tts faster-whisper soundfile
+  uv pip install -q -p .venv_cb chatterbox-tts faster-whisper soundfile "setuptools<81"  # perth needs pkg_resources
   command -v ffmpeg > /dev/null || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
 fi
 
