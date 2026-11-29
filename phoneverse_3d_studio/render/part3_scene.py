@@ -428,7 +428,9 @@ def sh_den(t):      # out of his headset mic, back over his right shoulder onto 
     start = mic + (M.to_3x3() @ Vector((0, 1, 0))).normalized() * 0.02
     side = head_of("HOOD") + Vector((0.55, -0.22, 0.05))                    # round his right side, never through the hood
     eye = start.lerp(side, u).lerp(side.lerp(hood_ots(), u), u)
-    return cam_of(eye, SCR_C.lerp(SCR_C + Vector((0, 0, -0.02)), u), lerp(22, 32, u), SCR_C)
+    w = ease(ramp(t, T_DEN + 1.1, T_BACK))      # then a slow push down his sight line onto the page, so the 4 s hold never sits still
+    tg = SCR_C.lerp(SCR_C + Vector((0, 0, -0.02)), u); eye = eye.lerp(tg + (eye - tg) * 0.85, w)
+    return cam_of(eye, tg, lerp(22, 32, u) + 4 * w, SCR_C)
 def sh_simins(t):   # den insert: his phone lights up with Jess's number; the laptop says SIM activated behind it
     u = ramp(t, T_SIMINS, T_REVEAL); p = HPH_REST
     return cam_of(p + Vector((0.12 - 0.04 * u, 0.42 - 0.08 * u, 0.3 - 0.04 * u)), p.lerp(SCR_C, 0.35), 32, p)
