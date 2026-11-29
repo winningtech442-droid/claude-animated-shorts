@@ -4,3 +4,4 @@
 2026-11-28 fact update after approval: storage line changed to 'Under a quarter full. Last year, forty percent.' (23 % on 28 Nov). Told the user.
 2026-11-29 test render: APPROVED by the user with one change: characters too close to camera, action hard to read. Wider framing on every shot; a new test render goes back to the user for approval (STUDIO-RULES section 0).
 2026-11-29 test render v2: APPROVED by the user (out/ep24/EP24_test_cold_open_v2.mp4, 0:00-0:20, wider framing). Wider framing is the standard for the rest of EP24.
+2026-11-29 full build: rendered (out/ep24/EP24_Out_of_Gas.mp4, 66.0 s), QA measured checks PASS (-14.5 LUFS, -1.4 dBTP, LRA 5.7, held-still 14 %, final cut to black only). Storage line changed after script approval (23 %, logged 28 Nov). Sent to the user for review before posting.
