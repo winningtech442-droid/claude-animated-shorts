@@ -147,3 +147,8 @@ Big emotional lines use Chatterbox, cloned from the Kokoro refs.
 
 - **Mix:** -14 ±1 LUFS integrated, true peak ≤ -1 dBTP after AAC, loudness range ≥ 3 LU. Measure it on the final mp4 with ebur128.
 - **Commits:** commit and push as you go. Final mp4s are gitignored, so send them with SendUserFile.
+
+## Questionnaire decisions (this session, 29 Nov)
+| # | Question | Decision |
+|---|---|---|
+| 1 | Premise | "Biscuit's out on bail, and he's still got Jess's contacts. First stop: Mum." (He took Jess's phone in Part 4, so he has Mum's number. It's personal.) |
