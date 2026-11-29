@@ -410,8 +410,8 @@ def sh_den(t):      # out of You's phone screen (face up on the bench), rising p
     return cam_of(start.lerp(side, u), tgt, lerp(20, 32, u), tgt)
 def sh_payoff(t):   # slow push-in on his gloved hand over You's glowing phone; the window behind him turns blue
     u = ramp(t, T_PAY, T_END); p = DEN_PH["YOU"]; hd = head_of("HOOD")
-    tgt = p.lerp(hd, 0.35) + Vector((0, 0, 0.05))
-    return cam_of(p + Vector((0.32 - 0.08 * u, -0.95 + 0.25 * u, 0.42 - 0.06 * u)), tgt, lerp(30, 36, u), p.lerp(hd, 0.2))
+    tgt = p.lerp(hd, 0.55) + Vector((0, 0.3, 0.2))          # his hand, the glowing phone, and the window behind him
+    return cam_of(p + Vector((0.35 - 0.08 * u, -1.25 + 0.25 * u, 0.3 - 0.04 * u)), tgt, lerp(24, 28, u), p.lerp(hd, 0.25))
 
 sh_thumb = sh_swj = sh_swy = lambda t: sh_walkaway(t)   # these spans are full-screen phone inserts in compose_part4.py
 SHOTS = [("thumb", -1, S["L02"] - 0.45, sh_thumb), ("crane", S["L02"] - 0.45, S["L03"] - 0.1, sh_crane),
@@ -516,8 +516,8 @@ def set_frame(t, cam_loc=None):
             hand_to(HOOD, "R", (DEN_PH["JESS"] + Vector((0.05, 0.08, 0.05))).lerp(hover, k), (0, 0, -0.5))
         else: hand_to(HOOD, "R", DEN_PH["JESS"] + Vector((0.05, 0.08, 0.05)), (0, 0, -0.5))
         bl = 0.0 if t < T_BLUE else (0.55 + 0.45 * math.sin((t - T_BLUE) * 14)) * ramp(t, T_BLUE, T_BLUE + 0.12)
-        BLUE.data.energy = 900 * bl; BLUE2.data.energy = 500 * (0.55 + 0.45 * math.sin((t - T_BLUE) * 14 + 2.2)) * ramp(t, T_BLUE, T_BLUE + 0.12) if t >= T_BLUE else 0.0
-        WIN_NODE.inputs["Color"].default_value = (0.03 + 0.1 * bl, 0.04 + 0.25 * bl, 0.08 + 1.0 * bl, 1); WIN_NODE.inputs["Strength"].default_value = 1.0 + 6 * bl
+        BLUE.data.energy = 2200 * bl; BLUE2.data.energy = 500 * (0.55 + 0.45 * math.sin((t - T_BLUE) * 14 + 2.2)) * ramp(t, T_BLUE, T_BLUE + 0.12) if t >= T_BLUE else 0.0
+        WIN_NODE.inputs["Color"].default_value = (0.03 + 0.1 * bl, 0.04 + 0.25 * bl, 0.08 + 1.0 * bl, 1); WIN_NODE.inputs["Strength"].default_value = 1.0 + 14 * bl
         ph_glow_den.location = DEN_PH["YOU"] + Vector((0, 0, 0.12))
         show(NEW_TX, "ylock", lambda: UI.xmas_lock(who="you")); show(JPH_TX, "jdark", Image_black)
         # park the market cast
@@ -780,7 +780,14 @@ elif a.one is not None:
 else:
     os.makedirs(a.out, exist_ok=True); f0, f1 = a.frames
     print(f"Part 4: frames 0..{F_END} (this job {f0}..{f1})", flush=True)
+    import shutil
+    HIDDEN = [(S["L16"] - 0.1, S["L18"] - 0.05), (S["L08"] - 0.15, S["L09"] - 0.05), (DIVE + 0.1, T_DEN),
+              (-1, S["L02"] - 0.45), (T_SWJ - 0.15, S["L06"] + 0.35), (T_SWY1 - 0.25, T_STUFF - 0.05)]   # covered or blurred by 2D inserts
+    def hidden(f): return next((s for s in HIDDEN if s[0] <= f / FPS < s[1]), None)
     for f in range(max(f0, 0), min(f1, F_END), a.step):
         p = os.path.join(a.out, f"{f:04d}.png")
         if os.path.exists(p): set_frame(f / FPS); continue
+        hs = hidden(f)
+        if hs and f % 12 and f - 1 >= 0 and hidden(f - 1) == hs and os.path.exists(os.path.join(a.out, f"{f - 1:04d}.png")):
+            shutil.copyfile(os.path.join(a.out, f"{f - 1:04d}.png"), p); continue     # a still is enough under an insert
         render_frame(f, p)
