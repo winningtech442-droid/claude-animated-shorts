@@ -1,6 +1,6 @@
 # EP25: The Present That Never Came (Q4 money traps, 1)
 
-Status: script APPROVED 3 Dec 2026 (re-read) · Seller voice APPROVED (option B) · test render PENDING
+Status: script APPROVED 3 Dec 2026 (re-read) · Seller voice APPROVED (option B) · test render APPROVED 3 Dec 2026
 
 The first Q4 money-trap episode (Q4-PLAN.md, lane 2) and the first test of the v3.1 shorter set-up: Booth 3 s at most,
 Alfie facing the money stake by ~12 s. Story only: no how-to, no tips (STUDIO-RULES 1a).

@@ -1,4 +1,4 @@
-"""EP25 The Present That Never Came: effects, an original score and the mix (STUDIO-RULES v3, section 8). Cold open.
+"""EP25 The Present That Never Came: effects, an original score and the mix (STUDIO-RULES v3, section 8). Full episode.
 
 usage: python3 -I audio/ep25_sound.py out/ep25/vo.wav src/episodes/ep25/lines.json out/ep25/mix.wav LEN
 Every effect sits on something that happens on screen; the times are computed from lines.json exactly as in
@@ -114,6 +114,36 @@ cue(slide_down(), T_GONE - 0.15, 0.5, 0.0)
 cue(card_flop(), T_GONE + 0.35, 0.8, 0.0)
 cue(whoosh(0.25), T_GONE + 0.5, 0.18)
 
+# ==================== act 2 (anchors exactly as src/ep/ep25/act2.tsx) ====================
+T0 = E(7) + 0.6; T_CHASE = E(8) + 0.3; T_COAT = S(9) - 0.1; T_MONEY = E(9) + 0.25; T_NOREF = S(11) - 0.1
+T_DEPOT = E(11) + 0.5; T_TAG = E(12) + 0.3; T_BRICK = E(13) + 0.2; T_NAN = E(14) + 0.45
+T_FLICK = E(18) + 0.4; T_REAL = S(19) - 0.1; T_SHOUT = S(25) - 0.05; T_READ = S(26) - 0.02; BLACK = E(26)
+T_TITLE = S(8) + 0.36
+cue(add(thump(60, 0.6, 1.0), whoosh(0.3)), T_TITLE, 0.7)                 # the title card slams in
+ROWZ = [-0.6, -1.5, -2.4, -3.3, -4.2]
+for i, z in enumerate(ROWZ):                                              # the fronts fall like dominoes
+    tp = T_CHASE + ((-1.2 - z) / 4.0) * (T_COAT - T_CHASE)
+    if tp + 0.3 < T_COAT: cue(card_flop(), tp + 0.3, 0.45 + 0.08 * i, 0.3)
+for k in range(int((T_COAT - T_CHASE) / 0.14)):                           # running feet
+    cue(thump(140 + 20 * (k % 3), 0.08, 0.5), T_CHASE + k * 0.14, 0.18, 0.2 * (-1) ** k)
+cue(add(whoosh(0.3), rustle(0.4, 0.6)), T_COAT, 0.6)                      # Mate grabs the coat: empty
+cue(add(*[np.roll(clink(2400 - 300 * k) * 0.35, n_of(0.05 * k)) for k in range(3)]), T_COAT + 0.6, 0.4, 0.2)  # the badge flips
+cue(whoosh(0.25), T_MONEY - 0.05, 0.18); cue(whoosh(0.25), T_NOREF - 0.05, 0.18)
+cue(add(*[np.roll(sleigh(0.2), n_of(0.09 * k)) for k in range(5)]), S(11) + 0.1, 0.4, 0.5)  # "Merry Christmas!" from nowhere
+cue(whoosh(0.4), T_DEPOT - 0.1, 0.3)
+cue(rustle(1.2, 0.6), T_DEPOT + 0.1, 0.35, 0.3)                           # Mate sliding down the boxes
+cue(thump(90, 0.3, 0.8), T_DEPOT + 1.35, 0.5, 0.3)                        # and landing
+cue(whoosh(0.25), T_TAG - 0.05, 0.18); cue(clink(2100), T_TAG + 0.45, 0.4, 0.3)   # the tag goes on its hook
+cue(whoosh(0.25), T_BRICK - 0.05, 0.18)
+cue(add(rustle(0.3, 1.5), hpf(noise(n_of(0.2)), 3000) * env(n_of(0.2), 0.002, 0.05)), T_BRICK + 0.02, 0.6, 0.3)  # tape ripped
+cue(thump(160, 0.25, 0.9), T_BRICK + 0.4, 0.55, 0.0)                     # a brick, not a telly
+cue(whoosh(0.4), T_NAN - 0.1, 0.25)
+cue(add(rustle(0.5, 1.2), pop() * 0.3), T_NAN + 0.35, 0.5, -0.2)          # ribbon off, lid off: nothing
+cue(crack(), T_FLICK, 0.35); cue(crack(), T_FLICK + 0.18, 0.25); cue(whoomph(0.8), T_FLICK + 0.46, 0.6)
+cue(whoosh(0.3), T_SHOUT - 0.05, 0.3)
+cue(add(rustle(0.4, 0.4), clunk(120)), E(24) + 0.05, 0.5, -0.1)           # Nan tips the box; the note slides out
+cue(rustle(0.5, 1.4), T_READ + 0.05, 0.5)                                 # Alfie unfolds it
+
 # ---------- ambience: rain and a Christmas-market murmur; the switch hollows it out ----------
 tt = tvec(N)
 rain = hpf(noise(N), 2500) * 0.05 + bpf(noise(N), 600, 2400) * 0.025
@@ -122,7 +152,15 @@ booth = (tt > T_BOOTH) & (tt < T_SWITCH)
 after = tt >= T_SWITCH
 amb = np.where(booth, 0.0, 1.0) * rain + np.where(after | booth, 0.0, 1.0) * murmur
 amb += booth * (0.03 * np.sin(2 * np.pi * 50 * tt) + lpf(noise(N), 300) * 0.03)
-amb += after * bpf(noise(N), 150, 600) * 0.05                       # an empty, hollow wind after the switch
+amb += (after & (tt < T_DEPOT)) * bpf(noise(N), 150, 600) * 0.05                       # an empty, hollow wind after the switch
+depot = (tt >= T_DEPOT) & (tt < T_NAN)
+amb = np.where(depot, 0.0, amb)                                     # indoors: no rain
+amb += depot * (0.025 * np.sin(2 * np.pi * 100 * tt) + 0.012 * np.sin(2 * np.pi * 200 * tt) + bpf(noise(N), 80, 400) * 0.04)
+roomt = tt >= T_NAN
+amb = np.where(roomt, 0.0, amb)
+amb += roomt * np.where(tt < T_FLICK + 0.46, 0.035, 0.02) * bpf(noise(N), 120, 500)   # a quiet room; the hollow tone goes at the twist
+for k in np.arange(T_NAN, BLACK, 0.5):                                     # the carriage clock
+    cue(clink(5200 if int((k - T_NAN) * 2) % 2 else 4600)[:n_of(0.03)] * env(n_of(0.03), 0.001, 0.008), k, 0.12, -0.4)
 place(sfx, amb, 0, 1.0)
 
 # ---------- the score ----------
@@ -153,12 +191,21 @@ for j, t2 in enumerate(np.arange(T_BOOTH, T_SWITCH, 60 / 80)):      # the Booth:
 P0 = T_SWITCH - 0.05
 pt = tvec(n_of(LEN - P0))
 pad = sum(np.sin(2 * np.pi * f * pt) + np.sin(2 * np.pi * f * 1.006 * pt) for f in (98.0, 146.8, 233.1)) * np.minimum(1, pt / 0.8) * 0.12
+pad = pad * np.clip((T_FLICK - (P0 + pt)) / 0.15, 0, 1)[None] if pad.ndim == 2 else pad * np.clip((T_FLICK - (P0 + pt)) / 0.15, 0, 1)
 mcue(lpf(pad, 1800), P0, 1.0)
+# after the twist: a soft warm chord on the real side, then the cliffhanger pulse
+wt = tvec(n_of(T_SHOUT - (T_REAL + 0.3)))
+warm = sum(np.sin(2 * np.pi * f * wt) for f in (130.8, 164.8, 196.0, 261.6)) * np.minimum(1, wt / 1.5) * np.minimum(1, (wt[-1] - wt) / 0.3) * 0.09
+mcue(lpf(warm, 1200), T_REAL + 0.3, 1.0)
+t2, gap = T_SHOUT, 0.42
+while t2 < BLACK - 0.05:
+    mcue(thump(55, 0.35, 1.0), t2, 0.5 + 0.5 * (t2 - T_SHOUT) / (BLACK - T_SHOUT)); t2 += gap; gap = max(0.12, gap * 0.88)
+mcue(riser(max(0.5, BLACK - T_READ), 500, 1400) * 0.8, T_READ, 0.6)
 def mbox(m, g=0.3):
     n = n_of(0.9); t2 = tvec(n); f = hz(m) * (1 + 0.012 * np.sin(2 * np.pi * 5 * t2))
     return (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(2 * np.pi * 3.01 * np.cumsum(f) / SR)) * np.exp(-t2 / 0.35) * np.minimum(1, t2 / 0.002) * g
 tune = [79, 78, 74, 71, 74, 70, 67]
-for k, t2 in enumerate(np.arange(P0 + 0.6, LEN - 0.3, 0.62)):
+for k, t2 in enumerate(np.arange(P0 + 0.6, T_FLICK - 0.3, 0.62)):
     mcue(mbox(tune[k % len(tune)] - (k // len(tune))), t2, 0.9, 0.3 * (-1) ** k)
 
 # ---------- mix ----------
@@ -178,6 +225,12 @@ duck = uniform_filter1d(duck, n_of(0.08))
 mus = to_lufs(mus, -29.0) * duck
 sfx = to_lufs(sfx, -24.0)
 mix = vo + mus + sfx
+mix[:, n_of(BLACK):] = 0  # the hard cut to black: dead silence
+# dynamics: the twist is quiet and close (-4 dB), the cliffhanger pushes (+2 dB): STUDIO-RULES LRA 5-7 LU
+ga = np.ones(mix.shape[1]); tg = tvec(mix.shape[1])
+ga = np.where((tg >= T_REAL) & (tg < T_SHOUT), 10 ** (-4 / 20), ga)
+ga = np.where(tg >= T_SHOUT, 10 ** (2 / 20), ga)
+mix = mix * uniform_filter1d(ga, n_of(0.25))[None]
 mix = to_lufs(mix, -14.0)
 tmp = tempfile.mktemp(suffix='.wav')
 sf.write(tmp, mix[:, :n_of(LEN)].T.astype(np.float32), SR, subtype='FLOAT')

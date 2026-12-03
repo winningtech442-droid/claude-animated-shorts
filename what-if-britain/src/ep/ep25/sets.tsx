@@ -83,19 +83,19 @@ const MarketLights: React.FC<{ sw: number }> = ({ sw }) => (
 
 // ---------- props ----------
 /** A gift-wrapped box (red, gold ribbon). lid 0..1 lifts the lid; it is empty inside. */
-export const GiftBox: React.FC<{ s?: number; lid?: number; colour?: string }> = ({ s = 1, lid = 0, colour = '#B3262E' }) => (
+export const GiftBox: React.FC<{ s?: number; lid?: number; colour?: string; noLid?: boolean }> = ({ s = 1, lid = 0, colour = '#B3262E', noLid = false }) => (
   <group scale={s}>
     <Bx p={[0, 0.17, 0]} s={[0.42, 0.34, 0.42]} c={colour} r={0.5} />
     <Bx p={[0, 0.17, 0]} s={[0.07, 0.345, 0.425]} c="#E8B93A" r={0.35} />
     <Bx p={[0, 0.17, 0]} s={[0.425, 0.345, 0.07]} c="#E8B93A" r={0.35} />
     {/* the inside: dark and empty */}
     {lid > 0 ? <Bx p={[0, 0.335, 0]} s={[0.4, 0.004, 0.4]} c="#2A0E10" r={1} /> : null}
-    <group position={[0, 0.35 + 0.25 * lid, -0.1 * lid]} rotation={[-0.9 * lid, 0, 0]}>
+    {noLid ? null : <group position={[0, 0.35 + 0.25 * lid, -0.1 * lid]} rotation={[-0.9 * lid, 0, 0]}>
       <Bx p={[0, 0, 0]} s={[0.45, 0.05, 0.45]} c={colour} r={0.5} />
       <Bx p={[0, 0, 0]} s={[0.075, 0.055, 0.455]} c="#E8B93A" r={0.35} />
       <Bx p={[0, 0, 0]} s={[0.455, 0.055, 0.075]} c="#E8B93A" r={0.35} />
       {[-1, 1].map((k) => <mesh key={k} position={[0.06 * k, 0.06, 0]} rotation={[0, 0, k * 0.6]} scale={[1, 0.6, 0.5]}><torusGeometry args={[0.06, 0.018, 8, 18]} /><M c="#E8B93A" r={0.35} /></mesh>)}
-    </group>
+    </group>}
   </group>
 );
 /** The gold star off the stall's sign, rolling on its edge. */
