@@ -12,7 +12,7 @@ phone: the card first, then the facts, then the script as it plays. The build no
 - **Twist:** <one line, and which fact it carries>
 - **Cliffhanger:** <the last line, cut at "...">
 - **Swear (bleeped):** <word> at <time> (must be before 0:15) / none
-- **New scenes (3-5):** <1. place> · <2. place> · <3. place> (+ the Booth, 6 s at most)
+- **New scenes (3-5):** <1. place> · <2. place> · <3. place> (+ the Booth, 3 s at most)
 - **Guests:** <role: build, look, voice>
 - **Lore:** <thread added or advanced>
 - **Checks:** <words> words · ~<seconds> s · lines after the redirection average <n> words · <n> % questions
@@ -34,12 +34,12 @@ NARRATOR (bright, fast, 0.5): If you <money stunt>, you might think <money myth>
 SEE: <how the stunt goes wrong and cuts him off>
 SFX: <impact>, then 0.5-1 s of stillness, the bed still playing
 
-### 0:08 REVEAL · The Booth
+### 0:08 REVEAL · The Booth (3 s at most)
 PRODUCER (off-mic, 0.7): <short line>
 NARRATOR (rattled, 0.8): <short line>
 
-### 0:15 DROP · Scene 2: <place>
-SEE: <the pin fires; where Alfie wakes up>
+### 0:12 DROP · Scene 2: <place>
+SEE: <the pin fires; Alfie already facing the first money stake>
 ALFIE (confused, 0.7): <short question>
 
 ### 0:<xx> WHAT IF BRITAIN

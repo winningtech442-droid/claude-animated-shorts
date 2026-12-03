@@ -1,4 +1,4 @@
-# What If Britain: studio rules (v3, 27 Nov 2026)
+# What If Britain: studio rules (v3.1, 3 Dec 2026)
 
 This is the one rule book for the format and the studio. It replaces v20 Nov 2026 (the old file gets archived when
 the studio code lands in this folder). Where `claude/script-rules.md` (16 Nov), `CTA-BANK.md`, the faceless-shorts
@@ -23,12 +23,24 @@ story, and character voices. The facts stay; they move inside the story.
 |---|---|---|
 | 0 to 6-9 s | **Bait** | The narrator's confident explainer sentence: "If you [money stunt], you might think [money myth], but you might be surprised to know that-". First word on frame 1, the stunt already happening in bright daylight, an impact sound on frame 1. |
 | 6-9 s | **Redirection** | The stunt physically goes wrong and cuts the narrator off mid-word. 0.5-1 s of stillness while the bed keeps playing. |
-| to ~15 s | **Reveal** | The Booth (6 s at most): "Is he okay?" "That wasn't in the script." The viewer learns the explainer is a show. The bleeped swear lands here or on the redirection. |
-| ~15-25 s | **Drop** | Alfie's pin fires (the timeline switch) and he wakes up in another Britain. Short, confused questions. |
+| to ~11 s | **Reveal** | The Booth (**3 s at most**, one exchange): "Is he okay?" "That wasn't in the script." The viewer learns the explainer is a show. The bleeped swear lands here or on the redirection. |
+| by ~12 s | **Drop** | Alfie's pin fires (the timeline switch) and he is in another Britain **already facing the first money stake** (a bill, a queue, a declined card). One confused question at most, then the ladder starts. |
 | 35-55 % of the runtime | **"What if Britain...?"** | The line is said when the new world is revealed, and the WHAT IF BRITAIN title card slams in. Never in the first sentence. |
 | ~25-50 s | **Active ladder** | 3-4 beats, each in a new scene with a physical task around a money object. Each beat raises the stakes and shows one fact. |
 | 75-90 % of the runtime | **Twist** | A turn that changes what we thought. It carries the key fact, ideally by completing the narrator's cut-off sentence. |
 | last 4-8 s | **Cliffhanger** | The loudest moment. The last line is cut mid-word, hard cut to black. No ask, no "follow for Part 2", no outro. |
+
+## 1a. v3.1 changes (3 Dec 2026, the user's decisions)
+- **Shorter set-up (test from the next episode).** Why: on the four v3 posts (30 Nov-3 Dec) the biggest loss is between
+  10 s and 30 s (20-28 points), which is the Booth reveal and the drop; after 30 s almost nobody leaves. Booth 3 s at
+  most, drop by ~12 s. Keep it if the 10 s and 30 s holds beat the v3 average (10 s 44 %, 30 s 21 %) over three
+  episodes; otherwise go back to the v3 shape.
+- **Scams and fraud: story only.** A scam is a what-if about what it costs you in pounds, with the real fact paid off in
+  the twist. No how-to, no "3 ways to spot it", no advice. Phone mechanics belong to Phoneverse; never take a topic it
+  already covers (for example "Hi Mum" texts). Organisations stay generic on screen ("the tax office", "a delivery
+  firm"): no logos, no real sender names.
+- **British by default.** Pounds and UK places. A global edition is allowed now and then as a test (suggested: at most
+  one in five episodes), logged as the one change.
 
 ## 2. The opening (finance version)
 - **Why it differs from the viral original.** Borrowed openers are pure spectacle (machine guns, physics). Ours must
@@ -86,7 +98,7 @@ story, and character voices. The facts stay; they move inside the story.
 
 ## 5. Scenes
 - **3-5 locations per episode, built for that story.** A location is used in one episode, then retired.
-  The only set that repeats is the Booth (6 s at most per episode).
+  The only set that repeats is the Booth (3 s at most per episode).
 - **Relatable UK places:** chippy, launderette, corner shop, Post Office queue, bus, council-flat kitchen, pub, car boot
   sale, allotment, school gate, rainy high street, station platform, seaside front. Invented names and signs only.
 - **Built fast from a kit of parts** (walls, windows, counters, shelves, signs, street furniture, lighting presets),
@@ -163,6 +175,8 @@ story, and character voices. The facts stay; they move inside the story.
 - [ ] Post file: ~150-word prose description, 5-6 hashtags, pinned comment (the cliffhanger question),
       best time (Wed/Thu 10:00, weekdays 18:00 or 12:00)
 - Judge every post at 24 h by the share still watching at 3 s (aim 65 %+), then average watch time (aim 40 %+).
+- And at 48-72 h by **new followers per 1,000 views (aim 5+; v3 so far: under 1)** and **shares** (v3 so far: 0-2 a post).
+- One change per episode. The change goes in the archive's "The one change" column, with a keep / drop verdict.
 
 ## 10. Pipeline (v3) and tool status
 1. Topic and `facts.md` (checked within 2 days), script in the `SCRIPT-TEMPLATE.md` layout, gate, **the user approves the script**.
