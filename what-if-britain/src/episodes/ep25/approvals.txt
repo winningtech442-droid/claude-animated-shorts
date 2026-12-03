@@ -5,3 +5,4 @@
 2026-12-03 test render out/ep25-test.mp4 (0-22.6 s) sent for approval: -14.4 LUFS, -1.5 dBTP, 1080x1920 30 fps
 2026-12-03 test render APPROVED by user as is (star beat kept). Next: full build.
 2026-12-03 full render out/ep25.mp4 (67.2 s) sent for final approval: -14.7 LUFS, LRA 5.3, -1.7 dBTP, black + silence after the cut
+2026-12-03 full render APPROVED by user. Ready to post (user posts; reporting line stays out unless approved).

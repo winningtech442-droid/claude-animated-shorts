@@ -1,4 +1,4 @@
-# EP25 The Present That Never Came: post file (Christmas Money Traps, Part 1) — DRAFT
+# EP25 The Present That Never Came: post file (Christmas Money Traps, Part 1) — READY (approved 3 Dec 2026)
 
 **Best time:** a weekday at 18:00-19:00 UK (the 30 Nov post at 19:05 had the most views of the v3 posts; not yet
 proven). On post day, re-check the Report Fraud figures in `facts.md` if it is more than 2 days after 3 Dec.
