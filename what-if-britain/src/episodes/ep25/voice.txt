@@ -1,0 +1,37 @@
+# EP25 The Present That Never Came: voices (tools/cast_voice.py). speaker|exaggeration|cfg|pause|text|fx
+# Lines 1-7 are the cold open (the test render). v3.1: the Booth is 3 s at most; the drop lands by ~11 s.
+# BAIT: the polished explainer, quick and bright; it keeps going up so the cut lands mid-thought.
+narrator|0.5|0.5|1.3|If you threw two hundred quid at a bargain *telly*, you might think a scam only takes a few *quid* off you, but you might be surprised to know that it really|cut=that@0.55,tempo=1.08
+# REVEAL: the Booth, one exchange.
+narrator|0.7|0.3|-0.05|That's not the *script*.
+producer|0.9|0.3|1.1|Oh shit. His *pin*!|talkback,bleep=shit,tempo=1.12
+# DROP: the switched market. The money stake lands first.
+mate|0.9|0.4|0.3|Hundred and fifty *quid*! It's *empty*!|tempo=1.1
+alfie|0.8|0.4|0.6|Where's the *seller*?
+seller|0.8|0.4|0.9|Five *stars*! Pay now, today only!
+alfie|0.7|0.4|1.2|Where'd he *go*?
+# WHAT IF BRITAIN
+narrator|0.6|0.5|1.3|What if Britain's Christmas presents never *turned up*?
+# LADDER beat 1: the chase through the market
+mate|0.8|0.4|0.3|He's *vanished*!
+alfie|0.7|0.4|0.3|With *everyone's* money?
+seller|0.8|0.4|1.0|No *refunds*! Merry Christmas!
+# LADDER beat 2: the parcel depot
+alfie|0.7|0.4|0.6|All of these *empty*?
+alfie|0.8|0.4|0.4|Fourteen *thousand*?
+mate|0.7|0.4|1.0|Is that my *telly*?
+# LADDER beat 3: Nan's front room, Christmas morning
+nan|0.5|0.5|0.3|Lovely, Alfie. Bit *light* for a telly.
+nan|0.5|0.5|0.4|Is it *air*?
+alfie|0.6|0.4|0.3|How much do they *take*?
+mate|0.6|0.5|1.2|Fifty quid, tops?
+# TWIST (dropout in the bed before Nan)
+nan|0.6|0.5|0.4|This one's *real*, love.
+nan|0.6|0.5|0.3|...the average reported one costs {1,278|twelve hundred and seventy-eight} *quid*.
+alfie|0.8|0.4|0.2|*Each*?
+nan|0.5|0.5|0.3|{£18|Eighteen} *million*, last Christmas season.
+alfie|0.8|0.4|0.2|So the presents never *come*?
+nan|0.5|0.5|0.8|No, love. The *money* goes.
+# CLIFFHANGER
+producer|1.1|0.3|0.15|Don't let him *read* it!|talkback
+alfie|1.2|0.3|0.0|Alfie. Whatever you do, don't trust the pin he|cut=pin@0.4

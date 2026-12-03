@@ -1,0 +1,301 @@
+[
+ {
+  "i": 1,
+  "speaker": "narrator",
+  "text": "If you threw two hundred quid at a bargain *telly*, you might think a scam only takes a few *quid* off you, but you might be surprised to know that\u2013",
+  "start": 0.0,
+  "end": 7.415,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {
+   "cut": "that@0.55",
+   "tempo": "1.08"
+  },
+  "file": "voice/01_narrator.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "narrator",
+  "text": "That's not the *script*.",
+  "start": 8.715,
+  "end": 9.845,
+  "exaggeration": 0.7,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/02_narrator.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "producer",
+  "text": "Oh s***. His *pin*!",
+  "start": 9.794,
+  "end": 11.592,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true,
+   "bleep": "shit",
+   "tempo": "1.12"
+  },
+  "file": "voice/03_producer.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "mate",
+  "text": "Hundred and fifty *quid*! It's *empty*!",
+  "start": 12.692,
+  "end": 15.757,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.1"
+  },
+  "file": "voice/04_mate.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "alfie",
+  "text": "Where's the *seller*?",
+  "start": 16.057,
+  "end": 16.977,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_alfie.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "seller",
+  "text": "Five *stars*! Pay now, today only!",
+  "start": 17.577,
+  "end": 20.237,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_seller.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "alfie",
+  "text": "Where'd he *go*?",
+  "start": 21.137,
+  "end": 22.007,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/07_alfie.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "narrator",
+  "text": "What if Britain's Christmas presents never *turned up*?",
+  "start": 23.207,
+  "end": 26.087,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/08_narrator.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "mate",
+  "text": "He's *vanished*!",
+  "start": 27.387,
+  "end": 28.207,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_mate.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "alfie",
+  "text": "With *everyone's* money?",
+  "start": 28.507,
+  "end": 29.537,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/10_alfie.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "seller",
+  "text": "No *refunds*! Merry Christmas!",
+  "start": 29.837,
+  "end": 31.877,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/11_seller.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "alfie",
+  "text": "All of these *empty*?",
+  "start": 32.877,
+  "end": 33.987,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_alfie.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "alfie",
+  "text": "Fourteen *thousand*?",
+  "start": 34.587,
+  "end": 35.917,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/13_alfie.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "mate",
+  "text": "Is that my *telly*?",
+  "start": 36.317,
+  "end": 37.197,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_mate.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "nan",
+  "text": "Lovely, Alfie. Bit *light* for a telly.",
+  "start": 38.197,
+  "end": 40.417,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/15_nan.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "nan",
+  "text": "Is it *air*?",
+  "start": 40.717,
+  "end": 41.787,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/16_nan.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "alfie",
+  "text": "How much do they *take*?",
+  "start": 42.187,
+  "end": 43.557,
+  "exaggeration": 0.6,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_alfie.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "mate",
+  "text": "Fifty quid, tops?",
+  "start": 43.857,
+  "end": 45.157,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/18_mate.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "nan",
+  "text": "This one's *real*, love.",
+  "start": 46.357,
+  "end": 47.947,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/19_nan.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "nan",
+  "text": "...the average reported one costs 1,278 *quid*.",
+  "start": 48.347,
+  "end": 53.247,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/20_nan.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "alfie",
+  "text": "*Each*?",
+  "start": 53.547,
+  "end": 54.167,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/21_alfie.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "nan",
+  "text": "\u00a318 *million*, last Christmas season.",
+  "start": 54.367,
+  "end": 57.407,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/22_nan.wav"
+ },
+ {
+  "i": 23,
+  "speaker": "alfie",
+  "text": "So the presents never *come*?",
+  "start": 57.707,
+  "end": 59.157,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/23_alfie.wav"
+ },
+ {
+  "i": 24,
+  "speaker": "nan",
+  "text": "No, love. The *money* goes.",
+  "start": 59.357,
+  "end": 61.817,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/24_nan.wav"
+ },
+ {
+  "i": 25,
+  "speaker": "producer",
+  "text": "Don't let him *read* it!",
+  "start": 62.617,
+  "end": 63.887,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/25_producer.wav"
+ },
+ {
+  "i": 26,
+  "speaker": "alfie",
+  "text": "Alfie. Whatever you do, don't trust the pi\u2013",
+  "start": 64.037,
+  "end": 66.803,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {
+   "cut": "pin@0.4"
+  },
+  "file": "voice/26_alfie.wav"
+ }
+]
