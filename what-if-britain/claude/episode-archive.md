@@ -53,3 +53,9 @@ against about 52 %), and only one post reached 65 %. Views are about 3.5x the 16
 10-15 Nov ones. The weak spot is conversion: 3 followers and 3 shares from about 2,800 views.
 The 3 Dec post is a real What If Britain video; only its caption was wrong (a card-break promo was pasted by mistake).
 Retention at 30 s: 20 / 21 / 23 / 18 %. The biggest drop is between 10 s and 30 s; most viewers who reach 30 s finish.
+
+**EP25 (built 3 Dec, not yet posted): The Present That Never Came · Christmas Money Traps, Part 1.**
+The one change: the shorter set-up (v3.1): Booth 2.98 s, the drop at 11.6 s (was ~24 s). Topic lane also switches to
+Q4 money traps (lane 2), so a gain cannot be pinned on the set-up alone; read the 3 s and 10-30 s holds together.
+Keep the shorter set-up if, over 3 episodes, it beats 10 s 44 % and 30 s 21 %. Also new: fact cards on screen
+(Report Fraud), cover text "CHRISTMAS MONEY TRAPS · PART 1", pinned share comment. Length 67.2 s.
