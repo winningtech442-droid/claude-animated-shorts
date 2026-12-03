@@ -42,6 +42,7 @@ Retention = share still watching at 1 / 3 / 10 s. Target at 3 s: 65 %+.
 | 30 Nov | Gas runs out in January (price cap) | 1,067 | 81 % | **65 %** | 41 % | 18.6 s | 12.7 % | 1 | v3 pilot: cast + portal into alt-Britain, 66 s |
 | 1 Dec | Money shrinks (inflation / Black Friday) | 1,002 | 80 % | 63 % | 49 % | 19.5 s | 12.8 % | 2 | v3 format, 64 s |
 | 2 Dec | Banks lend only vault cash | 775* | 78 % | 61 % | 41 % | 19.9 s | 20.2 % | 0 | v3 format, 63 s |
+| 3 Dec | (real WIB video; wrong caption pasted) | 636* | 79 % | 61 % | 45 % | 18.1 s | 10.3 % | 0 | v3 format, 64 s; caption error |
 
 *Pulled 3 Dec; the 2 Dec post was about a day old, so its views may still rise. All three: 98-99 % of views from For You,
 0 % from Follow. Shares 1 / 2 / 0, comments 2 / 0 / 1.
@@ -50,5 +51,5 @@ Retention = share still watching at 1 / 3 / 10 s. Target at 3 s: 65 %+.
 against 12-14 s) and 10 s hold roughly doubled (41-49 % against about 25 %). The 3 s hold rose only a little (61-65 %
 against about 52 %), and only one post reached 65 %. Views are about 3.5x the 16-23 Nov posts but only level with the
 10-15 Nov ones. The weak spot is conversion: 3 followers and 3 shares from about 2,800 views.
-**Warning:** Windsor also shows a 3 Dec post on this account that is not What If Britain (Fanatics Live / Summer Breaks
-card-break clip, video 7715014730393390375, 636 views). Check whether it was posted to the wrong account.
+The 3 Dec post is a real What If Britain video; only its caption was wrong (a card-break promo was pasted by mistake).
+Retention at 30 s: 20 / 21 / 23 / 18 %. The biggest drop is between 10 s and 30 s; most viewers who reach 30 s finish.
