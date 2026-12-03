@@ -39,3 +39,15 @@ Retention = share still watching at 1 / 3 / 10 s. Target at 3 s: 65 %+.
 ## v3 (from the pilot)
 | Posted | Episode | Views | 1 s | 3 s | 10 s | Avg watch | Full watch | New followers | The one change |
 |---|---|---|---|---|---|---|---|---|---|
+| 30 Nov | Part 1: Gas runs out in January (66 s) | 1,066 | 81 % | 64 % | 41 % | 18.5 s | 12.7 % | 1 | v3 format (story world, cast, full sound) |
+| 1 Dec | Part 2: Mattress money shrinks (64 s) | 1,002 | 80 % | 63 % | 49 % | 19.5 s | 12.8 % | 2 | v3 format |
+| 2 Dec | Part 3: Where your bank money goes (63 s) | 775 | 78 % | 61 % | 41 % | 19.9 s | 20.2 % | 0 | v3 format |
+| 3 Dec | Part 4 (64 s): **posted with a wrong caption** (a card-break sponsor post: "Emma Roberts... Fanatics Live") | 635 | 78 % | 61 % | 45 % | 18.1 s | 10.3 % | 0 | v3 format; hours old when pulled |
+
+Pulled 3 Dec from Windsor's cache (trial plan, no refresh), so parts 3-4 are still filling in.
+
+**v3 parts 1-3 against the last v2 week (16-23 Nov)**
+- Views ~950 a post, against ~260 (about 3.6x). 98-99 % of views from For You.
+- 3 s 63 % against 52 %; 10 s 44 % against 27 %; average watch 19.3 s against 13.7 s; full watch 13-20 % against 1-5 %.
+- Still under the 65 % target at 3 s, by 1-4 points. The big drop is 10 s to 20 s (about 44 % to 28 %).
+- Weak: 3 followers, 0 profile views, 3 shares and 3 comments from about 2,800 views. People watch, then leave.
