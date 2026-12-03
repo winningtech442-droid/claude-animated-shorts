@@ -16,7 +16,8 @@ export { clamp, lerp, prog, EASE };
 /** A pose key plus the root transform: position y/z (x is in Pose) and whole-body rotation (radians, applied
  *  innermost rz, then ry, then rx). vis 0 hides the actor (e.g. inside a wardrobe). Fields carry forward from the
  *  previous key, so each key only lists what changes. */
-export type Pose3 = Key[1] & { y?: number; z?: number; rx?: number; ry?: number; rz?: number; vis?: number; scale?: number };
+export type Pose3 = Key[1] & { y?: number; z?: number; rx?: number; ry?: number; rz?: number; fz?: number; vis?: number; scale?: number };
+// fz: a topple about the world z axis (radians, + tips the head towards -x), applied outside rx/ry/rz, for a side-on fall.
 export type Key3 = [number, Pose3, Ease?];
 export type Actor = {
   who: string; // cast key in CAST, or a guest
@@ -28,7 +29,7 @@ export type Actor = {
   mute?: boolean; // no lip flap (e.g. the speaker's mouth is hidden or the line is a voice in their head)
 };
 
-const ROOT = ['y', 'z', 'rx', 'ry', 'rz', 'scale'] as const;
+const ROOT = ['y', 'z', 'rx', 'ry', 'rz', 'fz', 'scale'] as const;
 const carry = (keys: Key3[]): Key3[] => {
   let acc: Pose3 = {};
   return keys.map(([t, p, e]) => { acc = { ...acc, ...p }; return [t, acc, e] as Key3; });
@@ -53,9 +54,11 @@ export const ActorView: React.FC<{ a: Actor; ts: number; t: number; talk?: numbe
   const f0 = blink(body.faceMix, ts + (a.seed ?? 0), a.seed ?? 0.5);
   const face = talk > 0 ? { ...f0, open: Math.max(f0.open, talk), teeth: Math.max(f0.teeth, 0.5 * talk), width: f0.width * (1 - 0.15 * talk) } : f0;
   return (
-    <group position={[body.x ?? 0, root.y, root.z]} rotation={[root.rx, root.ry, root.rz]} scale={root.scale}>
-      <Person look={look} face={face} body={body} rotationY={body.turnY ?? 0}
-        pinGlow={a.pin ? a.pin(ts) : 0} heldL={a.heldL?.(ts)} heldR={a.heldR?.(ts)} />
+    <group position={[body.x ?? 0, root.y, root.z]} rotation={[0, 0, root.fz]}>
+      <group rotation={[root.rx, root.ry, root.rz]} scale={root.scale}>
+        <Person look={look} face={face} body={body} rotationY={body.turnY ?? 0}
+          pinGlow={a.pin ? a.pin(ts) : 0} heldL={a.heldL?.(ts)} heldR={a.heldR?.(ts)} />
+      </group>
     </group>
   );
 };

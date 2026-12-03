@@ -1,0 +1,278 @@
+[
+ {
+  "i": 1,
+  "speaker": "narrator",
+  "text": "If you crammed a whole winter's *gas* money into your meter, you might think the price cap caps your *bill*, but you might be surprised to know that\u2013",
+  "start": 0.0,
+  "end": 6.872,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {
+   "cut": "that@0.55",
+   "tempo": "1.08"
+  },
+  "file": "voice/01_narrator.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "mate",
+  "text": "...It's *full*.",
+  "start": 7.872,
+  "end": 8.701,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/02_mate.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "producer",
+  "text": "Did the meter just *spit*?",
+  "start": 9.201,
+  "end": 10.891,
+  "exaggeration": 0.8,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/03_producer.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "narrator",
+  "text": "Who gave him a *rolling* pin?",
+  "start": 11.141,
+  "end": 12.641,
+  "exaggeration": 0.7,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/04_narrator.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "producer",
+  "text": "Oh b*****... His *pin*'s going.",
+  "start": 12.941,
+  "end": 15.111,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true,
+   "bleep": "bloody"
+  },
+  "file": "voice/05_producer.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "alfie",
+  "text": "Why's it *snowing* indoors?",
+  "start": 16.011,
+  "end": 17.581,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_alfie.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "mate",
+  "text": "Where's the *gas* gone?",
+  "start": 18.181,
+  "end": 19.291,
+  "exaggeration": 0.8,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/07_mate.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "narrator",
+  "text": "What if Britain actually *ran out* of gas in January?",
+  "start": 22.091,
+  "end": 25.442,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/08_narrator.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "storekeeper",
+  "text": "You're stood on Britain's gas *store*.",
+  "start": 27.341,
+  "end": 29.131,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/09_storekeeper.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "alfie",
+  "text": "Why's it *empty*?",
+  "start": 29.431,
+  "end": 30.572,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/10_alfie.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "storekeeper",
+  "text": "Under a *quarter* full. Last year, forty percent.",
+  "start": 30.872,
+  "end": 34.081,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/11_storekeeper.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "alfie",
+  "text": "Then where's the rest *from*?",
+  "start": 34.381,
+  "end": 35.661,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_alfie.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "storekeeper",
+  "text": "Pipes and *ships*. Every single day.",
+  "start": 35.961,
+  "end": 39.141,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/13_storekeeper.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "mate",
+  "text": "Who else is *buying* it?",
+  "start": 40.341,
+  "end": 41.381,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_mate.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "alfie",
+  "text": "It's *tripled*!",
+  "start": 41.781,
+  "end": 42.891,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/15_alfie.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "nan",
+  "text": "Up *four* hundred and forty-three.",
+  "start": 44.291,
+  "end": 46.301,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/16_nan.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "alfie",
+  "text": "But it's *capped*, isn't it?",
+  "start": 46.601,
+  "end": 48.031,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_alfie.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "nan",
+  "text": "...that the price cap doesn't cap your *bill*.",
+  "start": 49.431,
+  "end": 51.661,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/18_nan.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "alfie",
+  "text": "Then what *does* it cap?",
+  "start": 51.961,
+  "end": 53.161,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_alfie.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "nan",
+  "text": "Each *unit*. Use more, pay more.",
+  "start": 53.361,
+  "end": 55.731,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/20_nan.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "alfie",
+  "text": "So the gas never runs *out*?",
+  "start": 56.031,
+  "end": 57.251,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/21_alfie.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "nan",
+  "text": "No, love. The *money* does.",
+  "start": 57.451,
+  "end": 60.161,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/22_nan.wav"
+ },
+ {
+  "i": 23,
+  "speaker": "producer",
+  "text": "Cut his *feed*! Now!",
+  "start": 60.961,
+  "end": 62.451,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/23_producer.wav"
+ },
+ {
+  "i": 24,
+  "speaker": "nan",
+  "text": "Your grandad fitted this meter in nineteen seventy fi\u2013",
+  "start": 62.601,
+  "end": 65.614,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {
+   "cut": "five@0.45"
+  },
+  "file": "voice/24_nan.wav"
+ }
+]
