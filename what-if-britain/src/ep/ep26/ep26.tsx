@@ -28,13 +28,25 @@ export const TITLE = { at: S(6) + 0.36, until: S(6) + 2.1 };
 const from = (a: Actor, t0: number): Actor => ({
   ...a, keys: a.keys.map(([t, p, e]) => [t - t0, p, e] as Key3),
   heldL: a.heldL && ((ts) => a.heldL!(ts + t0)), heldR: a.heldR && ((ts) => a.heldR!(ts + t0)), pin: a.pin && ((ts) => a.pin!(ts + t0)),
+  bounce: typeof a.bounce === 'function' ? ((ts) => (a.bounce as (x: number) => number)(ts + t0)) : a.bounce,
+  shuffle: a.shuffle?.map(([s0, s1]) => [s0 - t0, s1 - t0] as [number, number]),
 });
+// the fidget: he tosses the bar and catches it (a spinning arc above his hand) inside [t0, t0 + dur]
+const toss = (ts: number, t0: number, dur = 0.55, h = 0.28) => {
+  const u = prog(ts, t0, t0 + dur, 'lin');
+  return u > 0 && u < 1 ? { y: 4 * h * u * (1 - u), r: 2 * PI * u } : { y: 0, r: 0 };
+};
 
 // ---------- the bait: Alfie over the trapdoor, three-quarters to camera, the counter on his left-front ----------
 const AX = TRAP.x, AZ = TRAP.z;
 const alfBait: Actor = {
   who: 'lead', seed: 0.3,
-  heldR: (t) => (t > 1.6 ? <group position={[0, -0.03, 0.04]} rotation={[0, PI / 2, 0]}><GoldBar s={1.5} glint={0.4} /></group> : null),
+  bounce: (t) => (t < T_HOLE0 ? 1 : 0), shuffle: [[1.95, 2.95]],
+  heldR: (t) => {
+    if (t <= 1.6) return null;
+    const k = toss(t, 4.5);
+    return <group position={[0, -0.03 + k.y, 0.04]} rotation={[k.r, PI / 2, 0]}><GoldBar s={1.5} glint={0.4} /></group>;
+  },
   keys: [
     // frame 1: the jar is already tipping in his left hand, coins pouring onto the counter
     [0, { x: AX, z: AZ, ry: PI / 2 - 0.55, spine: 8, shL: [80, 30], elL: 30, handL: 'fist', shR: [30, 10], elR: 60, face: 'happy', headNod: 6 }],
@@ -138,9 +150,13 @@ const booth2: Shot = {
 
 // ---------- the drop: the white crack; Alfie crashes down onto the chippy bench, the bar in his lap ----------
 const SEAT = { x: CHIPPY.benchX + 0.02, y: 0.06, z: CHIPPY.benchZ, ry: PI / 2, sit: true, hipL: [88, 8] as [number, number], knL: 88, hipR: [88, 8] as [number, number], knR: 88 };
-const barLap = () => <group position={[0, -0.03, 0.05]} rotation={[0, PI / 2, 0]}><GoldBar s={1.5} glint={0.6} /></group>;
+const barLap = (ts = 0, t0 = -9) => {
+  const k = toss(ts, t0);
+  return <group position={[0, -0.03 + k.y, 0.05]} rotation={[k.r, PI / 2, 0]}><GoldBar s={1.5} glint={0.6} /></group>;
+};
 const alfDrop: Actor = {
-  who: 'lead', seed: 0.3, pin: (ts) => 0.5 + 0.5 * Math.abs(Math.sin(ts * 7)), heldR: barLap,
+  who: 'lead', seed: 0.3, pin: (ts) => 0.5 + 0.5 * Math.abs(Math.sin(ts * 7)), heldR: () => barLap(),
+  bounce: (ts) => prog(ts, 0.6, 1.0, 'io'), // lands, then the bounce comes straight back
   keys: [
     [0, { ...SEAT, y: 2.6, sit: false, shR: [170, 10], elR: 5, shL: [170, 10], elL: 5, face: 'scream' }],
     [0.32, { ...SEAT, shR: [60, 10], elR: 80, shL: [40, 20], elL: 60, spine: 18, face: 'shock', headNod: 14 }, 'in'],
@@ -177,7 +193,8 @@ const mate1: Shot = {
 
 // ---------- "So my bar makes me rich?": Alfie on the bench, grinning at the bar ----------
 const alfRich: Actor = {
-  who: 'lead', seed: 0.3, pin: () => 0.6, heldR: barLap,
+  who: 'lead', seed: 0.3, pin: () => 0.6, heldR: (ts) => barLap(ts, 0.15),
+  bounce: 1, shuffle: [[1.35, 2.5]], // "...makes me rich?": the money shuffle on the bench
   keys: [
     [0, { ...SEAT, ry: PI / 2 - 0.4, shR: [55, 10], elR: 95, shL: [30, 20], elL: 70, spine: 14, face: 'disbelief', headNod: 18 }],
     [0.6, { face: 'smug', headNod: 10, headTilt: 8 }],
@@ -199,7 +216,7 @@ const whatif: Shot = {
   sw: 1,
   set: () => <Chippy />,
   cast: [
-    { ...alfRich, keys: [[0, { ...SEAT, ry: PI / 2 - 0.6, shR: [50, 10], elR: 110, shL: [50, 20], elL: 110, spine: 18, face: 'happy', headNod: 12 }], [1.5, { face: 'smug', headTilt: -6 }]] },
+    { ...alfRich, shuffle: [], heldR: () => barLap(), keys: [[0, { ...SEAT, ry: PI / 2 - 0.6, shR: [50, 10], elR: 110, shL: [50, 20], elL: 110, spine: 18, face: 'happy', headNod: 12 }], [1.5, { face: 'smug', headTilt: -6 }]] },
     { ...mateFlake, keys: [[0, { x: 0.35, z: -0.95, ry: -0.8, face: 'bored', shR: [40, 10], elR: 100, handR: 'fist', shL: [10, 10], elL: 20 }], [1.4, { headTurn: -20, face: 'disbelief' }]] },
   ],
 };

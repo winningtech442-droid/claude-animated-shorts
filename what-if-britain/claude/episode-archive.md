@@ -59,3 +59,7 @@ The one change: the shorter set-up (v3.1): Booth 2.98 s, the drop at 11.6 s (was
 Q4 money traps (lane 2), so a gain cannot be pinned on the set-up alone; read the 3 s and 10-30 s holds together.
 Keep the shorter set-up if, over 3 episodes, it beats 10 s 44 % and 30 s 21 %. Also new: fact cards on screen
 (Report Fraud), cover text "CHRISTMAS MONEY TRAPS · PART 1", pinned share comment. Length 67.2 s.
+
+### EP26 kinetic test (5 Dec 2026)
+Alfie moves the whole time: a heel-bounce at ~2.1 Hz, phased on episode time so it carries across cuts, plus a money shuffle on the price beats (the bar landing, "makes me rich?") and a bar-toss fidget. It replaces the thrust idea, which TikTok would likely class as sexually suggestive and keep off For You.
+Confound: EP26 also tests the v3.1 shorter set-up and is a new topic (gold), so a lift can't be credited to the movement alone. To isolate it, keep the bounce on EP27 and change nothing else.

@@ -27,6 +27,10 @@ export type Actor = {
   heldL?: (ts: number) => React.ReactNode; heldR?: (ts: number) => React.ReactNode;
   seed?: number; noBreath?: boolean;
   mute?: boolean; // no lip flap (e.g. the speaker's mouth is hidden or the line is a voice in their head)
+  // EP26 kinetic test: a constant heel-bounce (amplitude 0..1, by shot time so a fall can switch it off), phased on
+  // episode time so it runs straight across cuts; and momentary money shuffles [shot t0, t1].
+  bounce?: number | ((ts: number) => number);
+  shuffle?: [number, number][];
 };
 
 const ROOT = ['y', 'z', 'rx', 'ry', 'rz', 'fz', 'scale'] as const;
@@ -47,9 +51,39 @@ export const actorAt = (a: Actor, ts: number) => {
   return { body: a.noBreath ? body : breathe(body, ts, 3.4, 0.8), root, vis };
 };
 
+const BOUNCE_HZ = 2.1; // ~126 bpm: a happy heel-bounce, not a jog
+const kinetic = (a: Actor, b0: any, r0: Record<string, number>, ts: number, t: number) => {
+  const amp = typeof a.bounce === 'function' ? a.bounce(ts) : a.bounce ?? 0;
+  let sh = 0; // shuffle envelope 0..1, eased in and out over 0.15 s
+  for (const [s0, s1] of a.shuffle ?? []) sh = Math.max(sh, Math.min(clamp((ts - s0) / 0.15), clamp((s1 - ts) / 0.15)));
+  if (!amp && !sh) return { body: b0, root: r0 };
+  const body = { ...b0 }, root = { ...r0 };
+  const ph = 2 * Math.PI * BOUNCE_HZ * t;
+  const dip = (1 - Math.cos(ph)) / 2; // 0 up on the toes .. 1 knees bent
+  if (body.sit) {
+    root.y += 0.022 * amp * Math.abs(Math.sin(ph / 2)); // a seated bounce on the bench
+    body.spine = (body.spine ?? 0) + 3 * amp * dip;
+  } else {
+    body.crouch = Math.max(body.crouch ?? 0, 0) + 0.13 * amp * dip;
+    root.y += 0.028 * amp * (1 - dip);
+  }
+  body.headNod = (body.headNod ?? 0) + 4 * amp * dip;
+  if (sh) { // the money shuffle: shoulders shimmy and he shifts side to side at double time
+    const w = Math.sin(2 * ph);
+    body.x = (body.x ?? 0) + 0.05 * sh * Math.sin(ph);
+    root.fz += 0.05 * sh * Math.sin(ph);
+    const shL = (body.shL ?? [0, 0]) as [number, number], shR = (body.shR ?? [0, 0]) as [number, number];
+    body.shL = [shL[0] + 12 * sh * w, shL[1]]; body.shR = [shR[0] - 12 * sh * w, shR[1]];
+    body.shrug = (body.shrug ?? 0) + 0.4 * sh * Math.max(0, w);
+    body.headTilt = (body.headTilt ?? 0) + 7 * sh * Math.sin(ph);
+  }
+  return { body, root };
+};
+
 export const ActorView: React.FC<{ a: Actor; ts: number; t: number; talk?: number }> = ({ a, ts, t, talk = 0 }) => {
-  const { body, root, vis } = actorAt(a, ts);
+  const { body: b0, root: r0, vis } = actorAt(a, ts);
   if (!vis) return null;
+  const { body, root } = kinetic(a, b0, r0, ts, t);
   const look = a.look ?? CAST[a.who];
   const f0 = blink(body.faceMix, ts + (a.seed ?? 0), a.seed ?? 0.5);
   const face = talk > 0 ? { ...f0, open: Math.max(f0.open, talk), teeth: Math.max(f0.teeth, 0.5 * talk), width: f0.width * (1 - 0.15 * talk) } : f0;
