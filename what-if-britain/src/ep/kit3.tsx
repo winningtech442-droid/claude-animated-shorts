@@ -61,13 +61,13 @@ const kinetic = (a: Actor, b0: any, r0: Record<string, number>, ts: number, t: n
   const ph = 2 * Math.PI * BOUNCE_HZ * t;
   const dip = (1 - Math.cos(ph)) / 2; // 0 up on the toes .. 1 knees bent
   if (body.sit) {
-    root.y += 0.022 * amp * Math.abs(Math.sin(ph / 2)); // a seated bounce on the bench
-    body.spine = (body.spine ?? 0) + 3 * amp * dip;
+    root.y += 0.055 * amp * Math.abs(Math.sin(ph / 2)); // a seated bounce on the bench
+    body.spine = (body.spine ?? 0) + 6 * amp * dip;
   } else {
-    body.crouch = Math.max(body.crouch ?? 0, 0) + 0.13 * amp * dip;
-    root.y += 0.028 * amp * (1 - dip);
+    body.crouch = Math.max(body.crouch ?? 0, 0) + 0.28 * amp * dip;
+    root.y += 0.07 * amp * (1 - dip);
   }
-  body.headNod = (body.headNod ?? 0) + 4 * amp * dip;
+  body.headNod = (body.headNod ?? 0) + 7 * amp * dip;
   if (sh) { // the money shuffle: shoulders shimmy and he shifts side to side at double time
     const w = Math.sin(2 * ph);
     body.x = (body.x ?? 0) + 0.05 * sh * Math.sin(ph);
