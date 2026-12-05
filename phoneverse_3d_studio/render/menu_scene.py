@@ -237,6 +237,8 @@ h_.data.materials.append(hatm); h_.parent = HAT; h_.rotation_euler = (math.radia
 bpy.ops.mesh.primitive_torus_add(major_radius=0.108, minor_radius=0.024, location=(0, 0, 0)); t_ = bpy.context.active_object
 t_.data.materials.append(furm); t_.parent = HAT
 sphere("hat_pom", 0.035, (0, -0.07, 0.22), furm, seg=12, parent=HAT)
+HOOD = empty("hood"); hoodm = mat("hood_black", (0.025, 0.025, 0.03), 0.9)
+sphere("hood_cap", 0.118, (0, 0.0, 0.02), hoodm, seg=20, parent=HOOD); HOOD.children[0].scale = (1.0, 1.0, 0.82)
 OFFSTAGE = Vector((0, 0, -200))
 def head_of(who): return bone_world(C[who]["arm"], "Bip01 Head")
 def hdg(v): return math.degrees(math.atan2(v.x, -v.y))
@@ -248,8 +250,10 @@ YOU_ST = OS_ + Vector((-0.3, -0.35, 0)); RAF_ST = OS_ + Vector((0.6, 0.55, 0))  
 
 # =====================================================================================================================
 # choreography: key times (all from the voice timeline; the same anchors as compose_menu.py and sfx_menu.py)
-T_SLIDE = (0.0, 0.75)                       # hook: the leaflet slides over the phone
-T_DRAG = (1.75, 3.1)                         # hook: dragged off the table with the phone under it, up to his chest
+SN_END = 2.0                                # cold open: the fake-out snatch on the street, 0-2.0 s, then the smash cut to the pub
+T_FRZ = 1.85                                # the snatch freezes (the red X is stamped on it in compose)
+T_SLIDE = (1.9, 2.45)                       # hook: the leaflet slides over the phone
+T_DRAG = (2.55, 3.45)                        # hook: dragged off the table with the phone under it, up to his chest
 T_SLAP = S["L02"] - 0.08                     # her hand slaps the empty table
 T_REW = W("L04", "rewind")                   # rewind (compose: the VHS rewind)
 T_SET = S["L05"] - 0.3                       # FRIDAY 6:42 PM: she lays the phone down
@@ -280,9 +284,9 @@ def phone_nup(ph):
 
 # ---------------------------------------------------------------- shots
 TABLE_C = Vector((-0.04, -0.04, TZ))
-def sh_table(t):    # frame 1 and the loop: high over Dani's shoulder, down onto the phone between the pints; slow push
-    u = ramp(t, 0, T_DRAG[1]); f = PH_AT + Vector((0.02, 0.02, 0))
-    return cam_of(PH_AT + Vector((0.12, 0.6, lerp(0.98, 0.92, u))), f, lerp(28, 30, u), f)
+def sh_table(t):    # the smash cut: wide and high, then a hard punch in onto the phone between the pints as the leaflet lands
+    u = ease(ramp(t, SN_END, SN_END + 0.45)); v = ramp(t, SN_END + 0.45, T_DRAG[1]); f = PH_AT + Vector((0.02, 0.02, 0))
+    return cam_of(PH_AT + Vector((lerp(0.26, 0.12, u), lerp(0.85, 0.6, u), lerp(1.12, 0.98, u) - 0.06 * v)), f, lerp(22, 28, u) + 2 * v, f)
 def sh_loss(t):     # medium on You: the slap on the empty table, the look round, then deadpan down the lens with her pint
     h = head_of("YOU"); u = ramp(t, T_SLAP - 0.1, S["L04"])
     return cam_of(Vector((-0.2, -1.35, 1.48)) + Vector((lerp(0.08, -0.05, u), lerp(0.0, 0.25, u), 0)), h + Vector((0.12, 0, -0.22)), 30, h)
@@ -334,7 +338,70 @@ def sh_end(t):      # You down the lens: "Send this to the mate..."; then tilts 
     c1, t1, l1, f1 = sh_table(0.0)[:4]
     return cam_of(eye0.lerp(c1, u), tg0.lerp(t1, u), lerp(36, l1, u), tg0.lerp(f1, u))
 
-SHOTS = [("table", -1, S["L02"] - 0.1, sh_table), ("loss", S["L02"] - 0.1, S["L04"], sh_loss), ("point", S["L04"], T_SET - 0.15, sh_point),
+
+# ---------------------------------------------------------------- the cold open: the snatch everyone expects (street, 0-2.0 s)
+# eff(t): choreography time. Real time to 0.5 s, then slow motion (x0.3) until the freeze at T_FRZ, so the grab and the spinning phone
+# play out over "snatch it out your hand"; the picture is held from T_FRZ to the smash cut.
+SLO = 0.3
+def eff(t):
+    t = min(t, T_FRZ)
+    return t if t < 0.5 else 0.5 + (t - 0.5) * SLO
+TE_GRAB, TE_THROW = 0.55, 0.70
+GX = 202.2                                   # where the grab happens (the streetlight is behind them, backlighting)
+YOU_V, THIEF_V = 1.45, 5.0
+def you_sn(te): return Vector((GX - YOU_V * (TE_GRAB - te), 0.42, 0))
+def thief_sn(te): return Vector((GX + 0.12 + THIEF_V * (te - TE_GRAB), -0.18, 0))
+H_SN = hdg(Vector((1, 0, 0)))
+def phone_you(te):    # in her right hand (the road side), screen up toward her face
+    return you_sn(te) + Vector((0.12, -0.2, 1.05))
+def thief_hand(te):   # his hand: reaching for the phone, then pulled in to his chest
+    if te < TE_GRAB: return phone_you(te)
+    k = ramp(te, TE_GRAB, TE_THROW); chest = thief_sn(te) + Vector((0.35, 0.02, 1.15 + 0.05 * math.sin(te * 40)))
+    return phone_you(TE_GRAB).lerp(chest, k)
+def phone_air(te):    # thrown: a ballistic arc toward the camera side with a tumble
+    d = te - TE_THROW; p0 = thief_hand(TE_THROW); v = Vector((0.8, -1.6, 2.6)); return p0 + v * d + Vector((0, 0, -0.5 * 5.0 * d * d)), Vector((5.5 * d * 6, 3.0 * d * 6, 9 * d * 6))
+def snatch_frame(t, camp):
+    te = eff(t); rig.T_NOW = te
+    Y, D, R, TH = C["YOU"], C["DANI"], C["RAFFLE"], EXTRAS[0]
+    place_arm(D, OFFSTAGE, 0); place_arm(R, OFFSTAGE, 0); HAT.location = OFFSTAGE
+    for k in (1, 2): place_arm(EXTRAS[k], OFFSTAGE, 0)
+    for o_ in (LEAF, LEAF2, TBOOK, DPH): o_.location = OFFSTAGE
+    drive(Y, "YOU_SN", you_sn(te), H_SN, "f_walk_neutral_01", te)
+    drive(TH, "THIEF_SN", thief_sn(te), H_SN, "m_run_fast_01", te)
+    bpy.context.view_layer.update()
+    show(YPH_TX, "snatch_scr", lambda: UI.lock(True, 1))
+    FT, RT = body_frame(TH); chT = bone_world(TH["arm"], "Bip01 Spine2")
+    chY = bone_world(Y["arm"], "Bip01 Spine2"); FY, RY = body_frame(Y)
+    if te < TE_GRAB + 0.02:                                           # she walks scrolling; his hand reaches for it
+        hold(Y, "R", YPH, phone_you(te), phone_you(te) + Vector((-0.2, 0.3, 0.25)))
+        hand_to(Y, "L", chY - RY * 0.2 + Vector((0, 0, -0.35)), (0, 0, -0.4))
+        reach = ramp(te, TE_GRAB - 0.2, TE_GRAB); rest_ = chT + FT * 0.2 + Vector((0, 0, -0.3))
+        hand_to(TH, "R", rest_.lerp(phone_you(te) + Vector((0, 0.04, 0)), reach), (0, 0, -0.5))
+    elif te < TE_THROW:                                               # yanked out of her hand into his
+        ph = thief_hand(te); flat(YPH, ph, 0); YPH.rotation_euler = (math.radians(20), math.radians(10), math.radians(30 * (te - TE_GRAB) / 0.15))
+        hand_to(TH, "R", ph, (0, 0, -0.5))
+        hand_to(Y, "R", ph.lerp(phone_you(te), 0.25) + Vector((-0.05, 0, 0)), (0, 0, -0.5)); hand_to(Y, "L", chY - RY * 0.2 + Vector((0, 0, -0.35)), (0, 0, -0.4))
+    else:                                                             # thrown up: spinning in slow motion
+        pa, rot = phone_air(te); YPH.location = pa; YPH.rotation_euler = (rot.x, rot.y, rot.z)
+        hand_to(TH, "R", chT + FT * 0.3 + Vector((0, 0, 0.25)), (0, 0, -0.5))
+        k = ramp(te, TE_THROW, TE_THROW + 0.12); hand_to(Y, "R", phone_you(TE_GRAB).lerp(chY + FY * 0.45 + Vector((0, 0, 0.25)), k), (0, 0, -0.5))
+        hand_to(Y, "L", chY - RY * 0.2 + Vector((0, 0, -0.35)), (0, 0, -0.4))
+    look_at(Y, YPH.matrix_world.translation if te < TE_GRAB + 0.1 else thief_sn(te) + Vector((0, 0, 1.5)), 0.85)
+    look_at(TH, YPH.matrix_world.translation if te < TE_THROW else thief_sn(te) + Vector((3, 0, 1.6)), 0.8)
+    set_face(Y, t, "YOU", [[0, "happy", 0.4], [0.5, "shock", 1]], lips=False)
+    bpy.context.view_layer.update(); wear_head(HOOD, TH, 0.1)
+    bpy.context.view_layer.update()
+
+def sh_sn1(t):     # frame 1: low and ahead of her, backing away as she walks scrolling; the thief already sprinting up behind her
+    te = eff(t); y = you_sn(te); return cam_of(y + Vector((2.6 + 0.8 * t, -1.2, 0.35)), y + Vector((-0.5, 0.1, 0.95)), 28, y + Vector((0, 0, 1.2)))
+def sh_sn2(t):     # three-quarter front onto the grab, a hard whip in
+    u = ramp(t, 0.5, 1.2); g = Vector((GX + 0.15 + 0.35 * u, 0.1, 1.15)); return cam_of(Vector((GX + 1.5 + 0.3 * u, -2.7, 1.0 - 0.1 * u)), g, 30, g)
+def sh_sn3(t):     # the phone tumbling mid-air, centred; the thief runs off through the background
+    te = eff(t); pa, _ = phone_air(max(te, TE_THROW)); u = ramp(t, 1.2, T_FRZ)
+    return cam_of(pa + Vector((0.12 + 0.1 * u, -1.35 + 0.1 * u, 0.04)), pa, 34, pa)
+
+SHOTS = [("snatch1", -1, 0.5, sh_sn1), ("snatch2", 0.5, 1.2, sh_sn2), ("snatch3", 1.2, SN_END, sh_sn3),
+         ("table", SN_END, S["L02"] - 0.1, sh_table), ("loss", S["L02"] - 0.1, S["L04"], sh_loss), ("point", S["L04"], T_SET - 0.15, sh_point),
          ("setup", T_SET - 0.15, S["L07"] - 0.1, sh_setup), ("thief", S["L07"] - 0.1, S["L08"] - 0.1, sh_thief),
          ("cover", S["L08"] - 0.1, S["L09"], sh_cover), ("snap", S["L09"], S["L10"] - 0.1, sh_snap), ("wave", S["L10"] - 0.1, T_SLOW[0], sh_wave),
          ("slow", T_SLOW[0], T_SLOW[1], sh_slow), ("lost", T_SLOW[1], S["L15"] - 0.1, sh_lost), ("vm", S["L15"] - 0.1, S["L17"] - 0.1, sh_vm),
@@ -346,6 +413,7 @@ def shot_at(t):
         if sh[1] <= t < sh[2]: return sh
     return SHOTS[0] if t < SHOTS[0][1] else SHOTS[-1]
 STREET_SHOTS = ("street1", "street2")
+SNATCH_SHOTS = ("snatch1", "snatch2", "snatch3")
 CLOSE = ("table", "snap", "slow", "street1")
 def outside(t): return shot_at(t)[0] in STREET_SHOTS
 
@@ -411,8 +479,11 @@ def set_frame(t, cam_loc=None):
     camp = cam_loc
     Y, D, R = C["YOU"], C["DANI"], C["RAFFLE"]
     out = outside(t)
+    HOOD.location = OFFSTAGE
     for o_ in (PINT1, PINT2): o_.location = OFFSTAGE
     LEAF2.location = OFFSTAGE; TBOOK.location = OFFSTAGE
+    if t < SN_END:
+        snatch_frame(t, camp); return
     if out:
         street_frame(t, camp); return
     for k, (p_, h_, clip) in enumerate(EXTRA_AT): drive(EXTRAS[k], f"X{k}", p_, h_, clip, t + 3 * k)
@@ -607,13 +678,13 @@ def clear_of_heads(p, tg, who):
 def set_cam(t):
     name, t0, t1, fn = shot_at(t); r = fn(t); p, tg, lens, foc = r[:4]
     p0 = p
-    if name not in CLOSE and name not in ("thief", "wave", "nooo"):
+    if name not in CLOSE and name not in ("thief", "wave", "nooo") + SNATCH_SHOTS:
         p = clear_of_heads(p, tg, ("YOU", "RAFFLE") if name in STREET_SHOTS else ("YOU", "DANI", "RAFFLE"))
     k = (p - tg).length / max(1e-4, (p0 - tg).length); lens *= k ** 0.8
     cam.location = p; cam.rotation_euler = (tg - p).to_track_quat("-Z", "Y").to_euler()
     cam.data.lens = lens; cam.data.dof.focus_distance = max(0.03, (foc - p).length)
     cam.data.dof.aperture_fstop = 5.6 if name in CLOSE else 2.8
-    fill_d.energy = 35 if name in STREET_SHOTS else 60
+    fill_d.energy = 35 if name in STREET_SHOTS else 160 if name in SNATCH_SHOTS else 60
     return name
 
 sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = a.samples; sc.cycles.use_denoising = True
@@ -621,7 +692,7 @@ sc.cycles.max_bounces = 4; sc.cycles.transparent_max_bounces = 8; sc.cycles.diff
 sc.render.resolution_x, sc.render.resolution_y = a.res; sc.render.fps = FPS
 if a.threads: sc.render.threads_mode = "FIXED"; sc.render.threads = a.threads
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
-for clip in ("f_idle_neutral_01", "f_idle_nervous_02", "f_idle_breathe_01", "f_gestic_talk_excited_01", "f_walk_neutral_01",
+for clip in ("m_run_fast_01", "f_idle_neutral_01", "f_idle_nervous_02", "f_idle_breathe_01", "f_gestic_talk_excited_01", "f_walk_neutral_01",
              "m_idle_neutral_01", "m_idle_look_around_01", "m_walk_neutral", "m_gestic_talk_excited_01"): bake(clip)
 sc.frame_set(1)
 
@@ -656,6 +727,9 @@ else:
     for f in range(max(f0, 0), min(f1, F_END), a.step):
         p = os.path.join(a.out, f"{f:04d}.png")
         if os.path.exists(p): set_frame(f / FPS); continue
+        if T_FRZ <= f / FPS < SN_END and f > int(T_FRZ * FPS) and os.path.exists(os.path.join(a.out, f"{int(T_FRZ * FPS):04d}.png")):
+            fz = int(T_FRZ * FPS)
+            shutil.copyfile(os.path.join(a.out, f"{fz:04d}.png"), p); shutil.copyfile(os.path.join(a.out, f"{fz:04d}.json"), os.path.splitext(p)[0] + ".json"); continue
         hs = hidden_span(f / FPS)
         if hs and f % 12 and f - 1 >= 0 and hidden_span((f - 1) / FPS) == hs and os.path.exists(os.path.join(a.out, f"{f - 1:04d}.png")):
             shutil.copyfile(os.path.join(a.out, f"{f - 1:04d}.png"), p); continue     # a still is enough under an insert

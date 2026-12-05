@@ -16,7 +16,8 @@ Send this to the mate who leaves their phone on the table.
 #phonesafety #scamawareness #ukscams #pubtok
 
 ## Settings
-- Cover: menu_trick_cover.png (frame 1, text above the fold). Frame 1 itself has no caption.
+- Cover: docs/menu_trick_cover.png (the frozen snatch with the red X, line 1 under it). Frame 1 of the video is the street snatch, with captions.
+- Cold open (added after review): 0-2 s the snatch viewers expect, slow motion on "snatch it out your hand", freeze and red X at 1.85 s, white-flash smash cut to the pub at 2.0 s.
 - Pinned comment: "Quick one: where does your phone live in the pub? Table, pocket or bag? Be honest."
 - AI-generated content toggle: ON (synthetic voice, animated people). Costs nothing.
 - Contains a bleeped swear. Do not add it to the caption.

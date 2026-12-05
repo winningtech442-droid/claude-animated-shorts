@@ -140,13 +140,21 @@ def build_cues(tl, words):
     T_IN = S["L25"] - 0.2                      # back in the pub
     END = E["L27"] + 0.5
     # ---- beds
-    bed(0.0, T_SLOW0, "pub: crowd, clinks", lambda d: pub_bed(d, r), extra=1)
+    T_SN_END, T_FRZ = 2.0, 1.85                # cold open: the fake-out snatch on the street, then the smash cut to the pub
+    bed(0.0, T_SN_END, "street: traffic (fake-out snatch)", lambda d: street_bed(d, r), extra=0)
+    bed(T_SN_END, T_SLOW0, "pub: crowd, clinks", lambda d: pub_bed(d, r), extra=1)
     bed(T_SLOW0, T_SLOW1, "pub, slow motion: muffled", lambda d: lp_st(pub_bed(d, r)) * 0.5, extra=-6)
     bed(T_SLOW1, T_OUT, "pub: crowd, clinks", lambda d: pub_bed(d, r), extra=1)
     bed(T_OUT, T_IN, "street: traffic under a streetlight", lambda d: street_bed(d, r), extra=0)
     bed(T_IN, END, "pub: crowd, clinks", lambda d: pub_bed(d, r), extra=1)
     # ---- beat 1-2: the hook and the loss
-    ev(0.05, "the leaflet slides over the phone", lambda: paper_slide(r, 0.7), "normal")
+    ev(0.12, "thief sprints up behind her: whoosh", lambda: whip(r, 0.4, bright=False), "normal", p=-0.4)
+    ev(0.55, "the grab: slow-motion boom", lambda: low_boom(r), "big")
+    ev(0.70, "the phone yanked free", lambda: whip(r, 0.3), "subtle", p=0.3)
+    ev(T_FRZ, "freeze: red X stamped", lambda: low_boom(r), "big")
+    ev(T_FRZ + 0.02, "freeze: stamp slap", lambda: slap(r), "normal")
+    ev(T_SN_END - 0.07, "smash cut whoosh", lambda: whip(r, 0.22), "normal")
+    ev(T_SN_END - 0.1, "the leaflet slides over the phone", lambda: paper_slide(r, 0.6), "normal")
     ev(S["L02"] - 0.08, "hand slaps the empty table", lambda: slap(r), "normal")
     ev(T_REW - 0.2, "tape rewind", lambda: rewind(r, 1.0), "normal")
     # ---- beat 3: FRIDAY 6:42 PM

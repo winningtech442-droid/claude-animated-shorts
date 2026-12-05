@@ -58,6 +58,7 @@ LABELS = [(T_SET - 0.15, S["L07"] - 0.15, "FRIDAY · 6:42 PM", "card"),
           (S["L22"] - 0.05, E["L23"] + 0.05, "2. HIDE LOCK SCREEN PREVIEWS", GREEN_L),
           (S["L27"] - 0.05, T_END, "SEND THIS TO THAT MATE", DARK)]
 FOLLOW = (Wd("L17", "follow") - 0.1, E["L17"] + 0.15)
+SN_END, T_FRZ = 2.0, 1.85                                  # cold open: the fake-out snatch freezes, a red X is stamped, smash cut to the pub
 
 
 def chunks():
@@ -178,6 +179,26 @@ def slowmo(img, t):
     return Image.composite(out, Image.blend(out, dark, 0.65 * k), vg)
 
 
+def fake_out(img, t):
+    """the belief, crossed out: slow-motion grade through the grab, then on the freeze a red X is slammed over it; a white flash on the cut"""
+    if 0.5 <= t < T_FRZ:
+        k = min(1.0, (t - 0.5) / 0.12) * 0.7
+        out = ImageEnhance.Color(img).enhance(1 - 0.25 * k)
+        vg = Image.new("L", (W, H), 0); ImageDraw.Draw(vg).ellipse((-260, 60, W + 260, H - 60), fill=255); vg = vg.filter(ImageFilter.GaussianBlur(170))
+        return Image.composite(out, Image.blend(out, Image.new("RGB", (W, H), (0, 0, 0)), 0.55 * k), vg)
+    if T_FRZ <= t < SN_END:
+        u = clamp((t - T_FRZ) / 0.07); sc = lerp(2.4, 1.0, ease(u)); al = clamp((t - T_FRZ) / 0.03)
+        out = ImageEnhance.Color(img).enhance(0.55); out = ImageEnhance.Brightness(out).enhance(0.8)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); cx, cy = W // 2 + int(10 * math.sin(t * 140) * (1 - u)), int(H * 0.40); r_ = int(330 * sc)
+        for col, wd in (((0, 0, 0, int(255 * al)), 170 * sc), ((228, 24, 36, int(255 * al)), 120 * sc)):
+            for sgn in (1, -1):
+                d.line([(cx - r_, cy - sgn * r_), (cx + r_, cy + sgn * r_)], fill=col, width=int(wd))
+        return Image.alpha_composite(out.convert("RGBA"), ov).convert("RGB")
+    if SN_END <= t < SN_END + 0.07:
+        return Image.blend(img, Image.new("RGB", (W, H), (255, 255, 255)), 0.55 * (1 - (t - SN_END) / 0.07))
+    return img
+
+
 def phone_insert_img(bg, scr, case, t, t0, t1, tilt=-4):
     bgb = bg.filter(ImageFilter.GaussianBlur(26)); bgb = Image.blend(bgb, Image.new("RGB", bgb.size, (0, 0, 0)), 0.35)
     z = 1.0 + 0.05 * ease(clamp((t - t0) / max(0.5, t1 - t0)))
@@ -213,7 +234,7 @@ def inserts(img, t):
 
 
 def compose(img, t, f):
-    img = lock_ring(img, t, f); img = slowmo(img, t); img = rewind_fx(img, t); img = inserts(img, t)
+    img = fake_out(img, t); img = lock_ring(img, t, f); img = slowmo(img, t); img = rewind_fx(img, t); img = inserts(img, t)
     img = labels(img, t); img = follow(img, t); img = caption(img, t)
     return img
 
