@@ -1,0 +1,257 @@
+[
+ {
+  "i": 1,
+  "speaker": "narrator",
+  "text": "If you swapped your savings for a gold bar, you might think gold only ever goes *up*, but you might be surprised to know that\u2013",
+  "start": 0.0,
+  "end": 7.086,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {
+   "cut": "that@0.55",
+   "tempo": "1.08"
+  },
+  "file": "voice/01_narrator.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "narrator",
+  "text": "He's gone through the *floor*.",
+  "start": 8.386,
+  "end": 9.826,
+  "exaggeration": 0.7,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/02_narrator.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "producer",
+  "text": "F***** sake. The *pin*!",
+  "start": 9.776,
+  "end": 11.239,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true,
+   "bleep": "fuck's",
+   "tempo": "1.12"
+  },
+  "file": "voice/03_producer.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "mate",
+  "text": "Chips cost a *flake* of gold!",
+  "start": 12.339,
+  "end": 13.96,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.08"
+  },
+  "file": "voice/04_mate.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "alfie",
+  "text": "So my bar makes me *rich*?",
+  "start": 14.261,
+  "end": 15.96,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_alfie.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "narrator",
+  "text": "What if Britain's pound was still made of *gold*?",
+  "start": 17.46,
+  "end": 20.41,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/06_narrator.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "alfie",
+  "text": "Why's my bar *shrinking*?",
+  "start": 22.21,
+  "end": 23.57,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/07_alfie.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "mate",
+  "text": "Bread's gone *up* again!",
+  "start": 23.87,
+  "end": 24.86,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_mate.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "alfie",
+  "text": "Gold's *falling*?",
+  "start": 25.46,
+  "end": 26.441,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_alfie.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "mate",
+  "text": "Four hundred *thousand* bars?",
+  "start": 27.941,
+  "end": 29.261,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/10_mate.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "alfie",
+  "text": "They only own *two*?",
+  "start": 30.261,
+  "end": 31.41,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/11_alfie.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "mate",
+  "text": "Can we have *one*?",
+  "start": 31.71,
+  "end": 32.55,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/12_mate.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "alfie",
+  "text": "My savings are a *crumb*!",
+  "start": 34.35,
+  "end": 36.26,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/13_alfie.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "nan",
+  "text": "This one's *real*, love.",
+  "start": 38.46,
+  "end": 40.05,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/14_nan.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "nan",
+  "text": "...gold's dropped more than a *quarter* since January.",
+  "start": 40.45,
+  "end": 43.8,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/15_nan.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "alfie",
+  "text": "A *quarter*?",
+  "start": 44.1,
+  "end": 44.93,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_alfie.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "nan",
+  "text": "Grandad's sovereign was one *pound*.",
+  "start": 45.23,
+  "end": 47.5,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/17_nan.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "nan",
+  "text": "The gold in it? Over six hundred *quid*.",
+  "start": 47.8,
+  "end": 50.62,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/18_nan.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "alfie",
+  "text": "So gold *does* go up?",
+  "start": 51.22,
+  "end": 52.7,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_alfie.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "nan",
+  "text": "Over a century, love. Not every *year*.",
+  "start": 53.0,
+  "end": 56.09,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/20_nan.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "producer",
+  "text": "Don't let him *turn* it over!",
+  "start": 57.69,
+  "end": 58.93,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/21_producer.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "alfie",
+  "text": "That's my *pin*... on a coin older than Gra\u2013",
+  "start": 59.08,
+  "end": 61.146,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {
+   "cut": "Grandad@0.4"
+  },
+  "file": "voice/22_alfie.wav"
+ }
+]

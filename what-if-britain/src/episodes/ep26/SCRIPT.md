@@ -1,6 +1,8 @@
 # EP26: Golden Britain (What the World Wants, Part 2: gold)
 
-Status: script DRAFT 3 Dec 2026 · test render PENDING
+Status: script APPROVED 5 Dec 2026 · test render PENDING
+Fact-wording change 5 Dec (gold moved £2,825-£2,922 on 4 Dec): "nearly a third" -> "more than a quarter", "about six
+hundred and sixty" -> "over six hundred". Robust while gold is £2,550-£3,030/oz. Flagged to the user with the test render.
 
 What the World Wants, lane 1 (SERIES-WORLD-WANTS.md, gold; renumbered from EP25 because the Q4 episode took EP25).
 Second test of the v3.1 shorter set-up (Booth 3 s at most, Alfie facing the money stake by ~12 s). History and
@@ -9,12 +11,12 @@ explainer, never advice: nothing says buy, sell or hold gold; no dealer, coin pr
 ## The card (read this first)
 - **Premise:** Alfie swaps his savings jar for a gold bar and drops into a Britain where every pound is still gold,
   just as gold starts falling. His bar shrinks with every price tick.
-- **Opener myth, then the real fact:** "you might think gold only ever goes up" / gold has fallen nearly a third since
+- **Opener myth, then the real fact:** "you might think gold only ever goes up" / gold has fallen more than a quarter since
   its record in January 2026 (about £4,042 to about £2,820 an ounce). Nan pays it off in the twist.
 - **Mid-video line:** "What if Britain's pound was still made of *gold*?" at about 0:23 (36 %).
 - **Twist:** back in the real jeweller's, in daylight, Nan is having Grandad's old gold sovereign valued. "This one's
-  real, love... gold's dropped nearly a third since January." Then the long view: the sovereign was one pound, the gold
-  in it is worth about £660 now. Over a century, up. Not every year.
+  real, love... gold's dropped more than a quarter since January." Then the long view: the sovereign was one pound, the gold
+  in it is worth over £600 now. Over a century, up. Not every year.
 - **Cliffhanger:** the jeweller turns the sovereign over. Hand-engraved on the back: Alfie's pin. "That's my pin... on
   a coin older than Gran-"
 - **Swear (bleeped):** "F***'s sake" (the Producer) at about 0:10.
@@ -32,8 +34,8 @@ explainer, never advice: nothing says buy, sell or hold gold; no dealer, coin pr
 ## Facts (checked 3 Dec 2026; full notes and links in facts.md)
 | Fact | Where it shows up | Source |
 |---|---|---|
-| Gold record about £4,042/oz on 29 Jan 2026; about £2,820/oz on 3 Dec 2026: down nearly a third | Nan completes the narrator's sentence (0:46) | Chards record table; BullionVault 3 Dec; CNBC, Mining.com |
-| A gold sovereign was £1 and holds 7.32 g of gold; at £2,820/oz that gold is about £660 | Nan (0:52) | Chards sovereign spec + gold price |
+| Gold record about £4,042/oz on 29 Jan 2026; about £2,820/oz on 3 Dec 2026: down more than a quarter (-28 to -30 %) | Nan completes the narrator's sentence (0:46) | Chards record table; BullionVault 3 Dec; CNBC, Mining.com |
+| A gold sovereign was £1 and holds 7.32 g of gold; at £2,820-£2,920/oz that gold is £664-£688: "over six hundred" | Nan (0:52) | Chards sovereign spec + gold price |
 | The vaults hold around 400,000 gold bars; the Bank says it owns only two | The vault beat (0:34) | Bank of England explainer |
 | Britain left the gold standard on 21 Sept 1931 | Not said; context for the what-if | National Archives, LBMA |
 
@@ -87,10 +89,10 @@ ALFIE (holding the crumb, 0.8): My savings are a *crumb*!
 SEE: The grade flickers back to normal daylight. They're in the real jeweller's, the hole in the floor gone. Alfie's
 bar is a normal bar. Nan is at the counter; the Jeweller weighs Grandad's old gold sovereign on tiny scales.
 NAN (gentle, 0.6): This one's *real*, love.
-NAN (0.6): ...gold's dropped nearly a *third* since January.
-ALFIE (stunned, 0.8): A *third*?
+NAN (0.6): ...gold's dropped more than a *quarter* since January.
+ALFIE (stunned, 0.8): A *quarter*?
 NAN (0.5): Grandad's sovereign was one *pound*.
-NAN (0.5): The gold in it? About six hundred and sixty *quid*.
+NAN (0.5): The gold in it? Over six hundred *quid*.
 ALFIE (confused, 0.7): So gold *does* go up?
 NAN (0.5): Over a century, love. Not every *year*.
 
@@ -108,6 +110,6 @@ CUT TO BLACK
 - No new voices: Narrator, Producer, Alfie, Mate, Nan. The Jeweller and the Vault Guard are silent.
 - The board shows arrows only, no prices: no unsourced numbers on screen.
 - No dealer, bank logo, coin product or brand anywhere. The vault is unnamed.
-- Fact card in the twist: "Gold: about £4,040 an ounce in January, about £2,820 now" (source line: Chards / BullionVault).
+- Fact card in the twist: "Gold: about £4,040 an ounce in January, under £3,000 now" (source line: Chards / BullionVault). Set the exact figure on render day.
 - Re-check the gold price within 2 days of posting; if it has moved more than 5 %, update facts.md, the fact card and
-  Nan's "six hundred and sixty".
+  Nan's two fact lines (wording holds while gold is £2,550-£3,030).

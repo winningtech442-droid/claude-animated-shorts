@@ -27,3 +27,9 @@ Not stated as fact: the what-if (prices paid in grams of gold), the price board,
 Never advice: nothing says buy, sell or hold gold; no dealer, coin product or fund is named.
 Simplification to keep honest: under a real gold standard the pound's value was fixed to gold; the story shows
 "your money rides gold's ups and downs", which is what holding gold does. The twist line is about gold, not the pound.
+
+## Re-check 5 Dec 2026
+- 4 Dec 2026: BullionVault £2,824.63/oz (11:54 GMT); GOLD.co.uk £2,922.47/oz (22:08). Month range £2,626-£3,092.
+- Spoken wording made robust: "more than a quarter since January" (true below ~£3,030 against the £4,042 record);
+  "over six hundred quid" for a sovereign's gold (0.2354 oz; true above ~£2,550). Re-check before posting: if gold is
+  outside £2,550-£3,030, re-voice Nan's two lines.
