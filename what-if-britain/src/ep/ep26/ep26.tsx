@@ -5,6 +5,7 @@ import React from 'react';
 import words from '../../episodes/ep26/words.json';
 import lines from '../../episodes/ep26/lines.json';
 import { makeEpisode3, cam, Shot, Actor, Key3, prog, lerp } from '../kit3';
+import { ACT2, BLACK_AT, TOTAL } from './act2';
 import { Jewellers, Chippy, GoldBar, Coin, Loupe, SavingsJar, Booth, Clipboard, Note, JEWELLER, COUNTER, TRAP, CHIPPY } from './sets';
 
 const PI = Math.PI;
@@ -232,9 +233,10 @@ const boost = (sh: Shot): Shot => {
 
 export const ep26 = makeEpisode3({
   id: 'ep26',
-  shots: [bait, wide, loupe, booth1, booth2, drop, mate1, rich, whatif].map(boost),
+  shots: [bait, wide, loupe, booth1, booth2, drop, mate1, rich, whatif, ...ACT2].map(boost),
   words: words as any,
-  total: TEST_END,
+  total: TOTAL,
+  blackAt: BLACK_AT,
   title: TITLE,
   hook: { node: <>Savings into <span style={{ color: '#FFD43B' }}>gold</span>?</>, until: 3.0 },
 });

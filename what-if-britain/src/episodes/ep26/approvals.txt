@@ -1,3 +1,4 @@
 2026-12-03 script DRAFT sent
 2026-12-05 script APPROVED by user (as written)
 2026-12-05 test render out/ep26-test.mp4 (0-20.9 s) sent for approval: -14.3 LUFS, -2.2 dBTP; fact wording change flagged
+Test render approved 2026-12-05 (with the bigger bounce, the shuffle and the fidget)

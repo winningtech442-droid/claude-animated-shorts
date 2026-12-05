@@ -67,7 +67,7 @@ export type Body = {
   lean: number; turn: number; headTurn: number; headTilt: number; headNod: number;
   shL: [number, number]; elL: number; shR: [number, number]; elR: number;
   hipL: [number, number]; knL: number; hipR: [number, number]; knR: number;
-  handL?: 'open' | 'fist' | 'point'; handR?: 'open' | 'fist' | 'point';
+  handL?: 'open' | 'fist' | 'point' | 'two'; handR?: 'open' | 'fist' | 'point' | 'two';
   sit?: boolean; bounce?: number;
   // Whole-body acting (10 Nov). All default to 0, so older episodes look the same.
   spine?: number; // upper body bends forward (+) or back (-) at the waist, degrees; the legs stay planted
@@ -144,7 +144,10 @@ const Seg: React.FC<{ L: number; r: number; c: string; r2?: number }> = ({ L, r,
   </mesh>
 );
 
-const Hand: React.FC<{ c: string; kind: 'open' | 'fist' | 'point'; side: 1 | -1 }> = ({ c, kind, side }) => (
+const Hand: React.FC<{ c: string; kind: 'open' | 'fist' | 'point' | 'two'; side: 1 | -1 }> = ({ c, kind, side }) => {
+  // 'two': index and middle up (the Vault Guard's two fingers), the outer two curled like 'point'
+  const curl = (i: number) => (kind === 'point' ? i !== 1 : kind === 'two' ? i === 0 || i === 3 : false);
+  return (
   <group>
     <mesh scale={[1, 1.15, 0.7]} position={[0, -0.045, 0]}>
       <sphereGeometry args={[0.045, 16, 12]} />
@@ -157,14 +160,15 @@ const Hand: React.FC<{ c: string; kind: 'open' | 'fist' | 'point'; side: 1 | -1 
     </mesh>
     {kind !== 'fist'
       ? [-0.022, -0.007, 0.008, 0.023].map((x, i) => (
-          <mesh key={i} position={[x, kind === 'point' && i !== 1 ? -0.07 : -0.1 + Math.abs(x) * 0.3, kind === 'point' && i !== 1 ? 0.02 : 0]} rotation={[kind === 'point' && i !== 1 ? -1.4 : 0, 0, 0]}>
-            <capsuleGeometry args={[0.0105, kind === 'point' && i !== 1 ? 0.02 : 0.045, 4, 8]} />
+          <mesh key={i} position={[x, curl(i) ? -0.07 : -0.1 + Math.abs(x) * 0.3, curl(i) ? 0.02 : 0]} rotation={[curl(i) ? -1.4 : 0, 0, 0]}>
+            <capsuleGeometry args={[0.0105, curl(i) ? 0.02 : kind === 'two' ? 0.06 : 0.045, 4, 8]} />
             <Mat c={c} r={0.6} />
           </mesh>
         ))
       : null}
   </group>
-);
+  );
+};
 
 // ---------- the face ----------
 const Eye: React.FC<{ x: number; f: Face; c: string; skin: string; side: 1 | -1 }> = ({ x, f, c, skin, side }) => {

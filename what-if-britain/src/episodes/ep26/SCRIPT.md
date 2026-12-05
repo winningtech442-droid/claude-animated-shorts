@@ -1,6 +1,6 @@
 # EP26: Golden Britain (What the World Wants, Part 2: gold)
 
-Status: script APPROVED 5 Dec 2026 · test render PENDING
+Status: script APPROVED 5 Dec 2026 · test render APPROVED 5 Dec 2026 (bigger bounce)
 Fact-wording change 5 Dec (gold moved £2,825-£2,922 on 4 Dec): "nearly a third" -> "more than a quarter", "about six
 hundred and sixty" -> "over six hundred". Robust while gold is £2,550-£3,030/oz. Flagged to the user with the test render.
 
