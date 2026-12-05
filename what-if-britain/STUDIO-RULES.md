@@ -183,7 +183,7 @@ story, and character voices. The facts stay; they move inside the story.
 2. Reference clips for any new character, then `voice.txt`, Chatterbox voices, word timings (`tools/align.py`).
 3. Build the episode's scenes and guests, then the shot list (`episode.ts`), stills and contact sheets.
 4. **10-20 s test render** of the cold open, **the user approves it**.
-5. Full build, QA, post file; deliver the video and the post file.
+5. Full build, QA, post file; deliver the video and the post file. Always paste the description and hashtags in the chat message that delivers the video (the user's standing request, 5 Dec 2026): ready to copy, never only a file path.
 
 **Tool status (27 Nov 2026):** v3 episodes are hand-built in `src/ep/<id>/` on the v3 kit (`src/ep/kit3.tsx`:
 actors with whole-body stunts, shots, the timeline switch, speaker-coloured captions with starred bleeps, lip flap,
