@@ -63,3 +63,15 @@ Keep the shorter set-up if, over 3 episodes, it beats 10 s 44 % and 30 s 21 %. A
 ### EP26 kinetic test (5 Dec 2026)
 Alfie moves the whole time: a heel-bounce at ~2.1 Hz, phased on episode time so it carries across cuts, plus a money shuffle on the price beats (the bar landing, "makes me rich?") and a bar-toss fidget. It replaces the thrust idea, which TikTok would likely class as sexually suggestive and keep off For You.
 Confound: EP26 also tests the v3.1 shorter set-up and is a new topic (gold), so a lift can't be credited to the movement alone. To isolate it, keep the bounce on EP27 and change nothing else.
+
+### Pulled 6 Dec 2026 (Windsor, views still rising)
+| Posted | Episode | Views | 1 s | 3 s | 10 s | 30 s | Avg watch | Full watch | Shares | New followers | The one change |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 Dec | EP25 Christmas Money Traps 1 | 627 | 80 % | 57 % | 35 % | 10 % | 12.2 s | 4.4 % | 1 | 0 | v3.1 shorter set-up; posted with a 3-word caption ("Christmas in Britain"), not post.md |
+| 5 Dec | EP26 Golden Britain | 1,216 | 84 % | **67 %** | 48 % | **30 %** | 24.9 s | 21.3 % | 1 | 0 | kinetic test (whole-episode bounce) + shorter set-up |
+
+Verdict (6 Dec): EP26 is the best v3 post on 3 s (first above the 65 % target), 30 s (30 % vs v3 average 21 %),
+average watch and full watch. Keep the bounce for EP27 unchanged. Shorter set-up after 2 of 3 episodes: 10 s 41.5 %
+and 30 s 20 % on average, just under the bar (44 % / 21 %), dragged down by EP25; EP27 decides it.
+Still broken: conversion. 0 followers and 2 shares from ~1,850 views across both. EP26's caption also lost its first
+word ("if Britain's pound...") and had the word "Hashtags" pasted in.
