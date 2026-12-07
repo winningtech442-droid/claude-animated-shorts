@@ -199,7 +199,9 @@ export const Bill: React.FC<{ glow?: number; s?: number }> = ({ glow = 0, s = 1 
   const tex = billTex();
   return (
     <group scale={s}>
-      <mesh><planeGeometry args={[0.2, 0.28]} /><meshStandardMaterial map={tex ?? undefined} emissive="#FFE680" emissiveMap={tex ?? undefined} emissiveIntensity={0.25 + 0.9 * glow} side={2} /></mesh>
+      {[0, PI].map((ry) => (
+        <mesh key={ry} rotation={[0, ry, 0]} position={[0, 0, ry ? -0.001 : 0.001]}><planeGeometry args={[0.2, 0.28]} /><meshStandardMaterial map={tex ?? undefined} emissive="#FFE680" emissiveMap={tex ?? undefined} emissiveIntensity={0.25 + 0.9 * glow} /></mesh>
+      ))}
     </group>
   );
 };

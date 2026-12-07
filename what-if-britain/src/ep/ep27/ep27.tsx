@@ -190,7 +190,7 @@ const drop = shot('drop', T_SWITCH, T_MATEK,
   { crack: 0.05, sw: (ts) => (ts < 0.05 ? 0 : 1), shake: [[0.45, 0.8]] });
 const mateK = shot('mate-kettle', T_MATEK, T_ALFWHO,
   [[2.45, 1.55, 0.75], [3.3, 1.35, ROW.z], 44], [[2.5, 1.55, 0.6], [3.3, 1.38, ROW.z], 44],
-  (c) => night(c.t), [mateKettle], { sw: 1 });
+  (c) => night(c.t, <pointLight position={[2.9, 2.2, ROW.z + 1.0]} color="#FFC98A" intensity={6} distance={4} decay={1.5} />), [mateKettle], { sw: 1 });
 const alfWho = shot('alf-who', T_ALFWHO, T_THEM,
   [[-0.45, 1.5, 1.75], [HEDGE.x + 0.55, 1.35, HEDGE.z + 0.55], 42], [[-0.5, 1.5, 1.55], [HEDGE.x + 0.55, 1.38, HEDGE.z + 0.55], 42],
   (c) => night(c.t), [alfDrop], { sw: 1 });
@@ -284,7 +284,7 @@ const MATE_Q = { x: 4.45, z: 2.15, ry: -0.2 };
 const nanQ: Actor = {
   who: 'nan', seed: 1.1,
   heldL: () => <group position={[0, -0.04, 0.05]} rotation={[0, PI / 2, 0]}><Kettle s={0.9} /></group>,
-  heldR: (t) => <group position={[0, 0.12, 0.05]}><Bill glow={t > S(13) ? 1 : 0} s={1.4} /></group>,
+  heldR: (t) => <group position={[0, 0.12, 0.05]} rotation={[0, 0, PI]}><Bill glow={t > S(13) ? 1 : 0} s={1.4} /></group>,
   keys: [
     [0, { ...NAN_Q, ...STAND, shL: [25, 15], elL: 40, handL: 'fist', shR: [40, 15], elR: 70, handR: 'fist', face: 'angry', headNod: -6 }],
     [S(11) + 0.2, { shR: [70, 15], elR: 50, face: 'angry', headNod: -12 }],
