@@ -8,9 +8,8 @@ changes everything at once: one result is a hint, not proof (episode-archive.md)
 **Test render was skipped** at the user's request (7 Dec). This is the first full cut anyone has watched.
 
 **Best time:** Mon or Tue 18:00-19:00 UK (not yet proven; fallback 12:00).
-**Before posting:** open the NESO Winter Review 2025/26 PDF and confirm peak demand 47.3 GW on 5 Jan 2026 (taken
-from a search extract). If it is not above ~40 GW or the date is wrong, the board, the fact card and Nan's line
-need checking. Re-check that the Ofgem 29 Jul 2026 press release still says "at least 80GW".
+**Before posting:** NESO 47.3 GW (5 Jan 2026) is CONFIRMED in the Winter Review report (7 Dec). Re-check that
+the Ofgem 29 Jul 2026 press release still says "at least 80GW" if posting after ~9 Dec.
 
 **Labels when posting:** AI-generated content ON. Original sound.
 **Cover text (on the TikTok cover, not in the video):** WHAT THE WORLD WANTS · POWER

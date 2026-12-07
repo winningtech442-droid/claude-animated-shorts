@@ -7,7 +7,12 @@
    [Ofgem press release, 29 Jul 2026](https://www.ofgem.gov.uk/press-release/ofgem-acts-free-grid-capacity-tackling-speculative-data-centre-projects) (read in full 6 Dec)
 2. **Britain's peak electricity demand last winter: 47.3 GW on 5 January 2026** (weather-corrected 44.2 GW).
    [NESO Winter Review and Consultation 2025/26, June 2026](https://www.neso.energy/research-publications/winter-outlook)
-   (figures from search extract of the NESO review; open the PDF and confirm before voicing.)
+   CONFIRMED 7 Dec 2026 in the report itself (NESO doc 383456, p.10 summary table and the demand section):
+   "Peak National Demand was 47.3 GW and occurred on 5 January", "the highest National Demand since March 2018".
+   [Report PDF](https://www.neso.energy/document/383456/download). Note: NESO "National Demand" is Great Britain
+   transmission demand (excludes Northern Ireland and some embedded generation), so "all of Britain" = Great Britain.
+   The data workbook (doc 383461) gives the weather-corrected peak 44,236 MW, dated 6 Jan in the scraped table
+   (likely a column shift; the report's 5 Jan is for the actual peak, which is the one we use).
    80 > 47.3, so "more power than all of Britain uses on its coldest night" holds with either data-centre figure
    (73 or 80 GW). Simplification: an application is a request for capacity, not power used today.
 3. **Ofgem worries much of the queue is speculative and may never connect.** "A significant number of projects in the
