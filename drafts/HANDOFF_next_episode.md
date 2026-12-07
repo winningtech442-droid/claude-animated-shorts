@@ -15,7 +15,7 @@
 - Done: The Menu Trick (5 Dec). Script in `drafts/phoneverse-menu-trick/`, build in `phoneverse_3d_studio/render/menu_scene.py`, `compose_menu.py`, `menu_ui.py`. Posting pack: `phoneverse_3d_studio/docs/posting_pack_menu_trick.md`. Final MP4 `phoneverse_3d_studio/final/menu_trick.mp4` is gitignored.
 - Run the `phoneverse-daily-intel` skill BEFORE any script or render, every production day. The user caught it being skipped on 7 Dec.
 - In progress 7 Dec: The Ten Minutes (e-bike snatch, fake "found" text, Lost Mode / bank / network / report). Script and audio in `drafts/phoneverse-ten-minutes/audio/` (`make_audio.py`, `sfx_tm.py`), build `render/tm_scene.py`, `compose_tm.py`, `tm_ui.py`. 62.0 s. Post 19:30, no "Part" in the caption.
-- Next: Never a Parcel (moved from 6 Dec). Scam-text videos are our weakest (18% at 3 s), so give frame 1 a physical, snatch-level move before rendering.
+- In progress 7 Dec: Never a Parcel (posts 8 Dec, 19:30). Frame 1 = her front door banging open, dutch angle, label THERE WAS NEVER A PARCEL; she runs out, skids, the phone tumbles at the lens in slow motion, empty street. Audio `drafts/phoneverse-never-a-parcel/audio/` (`make_audio.py`, `sfx_parcel.py`), build `render/parcel_scene.py`, `compose_parcel.py`, `parcel_ui.py`. 63.5 s. Texter = Male_Adult_05 facial (added to setup_studio.sh). Render: `--frames 0 1600 --samples 12` into build/parcel (resumable), then `compose_parcel.py --frames 0 1600` and `--encode 0 <F_END>`.
 - Intel 7 Dec: the v8 snatch open held 62% at 3 s (Menu Trick) vs 30-31% before. Thief-side stories win; settings-only fix lists lose four in five viewers by 3 s.
 - The snatch cold open (street, run-by thief, slow motion, freeze, red X, smash cut) is reusable code in menu_scene.py (`snatch_frame`, `eff`) and compose_menu.py (`fake_out`).
 
@@ -32,4 +32,4 @@
 Alternates 12:30 and 18:30 UK until 17 Dec. From 18 Dec every post goes at the winning slot. Account: 20 followers.
 
 ## Next
-Finish and post The Ten Minutes, then fix Never a Parcel's frame 1 and render it. Then carry on with the calendar in the Q4 plan doc.
+Finish Never a Parcel's render, compose, QC, deliver with the caption pack. Then carry on with the calendar in the Q4 plan doc.

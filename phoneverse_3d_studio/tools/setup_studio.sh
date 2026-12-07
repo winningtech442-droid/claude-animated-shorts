@@ -31,7 +31,7 @@ if [ "$ONLY" = all ]; then
 fi
 
 # ---- Rocketbox (MIT licence): characters used by Parts 1-3. ":facial" = the version with face blendshapes (talking cast).
-CHARS="Female_Adult_01:facial Female_Adult_15:facial Female_Adult_04:facial Male_Adult_03:facial Male_Adult_07:facial Male_Adult_18:facial
+CHARS="Female_Adult_01:facial Female_Adult_15:facial Female_Adult_04:facial Male_Adult_03:facial Male_Adult_07:facial Male_Adult_18:facial Male_Adult_05:facial
        Female_Adult_02: Female_Adult_08: Female_Adult_12: Female_Adult_17: Male_Adult_01: Male_Adult_06: Male_Adult_09: Male_Adult_16: ${RBX_EXTRA:-}"
 ANIMS="xy/f_walk_neutral xy/f_walk_neutral_01 xy/f_walk_stroll_01 xy/f_walk_fast_01 xy/m_walk_neutral xy/m_walk_cool_01 xy/m_walk_fast_01
        xy/m_walk_stroll_01 xy/m_run_fast_01 xy/m_run_neutral static/f_idle_nervous_01 static/f_idle_nervous_02 static/f_idle_breathe_01
