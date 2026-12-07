@@ -4,6 +4,8 @@
 retention at 20-30 s and followers gained per 1,000 views against EP26 (0 followers from 1,216 views). The kinetic
 bounce and the shorter set-up continue unchanged, so the ask is the one new variable, but a different topic also
 changes everything at once: one result is a hint, not proof (episode-archive.md).
+Also new: the opener (0:00-0:07) is a night-time light show that builds every half second, rebuilt after the
+user's review. Read the 1 s and 3 s hold against EP26 (3 s 67 %) for that.
 
 **Test render was skipped** at the user's request (7 Dec). This is the first full cut anyone has watched.
 

@@ -81,3 +81,5 @@ time ("Follow. I'm finding out who's got the switch."). Target: new followers pe
 Confound: EP27 was meant to change nothing but the topic, to isolate the bounce and finish the shorter set-up test.
 Read the 3 s hold for the bounce; read the 20-30 s retention and followers for the ask. If the curve drops at 0:22
 more than ~3 points over EP26's shape, the ask costs watch time.
+
+- EP27 late change (7 Dec): opener rebuilt as a night light show (lights pop on every ~0.5 s, then flash patterns escalate) after the user found the bouncing-on-a-ladder opener dull. Second confound with the follow ask: judge the opener on 1 s / 3 s hold, the ask on 20-30 s retention and follows.

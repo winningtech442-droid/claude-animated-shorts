@@ -7,7 +7,7 @@ import words from '../../episodes/ep27/words.json';
 import lines from '../../episodes/ep27/lines.json';
 import { makeEpisode3, cam, Shot, Actor, Key3, prog, lerp, clamp, FactCard } from '../kit3';
 import {
-  Street, DataHall, Substation, Booth, Clipboard, MARSHAL, Plug, Kettle, Bill, HandPhone, Cuppa, Smoke, RackTrolley,
+  Street, DataHall, Substation, Booth, Clipboard, MARSHAL, LIGHT_ON, Plug, Kettle, Bill, HandPhone, Cuppa, Smoke, RackTrolley,
   ROW, SOCKET, METER, LADDER, HEDGE, SANTA, DC, HALL, SUB, SpinMeter,
 } from './sets';
 
@@ -59,8 +59,10 @@ const PlugFly: React.FC<{ t: number }> = ({ t }) => {
   p[1] += 0.6 * 4 * u * (1 - u);
   return <group position={p} rotation={[u * 9, 0, u * 4]}><Plug /></group>;
 };
+// the flash pattern escalates: twinkle while the groups pop on, then chase, alternate, and everything flashing at once
+const modeAt = (t: number) => (t < 2.9 ? 0 : t < 4.6 ? 1 : t < T_TOSS ? 2 : 3);
 const day = (t: number, extra: React.ReactNode = null) => (
-  <Street t={t} lights={lightsAt(t)} spin={spinAt(t)} santa={santaAt(t)} fuse={fuseAt(t)} dcGlow={0.25}>
+  <Street t={t} dusk={0.85} night={1} seq={t} mode={modeAt(t)} lights={lightsAt(t)} spin={spinAt(t)} santa={santaAt(t)} fuse={fuseAt(t)} dcGlow={0.25}>
     <PlugFly t={t} />
     {t > T_CUT ? <Smoke p={[1.45, 1.3, ROW.z + 0.1]} t={t} /> : null}
     {extra}
@@ -74,10 +76,13 @@ const alfBait: Actor = {
   who: 'lead', seed: 0.3,
   bounce: (t) => (t < T_CUT ? 1 : 0),
   heldR: (t) => (t < T_TOSS ? <group position={[0, -0.06, 0.03]} rotation={[0, 0, PI]}><Plug /></group> : null),
+  heldL: (t) => (t < T_CUT ? <Clicker t={t} /> : null),
   keys: [
-    [0, { ...ON_LADDER, ...STAND, shL: [165, 15], elL: 20, handL: 'open', shR: [150, 25], elR: 30, handR: 'fist', face: 'happy', headNod: -12 }],
-    [1.3, { shL: [175, 10], elL: 8, face: 'laugh', headNod: -18 }],
-    [2.6, { shR: [165, 15], elR: 15, face: 'happy', headNod: -6 }],
+    [0, { ...ON_LADDER, ...STAND, shL: [95, 25], elL: 35, handL: 'fist', shR: [60, 20], elR: 70, handR: 'fist', face: 'smug', headNod: -4, headTurn: 20 }],
+    ...LIGHT_ON.slice(1).flatMap((k, i): Key3[] => [
+      [k - 0.22, { shL: [95, 25], elL: 40, face: 'smug', headTurn: 20 - 8 * i, headNod: -4 }],
+      [k, { shL: [125, 20], elL: 0, face: i % 2 ? 'laugh' : 'happy', headTurn: 10 - 8 * i, headNod: -14 }, 'out'],
+    ]),
     [T_TOSS - 0.5, { shR: [70, 20], elR: 70, face: 'smug', headNod: 14, headTurn: 25 }],
     [T_TOSS, { shR: [40, 30], elR: 10, handR: 'open', face: 'happy' }, 'out'],
     [T_CUT - 0.2, { shL: [150, 15], elL: 30, shR: [120, 20], elR: 30, face: 'happy', headNod: -8, headTurn: 0 }],
@@ -106,17 +111,27 @@ const mateBait: Actor = {
   ],
 };
 
-const bait = shot('bait', 0, 3.0,
-  [[-0.05, 2.6, 0.95], [-0.62, 2.45, -1.15], 48], [[-0.1, 2.58, 0.8], [-0.62, 2.45, -1.15], 48],
+const bait = shot('bait', 0, 3.1,
+  [[0.45, 1.45, 4.4], [-0.1, 3.05, -1.7], 62], [[0.2, 1.75, 3.4], [-0.3, 3.0, -1.5], 58],
   (c) => day(c.t), [alfBait, mateBait]);
-const meter = shot('meter', 3.0, 4.35,
+const meter = shot('meter', 3.1, 3.85,
   [[0.95, 1.22, -0.95], [1.0, 1.08, ROW.z], 44], [[0.95, 1.2, -1.05], [0.98, 1.08, ROW.z], 44],
   (c) => day(c.t), []);
-const wide = shot('wide', 4.35, T_LAND + 0.45,
+const wide = shot('wide', 3.85, T_LAND + 0.45,
   [[0.35, 1.95, 4.4], [-0.25, 1.55, -1.2], 54], [[0.3, 1.9, 4.0], [-0.35, 1.5, -1.2], 54],
-  (c) => day(c.t), [alfBait, mateBait], { shake: [[T_CUT - 4.35, 1.0], [T_LAND - 4.35, 0.5]] });
+  (c) => day(c.t), [alfBait, mateBait], { shake: [[T_CUT - 3.85, 1.0], [T_LAND - 3.85, 0.5]] });
 // the stillness: one bauble rolls down the path, Alfie's legs up out of the hedge behind it
 const T_STILL = T_LAND + 0.45;
+/** Alfie's light-show remote: the red button lights each time he clicks. */
+function Clicker({ t }: { t: number }) {
+  const hot = LIGHT_ON.slice(1).some((k) => t >= k - 0.05 && t < k + 0.15);
+  return (
+    <group position={[0, -0.05, 0.04]}>
+      <mesh><boxGeometry args={[0.05, 0.11, 0.025]} /><meshStandardMaterial color="#222" /></mesh>
+      <mesh position={[0, 0.025, 0.014]}><sphereGeometry args={[0.012, 10, 8]} /><meshStandardMaterial color="#E02424" emissive="#FF3030" emissiveIntensity={hot ? 4 : 0.3} toneMapped={false} /></mesh>
+    </group>
+  );
+}
 const Bauble: React.FC<{ t: number }> = ({ t }) => {
   const u = prog(t, T_STILL, T_BOOTH, 'out');
   return <mesh position={[lerp(-0.15, 0.25, u), 0.05, lerp(-1.1, 0.35, u)]} rotation={[u * 8, 0, 0]}><sphereGeometry args={[0.05, 16, 12]} /><meshStandardMaterial color="#C8102E" metalness={0.6} roughness={0.2} /></mesh>;
@@ -392,7 +407,7 @@ const both = shot('both', T_BOTH, T_TWIST,
 // =========================================== 0:46 the twist: back in the real street, daylight ===========================================
 const flick = (ts: number) => (ts < 0.5 ? (Math.floor(ts * 12) % 2 ? 0.8 : 0) : 0);
 const real = (t: number, sw = 0, extra: React.ReactNode = null, o: { screens?: number; strobe?: number } = {}) => (
-  <Street sw={sw} t={t} lights={1} santa={0} ladder dcGlow={0.6} screens={o.screens ?? 0} strobe={o.strobe ?? 1}>{extra}</Street>
+  <Street sw={sw} dusk={0.85} night={1} t={t} lights={1} santa={0} ladder dcGlow={0.6} screens={o.screens ?? 0} strobe={o.strobe ?? 1}>{extra}</Street>
 );
 const T_NAN2 = S(19) - 0.1, T_ALFOUT = E(20) + 0.2, T_NAN3 = S(22) - 0.1, T_SCREENS = E(23) + 0.45, T_SHOUT = S(24) - 0.05, T_LAST = S(25) - 0.02;
 const NAN_D = { x: 0.05, z: ROW.z + 0.45, ry: -0.15 };

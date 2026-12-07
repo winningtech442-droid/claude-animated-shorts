@@ -29,6 +29,8 @@ export const MARSHAL: Look = {
 // ---------- layout ----------
 export const ROW = { z: -1.7 };                 // house facades
 export const DOOR = { x: 0, w: 0.9, h: 2.05 };
+/** The opener: when each group of lights pops on (s). 0 gutter, 1 front string, 2 windows, 3 door, 4 roof, 5 hedge. */
+export const LIGHT_ON = [-1, 0.45, 1.0, 1.55, 2.15, 3.95];
 export const SOCKET: V3 = [0.75, 0.95, ROW.z + 0.03]; // the porch socket with the leads
 export const METER: V3 = [1.05, 1.15, ROW.z + 0.05];  // the old spinning-disc meter in its box
 export const LADDER = { x: -0.75, foot: -0.75, top: 2.55 }; // foot at z = foot, leaning on the wall
@@ -128,19 +130,35 @@ export const Ladder: React.FC<{ top: number; lean?: number }> = ({ top, lean = 0
   );
 };
 /** A string of Christmas bulbs from a to b, sagging; on 0..1 dims them; t twinkles. */
-export const LightString: React.FC<{ a: V3; b: V3; n?: number; on?: number; t?: number; sag?: number }> = ({ a, b, n = 14, on = 1, t = 0, sag = 0.12 }) => (
+/** How bright bulb i is under a flash pattern: 0 twinkle, 1 chase, 2 alternate, 3 all flash together. */
+export const bulbPat = (mode: number, t: number, i: number) =>
+  mode === 1 ? 0.2 + 0.8 * Math.pow(Math.max(0, Math.cos(i * 0.9 - t * 11)), 6)
+  : mode === 2 ? ((i + Math.floor(t * 5)) % 2 ? 1 : 0.12)
+  : mode === 3 ? (Math.floor(t * 7) % 2 ? 1 : 0.1)
+  : 0.7 + 0.3 * Math.sin(t * 6 + i * 1.7);
+export const LightString: React.FC<{ a: V3; b: V3; n?: number; on?: number; t?: number; sag?: number; pop?: number; mode?: number; r?: number }> = ({ a, b, n = 14, on = 1, t = 0, sag = 0.12, pop = 1, mode = 0, r = 0.055 }) => (
   <group>
     {Array.from({ length: n }).map((_, i) => {
-      const u = i / (n - 1);
+      const u = n > 1 ? i / (n - 1) : 0;
       const c = ['#FFE08A', '#FF5B5B', '#8FE3FF', '#B7FF8A'][i % 4];
-      const tw = 0.7 + 0.3 * Math.sin(t * 6 + i * 1.7);
+      const k = pop * (n + 1) - i;                       // >0 once this bulb has come on
+      const lit = k <= 0 ? 0 : k < 1.6 ? 1.9 - 0.55 * k : 1; // a flare as it comes on
+      const e = on * lit * bulbPat(mode, t, i);
       return (
-        <mesh key={i} position={[a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u - sag * Math.sin(PI * u), a[2] + (b[2] - a[2]) * u]}>
-          <sphereGeometry args={[0.035, 8, 6]} />
-          <meshStandardMaterial color={on > 0.05 ? c : '#3A3A3A'} emissive={c} emissiveIntensity={2.2 * on * tw} toneMapped={false} />
-        </mesh>
+        <group key={i} position={[a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u - sag * Math.sin(PI * u), a[2] + (b[2] - a[2]) * u]}>
+          <mesh><sphereGeometry args={[r, 10, 8]} /><meshStandardMaterial color={e > 0.05 ? c : '#3A3A3A'} emissive={c} emissiveIntensity={2.6 * e} toneMapped={false} /></mesh>
+          {e > 0.05 ? <mesh><sphereGeometry args={[r * 2.6, 10, 8]} /><meshBasicMaterial color={c} transparent opacity={Math.min(0.45, 0.22 * e)} blending={2} depthWrite={false} toneMapped={false} /></mesh> : null}
+        </group>
       );
     })}
+  </group>
+);
+/** A light-up star for the roof ridge. */
+const RoofStar: React.FC<{ on: number }> = ({ on }) => (
+  <group>
+    {[0, PI / 2, PI / 4, -PI / 4].map((rz, i) => (
+      <mesh key={i} rotation={[0, 0, rz]}><boxGeometry args={[i < 2 ? 0.62 : 0.4, 0.09, 0.05]} /><meshStandardMaterial color="#FFF3D0" emissive="#FFD84A" emissiveIntensity={3 * on} toneMapped={false} /></mesh>
+    ))}
   </group>
 );
 /** The giant inflatable Santa: deflate 0..1 squashes him into a puddle (he topples forwards onto whoever is there). */
@@ -299,18 +317,22 @@ export const DataCentre: React.FC<{ glow?: number; screens?: number; t?: number 
 // ---------- Scene 1 / 2 / twist: the terraced street ----------
 export const Street: React.FC<{
   sw?: number; dusk?: number; t?: number; lights?: number; spin?: number; santa?: number; fuse?: number; ladder?: boolean;
-  levers?: boolean; dcGlow?: number; screens?: number; strobe?: number; children?: React.ReactNode;
-}> = ({ sw = 0, dusk = 0, t = 0, lights = 1, spin = 0, santa = 0, fuse = 0, ladder = true, levers = false, dcGlow = 0.4, screens = 0, strobe = 1, children }) => {
+  levers?: boolean; dcGlow?: number; screens?: number; strobe?: number; seq?: number; mode?: number; night?: number; children?: React.ReactNode;
+}> = ({ sw = 0, dusk = 0, t = 0, lights = 1, spin = 0, santa = 0, fuse = 0, ladder = true, levers = false, dcGlow = 0.4, screens = 0, strobe = 1, seq, mode = 0, night = 0, children }) => {
+  // the opener: each group of lights pops on in turn (seq = seconds since the episode started); otherwise all on
+  const P = (k: number) => (seq === undefined ? 1 : Math.max(0, Math.min(1, (seq - LIGHT_ON[k]) / 0.4)));
+  const L = lights * strobe;
   const br = brick(), tm = tarmac(), sl = slabs(), lf = leafTex(), ps = peakSign();
-  const sky = mixC(mixC('#BFDDF5', '#E8A27A', dusk), '#4E4890', sw);
+  const sky = mixC(mixC(mixC('#BFDDF5', '#E8A27A', dusk), '#1C2650', night), '#4E4890', sw);
+  const dim = 1 - 0.68 * night;
   const winLit = levers ? 0 : 0.15;
   return (
     <group>
       <Bg color={sky} fog={[sky, 14, 40]} />
-      <ambientLight intensity={0.5 - 0.15 * dusk} color={mixC('#FFF1DE', '#B8B0FF', sw)} />
-      <hemisphereLight args={[mixC('#DCEBFF', '#9FB7FF', sw), mixC('#7A6A56', '#4A3F7A', sw), 0.75]} />
-      <directionalLight position={[4, 6, 5]} intensity={1.5 - 0.7 * dusk} color={mixC(mixC('#FFF2DC', '#FFB070', dusk), '#C6CCFF', sw)} />
-      <directionalLight position={[-3, 3, -4]} intensity={0.5} color={mixC('#FFFFFF', '#8FF0E0', sw)} />
+      <ambientLight intensity={(0.5 - 0.15 * dusk) * dim} color={mixC('#FFF1DE', '#B8B0FF', sw)} />
+      <hemisphereLight args={[mixC('#DCEBFF', '#9FB7FF', sw), mixC('#7A6A56', '#4A3F7A', sw), 0.75 * dim]} />
+      <directionalLight position={[4, 6, 5]} intensity={(1.5 - 0.7 * dusk) * dim} color={mixC(mixC('#FFF2DC', '#FFB070', dusk), '#C6CCFF', sw)} />
+      <directionalLight position={[-3, 3, -4]} intensity={0.5 * dim} color={mixC('#FFFFFF', '#8FF0E0', sw)} />
       {/* road, kerb, pavement, front gardens */}
       <mesh rotation={[-PI / 2, 0, 0]} position={[4, 0, 2.6]}><planeGeometry args={[40, 3.2]} /><M c="#ffffff" map={tm} r={0.9} /></mesh>
       <Bx p={[4, 0.06, 0.95]} s={[40, 0.12, 0.12]} c="#9A968E" />
@@ -331,7 +353,7 @@ export const Street: React.FC<{
           {[[1.05, 1.35], [-0.95, 3.5], [0.95, 3.5]].map(([wx, wy], k) => (
             <group key={k} position={[wx, wy, 0.04]}>
               <Bx p={[0, 0, 0]} s={[0.95, 1.05, 0.06]} c="#F2EEE6" />
-              <mesh position={[0, 0, 0.035]}><planeGeometry args={[0.83, 0.93]} /><meshStandardMaterial color={mixC('#41536A', '#2A2550', sw)} emissive="#FFD9A0" emissiveIntensity={winLit + 0.25 * dusk * (levers ? 0 : 1)} roughness={0.2} /></mesh>
+              <mesh position={[0, 0, 0.035]}><planeGeometry args={[0.83, 0.93]} /><meshStandardMaterial color={mixC(mixC('#41536A', '#1A2238', night), '#2A2550', sw)} emissive="#FFB860" emissiveIntensity={(winLit + 0.25 * dusk * (levers ? 0 : 1)) * (1 - 0.5 * night)} roughness={0.2} /></mesh>
             </group>
           ))}
           {/* the what-if: a HOMES / DATA lever by every door, clamped on DATA */}
@@ -350,11 +372,40 @@ export const Street: React.FC<{
       {/* the fuse box beside the meter: a flash and smoke when it blows */}
       <Bx p={[1.45, 1.15, ROW.z + 0.05]} s={[0.25, 0.3, 0.1]} c="#E9E6DF" e="#FFF6C0" ei={6 * fuse} />
       {fuse > 0 ? <pointLight position={[1.45, 1.2, ROW.z + 0.6]} intensity={30 * fuse} distance={4} color="#FFF6C0" /> : null}
-      <LightString a={[-1.6, 4.75, ROW.z + 0.15]} b={[1.6, 4.75, ROW.z + 0.15]} n={18} on={lights * strobe} t={t} sag={0.05} />
-      <LightString a={[-1.55, 2.25, ROW.z + 0.12]} b={[1.55, 2.25, ROW.z + 0.12]} n={16} on={lights * strobe} t={t + 1} />
-      <LightString a={[-1.6, 0.8, HEDGE.z + 0.3]} b={[-0.75, 0.8, HEDGE.z + 0.3]} n={6} on={lights * strobe} t={t + 2} sag={0.04} />
-      <group position={[-0.9, 5.25, ROW.z - 0.4]} scale={0.9}><Reindeer on={lights * strobe} /></group>
-      <group position={[0.6, 5.25, ROW.z - 0.4]} scale={0.9}><Reindeer on={lights * strobe} /></group>
+      {/* 0: the gutter string and its icicle drops */}
+      <LightString a={[-1.6, 4.75, ROW.z + 0.15]} b={[1.6, 4.75, ROW.z + 0.15]} n={18} on={L} t={t} sag={0.05} pop={P(0)} mode={mode} />
+      {Array.from({ length: 10 }).map((_, i) => (
+        <LightString key={i} a={[-1.45 + i * 0.32, 4.7, ROW.z + 0.14]} b={[-1.45 + i * 0.32, 4.3 - 0.12 * (i % 3), ROW.z + 0.14]} n={4} sag={0} r={0.045} on={L} t={t + i} pop={P(0)} mode={mode} />
+      ))}
+      {/* 1: the long string across the front */}
+      <LightString a={[-1.55, 2.25, ROW.z + 0.12]} b={[1.55, 2.25, ROW.z + 0.12]} n={16} on={L} t={t + 1} pop={P(1)} mode={mode} />
+      {/* 2: the upstairs windows, outlined */}
+      {[-0.95, 0.95].map((wx, w) => (
+        <group key={w}>
+          {[[[-0.52, -0.57], [0.52, -0.57]], [[0.52, -0.57], [0.52, 0.57]], [[0.52, 0.57], [-0.52, 0.57]], [[-0.52, 0.57], [-0.52, -0.57]]].map(([p0, p1], e) => (
+            <LightString key={e} a={[wx + p0[0], 3.5 + p0[1], ROW.z + 0.1]} b={[wx + p1[0], 3.5 + p1[1], ROW.z + 0.1]} n={7} sag={0} r={0.048} on={L} t={t + e + w * 3} pop={Math.max(0, Math.min(1, P(2) * 2 - w))} mode={mode} />
+          ))}
+        </group>
+      ))}
+      {/* 3: the front door, arched in bulbs */}
+      <LightString a={[-DOOR.w / 2 - 0.08, 0.05, ROW.z + 0.1]} b={[-DOOR.w / 2 - 0.08, DOOR.h + 0.08, ROW.z + 0.1]} n={8} sag={0} r={0.048} on={L} t={t + 5} pop={P(3)} mode={mode} />
+      <LightString a={[-DOOR.w / 2 - 0.08, DOOR.h + 0.08, ROW.z + 0.1]} b={[DOOR.w / 2 + 0.08, DOOR.h + 0.08, ROW.z + 0.1]} n={5} sag={-0.18} r={0.048} on={L} t={t + 6} pop={P(3)} mode={mode} />
+      <LightString a={[DOOR.w / 2 + 0.08, DOOR.h + 0.08, ROW.z + 0.1]} b={[DOOR.w / 2 + 0.08, 0.05, ROW.z + 0.1]} n={8} sag={0} r={0.048} on={L} t={t + 7} pop={P(3)} mode={mode} />
+      {/* 4: the reindeer and the star on the roof */}
+      <group position={[-0.9, 5.25, ROW.z - 0.4]} scale={0.9}><Reindeer on={L * P(4) * bulbPat(mode, t, 0)} /></group>
+      <group position={[0.6, 5.25, ROW.z - 0.4]} scale={0.9}><Reindeer on={L * P(4) * bulbPat(mode, t, 1)} /></group>
+      <group position={[0, 5.75, ROW.z - 0.55]}><RoofStar on={L * P(4) * (mode === 3 ? bulbPat(3, t, 0) : 1)} /></group>
+      {/* 5: the hedge, netted */}
+      {[0.35, 0.55, 0.75].map((hy, k) => (
+        <LightString key={k} a={[HEDGE.x - HEDGE.w / 2 + 0.05, hy, HEDGE.z + HEDGE.d / 2 + 0.03]} b={[HEDGE.x + HEDGE.w / 2 - 0.05, hy, HEDGE.z + HEDGE.d / 2 + 0.03]} n={9} sag={0.03} r={0.048} on={L} t={t + 2 + k} pop={P(5)} mode={mode} />
+      ))}
+      {/* coloured washes on the brickwork once the whole house is going */}
+      {seq !== undefined && L * P(5) > 0.05
+        ? ['#FF4D6D', '#4DD8FF', '#7CFF6B'].map((c, k) => (
+          <pointLight key={k} position={[-1.2 + 1.2 * k, 1.6 + 1.6 * (k % 2), ROW.z + 1.1]} color={c} distance={3.2} decay={1.6}
+            intensity={L * P(5) * (mode >= 2 ? 3.5 * bulbPat(mode, t, k) : 1.8)} />
+        ))
+        : null}
       <group position={SANTA}><Santa deflate={santa} /></group>
       {ladder ? <group position={[LADDER.x, 0, LADDER.foot]}><Ladder top={LADDER.top} lean={Math.atan((ROW.z - LADDER.foot) / -LADDER.top)} /></group> : null}
       {/* the lamppost with the peak sign (what-if only) */}

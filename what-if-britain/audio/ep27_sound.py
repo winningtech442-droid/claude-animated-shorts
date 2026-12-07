@@ -130,10 +130,20 @@ def jingle(d=0.25):
     return add(sleigh(d), sleigh(d)[::-1] * 0.3)
 
 # ---------- 0:00 the bait: stapling lights on the ladder, the meter spinning ----------
-for k in (0.25, 1.3, 2.6): cue(staple(), k, 0.55, -0.2)
-for k in np.arange(0.0, T_CUT, 0.55): cue(jingle(0.18), k + 0.1, 0.12, 0.3 * (-1) ** int(k / 0.55))
+# each group of lights pops on with a click of Alfie's remote, a power-up and a shimmer (same times as LIGHT_ON in sets.tsx)
+LIGHT_ON = [0.45, 1.0, 1.55, 2.15, 3.95]
+for i, k in enumerate(LIGHT_ON):
+    cue(clink(4200)[:n_of(0.03)] * env(n_of(0.03), 0.001, 0.008), k - 0.04, 0.35, -0.2)
+    cue(powerup(0.3), k, 0.22 + 0.04 * i, 0.15 * (-1) ** i)
+    cue(shimmer(0.7), k + 0.02, 0.16 + 0.03 * i, -0.15 * (-1) ** i)
+# the sleigh bells speed up with the flashing: twinkle, chase, alternate, all-flash
+jt, jn = 0.1, 0
+while jt < T_CUT:
+    cue(jingle(0.16), jt, 0.12 + 0.03 * (jt > 4.6), 0.3 * (-1) ** jn)
+    jt += 0.5 if jt < 2.9 else 0.36 if jt < 4.6 else 0.24
+    jn += 1
 for k, t2 in enumerate(np.arange(3.0, T_CUT, max(0.05, 0.16))): cue(clink(3200)[:n_of(0.02)] * env(n_of(0.02), 0.001, 0.005), t2 - 0.003 * k * k / 10, 0.12, 0.4)  # the meter's tick, faster and faster
-cue(whoosh(0.3), 2.95, 0.2); cue(whoosh(0.3), 4.3, 0.2)
+cue(whoosh(0.3), 3.05, 0.2); cue(whoosh(0.3), 3.8, 0.2)
 cue(whoosh(0.35), T_TOSS, 0.35); cue(add(slap() * 0.4, thump(200, 0.15, 0.4)), T_CATCH, 0.5, 0.2)   # the catch
 cue(add(clunk(520) * 0.5, clink(2400) * 0.2), T_PLUG, 0.6, 0.3)                                       # the plug goes in
 # ---------- the redirection: the fuse box blows ----------

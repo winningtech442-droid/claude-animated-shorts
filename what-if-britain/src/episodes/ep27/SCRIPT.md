@@ -131,4 +131,8 @@ CUT TO BLACK
   (source line: Ofgem, NESO).
 - Honesty guard: the story never says data centres caused the January price cap rise (that is gas prices). Nan's bill
   only shows network costs exist on every bill; no figure is put on what data centres add.
-- Frame 1 is bright daylight; the what-if street is teatime dusk (allowed after the redirection).
+- CHANGED 7 Dec after the user watched the full cut: the opener is now NIGHT. The house is already partly lit at frame
+  1, and every ~0.5 s Alfie clicks a remote and another group pops on (front string, windows, door, roof star and
+  reindeer, hedge), then the patterns escalate (twinkle, chase, alternate, everything flashing) until the fuse blows.
+  The real street in the twist and cliffhanger is the same evening. Breaks the "frame 1 bright daylight" habit: a
+  confound for the follow-ask test (see the archive).
