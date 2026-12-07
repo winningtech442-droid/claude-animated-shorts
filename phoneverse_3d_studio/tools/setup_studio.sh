@@ -26,6 +26,8 @@ if [ "$ONLY" = all ]; then
   [ -x .venv_cb/bin/python ] || uv venv -q -p 3.11 .venv_cb
   uv pip install -q -p .venv_cb chatterbox-tts faster-whisper soundfile "setuptools<81"  # perth needs pkg_resources
   command -v ffmpeg > /dev/null || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
+  # the sound-effect mixers (drafts/*/audio/sfx_*.py) run on the system python3
+  python3 -c "import scipy, soundfile" 2> /dev/null || python3 -m pip install -q scipy soundfile
 fi
 
 # ---- Rocketbox (MIT licence): characters used by Parts 1-3. ":facial" = the version with face blendshapes (talking cast).
