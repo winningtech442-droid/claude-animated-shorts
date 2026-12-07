@@ -43,7 +43,7 @@ EXPR.update({
     "dread": {"browInnerUp": 0.6, "browDownLeft": 0.3, "eyeWideLeft": 0.3, "eyeWideRight": 0.3, "mouthFrownLeft": 0.35, "mouthFrownRight": 0.35},
     "worried": {"browInnerUp": 0.75, "mouthFrownLeft": 0.25, "mouthFrownRight": 0.25, "mouthPressLeft": 0.2, "mouthPressRight": 0.2},
     "deflated": {"browInnerUp": 0.55, "eyeSquintLeft": 0.2, "eyeSquintRight": 0.2, "mouthFrownLeft": 0.5, "mouthFrownRight": 0.5, "mouthRollLower": 0.2},
-    "grin": {"mouthSmileLeft": 1.0, "mouthSmileRight": 1.0, "cheekSquintLeft": 0.5, "cheekSquintRight": 0.5, "browDownLeft": 0.25, "browDownRight": 0.25, "eyeSquintLeft": 0.3, "eyeSquintRight": 0.3},
+    "grin": {"mouthSmileLeft": 0.55, "mouthSmileRight": 0.55, "cheekSquintLeft": 0.3, "cheekSquintRight": 0.3, "browDownLeft": 0.2, "browDownRight": 0.2, "eyeSquintLeft": 0.15, "eyeSquintRight": 0.15},
     "flat": {"mouthPressLeft": 0.5, "mouthPressRight": 0.5, "eyeSquintLeft": 0.25, "eyeSquintRight": 0.25, "browDownLeft": 0.2, "browDownRight": 0.2},
     "relief": {"mouthSmileLeft": 0.8, "mouthSmileRight": 0.8, "browInnerUp": 0.6, "eyeWideLeft": 0.2, "eyeWideRight": 0.2},
 })
@@ -51,7 +51,7 @@ AU_ADD.update({
     "dread": {"AU_01_InnerBrowRaiser": 0.7, "AU_04_BrowLowerer": 0.3, "AU_15_LipCornerDepressor": 0.5},
     "worried": {"AU_01_InnerBrowRaiser": 0.9, "AU_15_LipCornerDepressor": 0.3, "AU_24_LipPressor": 0.3},
     "deflated": {"AU_01_InnerBrowRaiser": 0.7, "AU_15_LipCornerDepressor": 0.8, "AU_43_EyesClosed": 0.2},
-    "grin": {"AU_12_LipCornerPuller": 1.0, "AU_06_CheekRaiser": 0.8, "AU_04_BrowLowerer": 0.3},
+    "grin": {"AU_12_LipCornerPuller": 0.5, "AU_06_CheekRaiser": 0.4, "AU_04_BrowLowerer": 0.2},
     "flat": {"AU_24_LipPressor": 0.6, "AU_04_BrowLowerer": 0.3},
     "relief": {"AU_12_LipCornerPuller": 0.8, "AU_01_InnerBrowRaiser": 0.6},
 })
@@ -140,7 +140,7 @@ for i in range(8):
     bpy.data.lights[f"s_light{i}"].spot_size = math.radians(100); bpy.data.lights[f"s_light{i}"].spot_blend = 0.7
 # parked cars along the kerb (gaps where the action crosses), a bus stop, bins
 carc = [(0.08, 0.12, 0.2), (0.4, 0.4, 0.42), (0.5, 0.06, 0.06), (0.9, 0.9, 0.9), (0.05, 0.05, 0.05)]
-for i, x_ in enumerate((-20, -12, 7, 20, 26, 34)):
+for i, x_ in enumerate((-20, -12, 40, 20, 26, 34)):
     box(f"s_car{i}", (4.2, 1.85, 1.0), (x_, -1.15, 0.55), mat(f"s_carm{i}", carc[i % 5], 0.2, 0.5), bevel=0.18)
     box(f"s_carroof{i}", (2.2, 1.6, 0.5), (x_ - 0.2, -1.15, 1.25), glass_mat(f"s_carg{i}", (0.2, 0.25, 0.3)), bevel=0.12)
     for dx in (-1.4, 1.4):
@@ -182,8 +182,11 @@ def on_bike(B, v): return B.matrix_world @ v
 # the Rider's helmet (a skate-style shell that sits on the crown, the face shows) and his helmet on the bedsit desk
 def make_helmet(name):
     Hm = empty(name, (0, 0, -80)); shell = mat(name + "_m", (0.02, 0.02, 0.025), 0.25, 0.1); stripe = mat(name + "_s", (0.75, 0.6, 0.05), 0.4)
-    sphere(name + "_cap", 0.142, (0, 0, 0.0), shell, seg=24, parent=Hm); Hm.children[0].scale = (1.0, 1.08, 0.86)
+    sphere(name + "_cap", 0.142, (0, 0, 0.0), shell, seg=32, parent=Hm); Hm.children[0].scale = (1.0, 1.08, 0.86)
+    for ch in Hm.children:
+        for f_ in ch.data.polygons: f_.use_smooth = True
     bpy.ops.mesh.primitive_torus_add(major_radius=0.138, minor_radius=0.012, location=(0, 0, -0.02)); o = bpy.context.active_object
+    for f_ in o.data.polygons: f_.use_smooth = True
     o.data.materials.append(stripe); o.parent = Hm; o.scale = (1.0, 1.08, 1.0)
     return Hm
 HELMET = make_helmet("helmet"); HELMET2 = make_helmet("helmet_desk")
@@ -208,7 +211,7 @@ LAPSCR_M, LAPSCR_TX = img_mat("lapscr", 1.4)
 bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, 0)); LS = bpy.context.active_object; LS.name = "lapscr"; LS.scale = (0.33, 0.206, 1)
 bpy.ops.object.transform_apply(scale=True); LS.data.materials.append(LAPSCR_M)
 LS.location = LAP + Vector((0.12, 0, 0.11)); LS.rotation_euler = (math.radians(90), 0, math.radians(-90)); LS.rotation_euler.rotate_axis("X", math.radians(-12))
-box("b_lapback", (0.012, 0.345, 0.215), LAP + Vector((0.13, 0, 0.11)), mat("b_lapbm", (0.2, 0.2, 0.22), 0.3, 0.7), rot=(0, math.radians(-12), 0))
+bk = box("b_lapback", (0.33, 0.206, 0.008), (0, 0, 0), mat("b_lapbm", (0.2, 0.2, 0.22), 0.3, 0.7)); bk.parent = LS; bk.location = (0, 0, -0.007)
 lamp("b_lapglow", "AREA", LAP + Vector((-0.05, 0, 0.2)), 6, (0.55, 0.7, 1.0), 0.3, LAP + Vector((-0.6, 0, 0.45)), shadow=False)
 # the tray of other people's phones (screens dark), her teal phone sits apart on the desk
 CASEC = [(0.8, 0.2, 0.4), (0.9, 0.85, 0.8), (0.1, 0.1, 0.12), (0.3, 0.5, 0.9), (0.85, 0.6, 0.2), (0.4, 0.4, 0.45)]
@@ -377,7 +380,7 @@ def sh_remove(t):  # over his shoulder: Remove this device? then SOLD
     return cam_of(h + Vector((-0.4, 0.28, 0.1)) + Vector((0.1 * u, 0, 0)), sc_.lerp(h, 0.15), 34, sc_)
 def sh_joking(t):  # cafe: two-shot from the window side, You flat, the Barista wincing
     m_ = (head_of("YOU") + bone_world(BARISTA["arm"], "Bip01 Head")) / 2
-    return cam_of(m_ + Vector((-1.6, -0.6, -0.05)), m_ + Vector((0, 0, -0.15)), 30, head_of("YOU"))
+    return cam_of(m_ + Vector((1.1, -1.75, 0.0)), m_ + Vector((0, 0, -0.2)), 28, head_of("YOU"))
 def sh_follow(t):  # You straight down the lens, close; pushes in on "here's your ten minutes"
     h = head_of("YOU"); u = ramp(t, S["L11"], E["L12"])
     return cam_of(h + Vector((0.1, -lerp(0.95, 0.62, u), -0.05)), h + Vector((0, 0, -0.07)), 36, h)
@@ -388,10 +391,10 @@ def sh_locked(t):  # bedsit: close on her phone on his desk going into Lost Mode
     eye = p + Vector((-0.25, -0.35, 0.32)); tg = p.lerp(h + Vector((0, 0, -0.05)), u)
     return cam_of(eye.lerp(h + Vector((0.55, -0.55, -0.05)), u), tg, lerp(40, 34, u), tg)
 def sh_calls(t):   # cafe: medium on You, the borrowed phone at her ear
-    h = head_of("YOU"); return cam_of(h + Vector((-0.75, -0.85, -0.08)), h + Vector((0.05, 0, -0.12)), 32, h)
+    h = head_of("YOU"); return cam_of(h + Vector((0.65, 0.8, 0.03)), h + Vector((0.05, 0, -0.12)), 32, h)
 def sh_frozen(t):  # bedsit: from behind the laptop, he jabs at her locked phone; nothing
     h = head_of("RIDER"); u = ramp(t, S["L16b"], E["L16b"])
-    return cam_of(h + Vector((0.85, -0.45, -0.12)), h + Vector((0.1, -0.1, -0.2)), lerp(30, 34, u), h)
+    return cam_of(h + Vector((0.8, 0.35, -0.12)), h + Vector((0.1, -0.1, -0.2)), lerp(30, 34, u), h)
 def sh_toss(t):    # bedsit: side-on wide, he tosses her phone into the tray with the others
     m_ = (head_of("RIDER") + TRAY_AT) / 2
     return cam_of(m_ + Vector((0.2, -1.55, 0.15)), m_ + Vector((0, 0, -0.05)), 30, head_of("RIDER"))
@@ -530,7 +533,7 @@ def street_late(t, camp, name):
 def bedsit_frame(t, camp, name):
     rig.T_NOW = t
     Y, R = C["YOU"], C["RIDER"]; hide_all_but((YPH, HELMET2)); place_arm(Y, OFFSTAGE, 0)
-    HELMET2.location = HELMET_DESK; HELMET2.rotation_euler = (0, math.radians(20), 0)
+    HELMET2.location = HELMET_DESK if name != "toss" else OFFSTAGE; HELMET2.rotation_euler = (0, math.radians(20), 0)
     seat_on(R, "RIDER_DESK", CHAIR, H_X, "m_sit_chair_idle_neutral_01", t, CHAIR + Vector((0.02, 0, 0.55)))
     bpy.context.view_layer.update()
     kb = LAP + Vector((-0.05, 0, 0.03)); FR, RR = body_frame(R)
