@@ -18,6 +18,9 @@ named; the data centre is unnamed, with no logo.
   its coldest night, but most of the queue may never get built; they're saving places "like towels on sunloungers".
 - **Cliffhanger:** every server screen in the real data centre at the end of the street flashes Alfie's pin and
   "PIN 2 OF 2". "There's *two* pins? Then who's wearing the-"
+- **Follow ask (new, the user's request 7 Dec):** Alfie to camera at about 0:22, just before our average watch time
+  (EP26 24.9 s; v3 average about 19-20 s): "Follow. I'm finding out who's got the *switch*." Story-tied, no bait,
+  promises only what this episode delivers. Breaks STUDIO-RULES v3 "no spoken ask" on purpose: a test, logged.
 - **Swear (bleeped):** "B***** hell" (the Producer) at about 0:09.
 - **New scenes (4):** a terraced street in daylight, Alfie's house mid-decoration (and the same street in the what-if
   grade, then back to daylight for the twist) · a data centre's gate hall with a giant board · a rainy substation queue
@@ -26,8 +29,8 @@ named; the data centre is unnamed, with no logo.
   past Nan. The servers on trolleys are props, not characters.
 - **Lore:** adds a thread: there is a second pin, and something in the data centre can find them. Ties back to EP26
   (the pin engraved on Grandad's 1911 sovereign): that may be the second pin's mark.
-- **Checks:** 147 spoken words (opener 27) · about 63-65 s · after the redirection 24 lines averaging 5.0 words
-  (max 12, the what-if line) · 12 of 24 are questions (50 %).
+- **Checks:** 150 spoken words (opener 27) · about 65-67 s · after the redirection 24 lines averaging 5.1 words
+  (max 12, the what-if line) · 11 of 24 are questions (46 %).
 - **Share angle (pinned comment):** "Two pins... so who's got the other one? 👀 And would you pull HOMES or DATA?
   Send this to the mate who leaves the Christmas lights on all night."
 
@@ -71,13 +74,17 @@ MATE (pointing at the warehouse, 0.8): *Them*.
 NARRATOR (recovering, 0.6): What if Britain had to choose between data centres... and your *kettle*?
 SEE: The WHAT IF BRITAIN title card slams in.
 
-### 0:24 ACTIVE LADDER
+### 0:22 FOLLOW ASK (just before the average viewer leaves)
+SEE: Alfie grabs the fat cable that runs down the street to the warehouse, turns to camera mid-bounce and jabs a
+thumb at the glow. A small on-screen tag pops beside him: FOLLOW (red, 1.5 s).
+ALFIE (to camera, determined, 0.8): Follow. I'm finding out who's got the *switch*.
+
+### 0:25 ACTIVE LADDER
 **Beat 1 · Scene 3: the data centre's gate hall.** SEE: Alfie and Mate follow a cable as thick as a tree trunk down
 the street, tripping over it, into a cold hall full of blinking racks. Above them, a departures-style board flips:
 DATA CENTRES ASKED FOR: 80 GW / ALL OF BRITAIN AT PEAK: 47 GW (held 2 s). Alfie's money shuffle as it lands.
 ALFIE (staring up, 0.8): They want more than *Britain*?
 MATE (0.8): More than *every* house?
-ALFIE (0.7): Who's got the *switch*?
 
 **Beat 2 · Scene 4: a substation in the rain.** SEE: A queue that stretches out of sight: server racks on trolleys,
 each tagged DATA, being waved forward by the Queue Marshal. At the very back, Nan with her kettle and stick, holding
@@ -116,6 +123,7 @@ CUT TO BLACK
 
 ## Build notes (after approval)
 - No new voices: Narrator, Producer, Alfie, Mate, Nan. The Queue Marshal is silent.
+- Follow ask at ~0:22: a confound for the kinetic and set-up tests (see the archive).
 - Kinetic test unchanged from EP26 (bounce on every 'lead' shot, shuffle on the board beat and "Lights are back!",
   toss on the plug at 0:07). Log anything else that changes as a confound.
 - The board shows only the two sourced numbers. No company name, logo or real tech brand on the warehouse or racks.

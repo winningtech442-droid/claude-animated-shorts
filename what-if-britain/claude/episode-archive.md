@@ -75,3 +75,9 @@ average watch and full watch. Keep the bounce for EP27 unchanged. Shorter set-up
 and 30 s 20 % on average, just under the bar (44 % / 21 %), dragged down by EP25; EP27 decides it.
 Still broken: conversion. 0 followers and 2 shares from ~1,850 views across both. EP26's caption also lost its first
 word ("if Britain's pound...") and had the word "Hashtags" pasted in.
+
+**EP27 change (7 Dec, the user's request):** a spoken follow ask mid-video at ~0:22, just before the average watch
+time ("Follow. I'm finding out who's got the switch."). Target: new followers per 1,000 views (v3 so far ~0).
+Confound: EP27 was meant to change nothing but the topic, to isolate the bounce and finish the shorter set-up test.
+Read the 3 s hold for the bounce; read the 20-30 s retention and followers for the ask. If the curve drops at 0:22
+more than ~3 points over EP26's shape, the ask costs watch time.
