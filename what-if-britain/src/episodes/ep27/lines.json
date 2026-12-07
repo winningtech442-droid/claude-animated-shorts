@@ -1,0 +1,290 @@
+[
+ {
+  "i": 1,
+  "speaker": "narrator",
+  "text": "If you lit your whole house up for Christmas, you might think you're what's straining Britain's *grid*, but you might be surprised to know that\u2013",
+  "start": 0.0,
+  "end": 6.756,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {
+   "cut": "that@0.55",
+   "tempo": "1.08"
+  },
+  "file": "voice/01_narrator.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "producer",
+  "text": "B***** hell, he's *fused* it.",
+  "start": 8.056,
+  "end": 9.751,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true,
+   "bleep": "bloody",
+   "tempo": "1.12"
+  },
+  "file": "voice/02_producer.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "narrator",
+  "text": "Is he... *smoking*?",
+  "start": 9.751,
+  "end": 10.861,
+  "exaggeration": 0.7,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/03_narrator.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "mate",
+  "text": "Kettle's off. *Again*.",
+  "start": 11.861,
+  "end": 13.227,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.05"
+  },
+  "file": "voice/04_mate.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "alfie",
+  "text": "Who switched the street *off*?",
+  "start": 13.527,
+  "end": 14.977,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_alfie.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "mate",
+  "text": "*Them*.",
+  "start": 15.277,
+  "end": 15.767,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_mate.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "narrator",
+  "text": "What if Britain had to choose between data centres... and your *kettle*?",
+  "start": 16.267,
+  "end": 20.497,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/07_narrator.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "alfie",
+  "text": "Follow. I'm finding out who's got the *switch*.",
+  "start": 21.497,
+  "end": 23.737,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_alfie.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "alfie",
+  "text": "They want more than *Britain*?",
+  "start": 24.737,
+  "end": 26.377,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_alfie.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "mate",
+  "text": "More than *every* house?",
+  "start": 26.677,
+  "end": 28.047,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/10_mate.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "nan",
+  "text": "I've queued since *Tuesday*!",
+  "start": 29.247,
+  "end": 30.937,
+  "exaggeration": 0.8,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/11_nan.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "alfie",
+  "text": "Who's paying for all these *cables*?",
+  "start": 31.237,
+  "end": 33.057,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_alfie.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "nan",
+  "text": "Who d'you *think*?",
+  "start": 33.357,
+  "end": 34.217,
+  "exaggeration": 0.7,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/13_nan.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "mate",
+  "text": "It's on *our* bills?",
+  "start": 34.517,
+  "end": 35.607,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_mate.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "alfie",
+  "text": "Lights are *back*!",
+  "start": 36.607,
+  "end": 37.867,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_alfie.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "mate",
+  "text": "My bank app's *gone*!",
+  "start": 38.167,
+  "end": 39.467,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_mate.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "alfie",
+  "text": "We need *both*?",
+  "start": 39.767,
+  "end": 40.817,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_alfie.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "nan",
+  "text": "You're not the problem, *love*.",
+  "start": 42.217,
+  "end": 44.017,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/18_nan.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "nan",
+  "text": "Data centres asked the grid for *more* power...",
+  "start": 44.317,
+  "end": 46.947,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/19_nan.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "nan",
+  "text": "...than all of Britain uses on its coldest *night*.",
+  "start": 47.047,
+  "end": 50.117,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/20_nan.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "alfie",
+  "text": "So the lights go *out*?",
+  "start": 50.517,
+  "end": 52.107,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/21_alfie.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "nan",
+  "text": "Most might never get *built*.",
+  "start": 52.407,
+  "end": 54.167,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/22_nan.wav"
+ },
+ {
+  "i": 23,
+  "speaker": "nan",
+  "text": "They're saving places. Like towels on *sunloungers*.",
+  "start": 54.467,
+  "end": 58.337,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/23_nan.wav"
+ },
+ {
+  "i": 24,
+  "speaker": "producer",
+  "text": "It's found the *other* one!",
+  "start": 59.737,
+  "end": 60.877,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/24_producer.wav"
+ },
+ {
+  "i": 25,
+  "speaker": "alfie",
+  "text": "There's *two* pins? Then who's wearing the ot\u2013",
+  "start": 61.027,
+  "end": 63.32,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {
+   "cut": "other@0.35"
+  },
+  "file": "voice/25_alfie.wav"
+ }
+]

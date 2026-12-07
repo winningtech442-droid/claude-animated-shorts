@@ -1,0 +1,5 @@
+2026-12-06 script DRAFT sent
+2026-12-07 follow ask added at ~0:22 (user request)
+2026-12-07 script APPROVED by user (with the follow ask; early drop kept: what-if line at ~30 %)
+2026-12-07 test render SKIPPED at the user's request ("make the full render"); full render goes straight to final approval
+2026-12-07  full render built (no test render); stills framing pass x3; sent for final approval

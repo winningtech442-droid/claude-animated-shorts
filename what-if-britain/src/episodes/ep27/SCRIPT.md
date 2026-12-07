@@ -1,6 +1,6 @@
 # EP27: Lights or Servers (What the World Wants, Part 3: electricity for AI data centres)
 
-Status: script DRAFT 6 Dec 2026 · test render PENDING
+Status: script APPROVED 7 Dec 2026 · test render SKIPPED (user asked for the full render)
 
 What the World Wants, lane 1 (SERIES-WORLD-WANTS.md). Kinetic test continues unchanged: Alfie bounces the whole
 episode, money shuffle on the price beats, one prop toss (the extension lead). Nothing else in the format changes

@@ -1,0 +1,36 @@
+# EP27 Lights or Servers: voices (tools/cast_voice.py). speaker|exaggeration|cfg|pause|text|fx
+# BAIT: the polished explainer, quick and bright; it keeps going up so the cut lands mid-thought.
+narrator|0.5|0.5|1.3|If you lit your whole house up for Christmas, you might think you're what's straining Britain's *grid*, but you might be surprised to know that it really|cut=that@0.55,tempo=1.08
+# REVEAL: the Booth, one exchange.
+producer|0.9|0.3|0.0|Bloody hell, he's *fused* it.|talkback,bleep=bloody,tempo=1.12
+narrator|0.7|0.3|1.0|Is he... *smoking*?
+# DROP: the what-if street at teatime. The money stake lands first.
+mate|0.8|0.4|0.3|Kettle's off. *Again*.|tempo=1.05
+alfie|0.7|0.4|0.3|Who switched the street *off*?
+mate|0.8|0.4|0.5|*Them*.
+# WHAT IF BRITAIN
+narrator|0.6|0.5|1.0|What if Britain had to choose between data centres... and your *kettle*?
+# FOLLOW ASK (to camera, just before the average viewer leaves)
+alfie|0.8|0.4|1.0|Follow. I'm finding out who's got the *switch*.
+# LADDER beat 1: the board
+alfie|0.8|0.4|0.3|They want more than *Britain*?
+mate|0.8|0.4|1.2|More than *every* house?
+# LADDER beat 2: the substation queue
+nan|0.8|0.5|0.3|I've queued since *Tuesday*!
+alfie|0.7|0.4|0.3|Who's paying for all these *cables*?
+nan|0.7|0.5|0.3|Who d'you *think*?
+mate|0.8|0.4|1.0|It's on *our* bills?
+# LADDER beat 3: the lever
+alfie|0.9|0.4|0.3|Lights are *back*!
+mate|0.9|0.4|0.3|My bank app's *gone*!
+alfie|0.7|0.4|1.4|We need *both*?
+# TWIST (dropout in the bed before Nan)
+nan|0.6|0.5|0.3|You're not the problem, *love*.
+nan|0.6|0.5|0.1|Data centres asked the grid for *more* power...
+nan|0.6|0.5|0.4|...than all of Britain uses on its coldest *night*.
+alfie|0.8|0.4|0.3|So the lights go *out*?
+nan|0.5|0.5|0.3|Most might never get *built*.
+nan|0.5|0.5|1.4|They're saving places. Like towels on *sunloungers*.
+# CLIFFHANGER
+producer|1.1|0.3|0.15|It's found the *other* one!|talkback
+alfie|1.2|0.3|0.0|There's *two* pins? Then who's wearing the other one|cut=other@0.35

@@ -1,0 +1,1052 @@
+[
+{
+"text": "If",
+"start": 0.0,
+"end": 0.19,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 0.19,
+"end": 0.34,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "lit",
+"start": 0.34,
+"end": 0.51,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "your",
+"start": 0.51,
+"end": 0.69,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "whole",
+"start": 0.69,
+"end": 0.94,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "house",
+"start": 0.94,
+"end": 1.21,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "up",
+"start": 1.21,
+"end": 1.36,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "for",
+"start": 1.36,
+"end": 1.45,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "Christmas,",
+"start": 1.45,
+"end": 2.0,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 2.28,
+"end": 2.4,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "might",
+"start": 2.4,
+"end": 2.63,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "think",
+"start": 2.63,
+"end": 2.85,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you're",
+"start": 2.85,
+"end": 3.0,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "what's",
+"start": 3.0,
+"end": 3.25,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "straining",
+"start": 3.25,
+"end": 3.74,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "Britain's",
+"start": 3.74,
+"end": 4.12,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "*grid*,",
+"start": 4.12,
+"end": 4.48,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "but",
+"start": 4.95,
+"end": 5.14,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 5.14,
+"end": 5.22,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "might",
+"start": 5.22,
+"end": 5.43,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "be",
+"start": 5.43,
+"end": 5.55,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "surprised",
+"start": 5.55,
+"end": 6.04,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "to",
+"start": 6.04,
+"end": 6.11,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "know",
+"start": 6.11,
+"end": 6.49,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "that\u2013",
+"start": 6.69,
+"end": 6.756,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "B*****",
+"start": 8.326,
+"end": 8.646,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "hell,",
+"start": 8.646,
+"end": 8.866,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "he's",
+"start": 8.866,
+"end": 9.106,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "*fused*",
+"start": 9.106,
+"end": 9.446,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "it.",
+"start": 9.446,
+"end": 9.736,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "Is",
+"start": 9.751,
+"end": 9.961,
+"speaker": "narrator",
+"line": 3
+},
+{
+"text": "he...",
+"start": 9.961,
+"end": 10.161,
+"speaker": "narrator",
+"line": 3
+},
+{
+"text": "*smoking*?",
+"start": 10.281,
+"end": 10.851,
+"speaker": "narrator",
+"line": 3
+},
+{
+"text": "Kettle's",
+"start": 11.891,
+"end": 12.395,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "off.",
+"start": 12.395,
+"end": 12.647,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "*Again*.",
+"start": 12.647,
+"end": 13.151,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "Who",
+"start": 13.527,
+"end": 13.717,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "switched",
+"start": 13.717,
+"end": 14.067,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "the",
+"start": 14.067,
+"end": 14.127,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "street",
+"start": 14.127,
+"end": 14.497,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "*off*?",
+"start": 14.497,
+"end": 14.867,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "*Them*.",
+"start": 15.277,
+"end": 15.757,
+"speaker": "mate",
+"line": 6
+},
+{
+"text": "What",
+"start": 16.267,
+"end": 16.487,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "if",
+"start": 16.487,
+"end": 16.607,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "Britain",
+"start": 16.607,
+"end": 17.067,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "had",
+"start": 17.317,
+"end": 17.457,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "to",
+"start": 17.457,
+"end": 17.567,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "choose",
+"start": 17.567,
+"end": 17.907,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "between",
+"start": 17.907,
+"end": 18.297,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "data",
+"start": 18.297,
+"end": 18.637,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "centres...",
+"start": 18.637,
+"end": 19.227,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "and",
+"start": 19.637,
+"end": 19.797,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "your",
+"start": 19.797,
+"end": 19.987,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "*kettle*?",
+"start": 19.987,
+"end": 20.487,
+"speaker": "narrator",
+"line": 7
+},
+{
+"text": "Follow.",
+"start": 21.497,
+"end": 21.817,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "I'm",
+"start": 21.817,
+"end": 21.987,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "finding",
+"start": 22.157,
+"end": 22.587,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "out",
+"start": 22.587,
+"end": 22.717,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "who's",
+"start": 22.717,
+"end": 22.927,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "got",
+"start": 22.927,
+"end": 23.077,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "the",
+"start": 23.077,
+"end": 23.137,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "*switch*.",
+"start": 23.137,
+"end": 23.627,
+"speaker": "alfie",
+"line": 8
+},
+{
+"text": "They",
+"start": 24.737,
+"end": 25.187,
+"speaker": "alfie",
+"line": 9
+},
+{
+"text": "want",
+"start": 25.187,
+"end": 25.457,
+"speaker": "alfie",
+"line": 9
+},
+{
+"text": "more",
+"start": 25.457,
+"end": 25.667,
+"speaker": "alfie",
+"line": 9
+},
+{
+"text": "than",
+"start": 25.667,
+"end": 25.817,
+"speaker": "alfie",
+"line": 9
+},
+{
+"text": "*Britain*?",
+"start": 25.817,
+"end": 26.237,
+"speaker": "alfie",
+"line": 9
+},
+{
+"text": "More",
+"start": 26.677,
+"end": 26.927,
+"speaker": "mate",
+"line": 10
+},
+{
+"text": "than",
+"start": 26.927,
+"end": 27.117,
+"speaker": "mate",
+"line": 10
+},
+{
+"text": "*every*",
+"start": 27.117,
+"end": 27.527,
+"speaker": "mate",
+"line": 10
+},
+{
+"text": "house?",
+"start": 27.527,
+"end": 28.037,
+"speaker": "mate",
+"line": 10
+},
+{
+"text": "I've",
+"start": 29.287,
+"end": 29.736,
+"speaker": "nan",
+"line": 11
+},
+{
+"text": "queued",
+"start": 29.736,
+"end": 29.96,
+"speaker": "nan",
+"line": 11
+},
+{
+"text": "since",
+"start": 29.96,
+"end": 30.409,
+"speaker": "nan",
+"line": 11
+},
+{
+"text": "*Tuesday*!",
+"start": 30.409,
+"end": 30.857,
+"speaker": "nan",
+"line": 11
+},
+{
+"text": "Who's",
+"start": 31.407,
+"end": 31.607,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "paying",
+"start": 31.607,
+"end": 31.867,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "for",
+"start": 31.867,
+"end": 32.007,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "all",
+"start": 32.007,
+"end": 32.077,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "these",
+"start": 32.077,
+"end": 32.247,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "*cables*?",
+"start": 32.247,
+"end": 32.797,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "Who",
+"start": 33.387,
+"end": 33.634,
+"speaker": "nan",
+"line": 13
+},
+{
+"text": "d'you",
+"start": 33.634,
+"end": 33.881,
+"speaker": "nan",
+"line": 13
+},
+{
+"text": "*think*?",
+"start": 33.881,
+"end": 34.127,
+"speaker": "nan",
+"line": 13
+},
+{
+"text": "It's",
+"start": 34.517,
+"end": 34.697,
+"speaker": "mate",
+"line": 14
+},
+{
+"text": "on",
+"start": 34.697,
+"end": 34.807,
+"speaker": "mate",
+"line": 14
+},
+{
+"text": "*our*",
+"start": 34.807,
+"end": 34.937,
+"speaker": "mate",
+"line": 14
+},
+{
+"text": "bills?",
+"start": 34.937,
+"end": 35.597,
+"speaker": "mate",
+"line": 14
+},
+{
+"text": "Lights",
+"start": 36.837,
+"end": 37.237,
+"speaker": "alfie",
+"line": 15
+},
+{
+"text": "are",
+"start": 37.237,
+"end": 37.277,
+"speaker": "alfie",
+"line": 15
+},
+{
+"text": "*back*!",
+"start": 37.277,
+"end": 37.707,
+"speaker": "alfie",
+"line": 15
+},
+{
+"text": "My",
+"start": 38.167,
+"end": 38.337,
+"speaker": "mate",
+"line": 16
+},
+{
+"text": "bank",
+"start": 38.337,
+"end": 38.747,
+"speaker": "mate",
+"line": 16
+},
+{
+"text": "app's",
+"start": 38.747,
+"end": 39.187,
+"speaker": "mate",
+"line": 16
+},
+{
+"text": "*gone*!",
+"start": 39.187,
+"end": 39.457,
+"speaker": "mate",
+"line": 16
+},
+{
+"text": "We",
+"start": 39.767,
+"end": 39.947,
+"speaker": "alfie",
+"line": 17
+},
+{
+"text": "need",
+"start": 39.947,
+"end": 40.137,
+"speaker": "alfie",
+"line": 17
+},
+{
+"text": "*both*?",
+"start": 40.137,
+"end": 40.667,
+"speaker": "alfie",
+"line": 17
+},
+{
+"text": "You're",
+"start": 42.217,
+"end": 42.617,
+"speaker": "nan",
+"line": 18
+},
+{
+"text": "not",
+"start": 42.617,
+"end": 42.927,
+"speaker": "nan",
+"line": 18
+},
+{
+"text": "the",
+"start": 42.927,
+"end": 43.057,
+"speaker": "nan",
+"line": 18
+},
+{
+"text": "problem,",
+"start": 43.057,
+"end": 43.547,
+"speaker": "nan",
+"line": 18
+},
+{
+"text": "*love*.",
+"start": 43.547,
+"end": 43.927,
+"speaker": "nan",
+"line": 18
+},
+{
+"text": "Data",
+"start": 44.317,
+"end": 44.677,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "centres",
+"start": 44.677,
+"end": 45.237,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "asked",
+"start": 45.237,
+"end": 45.597,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "the",
+"start": 45.597,
+"end": 45.687,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "grid",
+"start": 45.687,
+"end": 45.937,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "for",
+"start": 45.937,
+"end": 46.097,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "*more*",
+"start": 46.097,
+"end": 46.357,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "power...",
+"start": 46.357,
+"end": 46.937,
+"speaker": "nan",
+"line": 19
+},
+{
+"text": "...than",
+"start": 47.307,
+"end": 47.437,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "all",
+"start": 47.437,
+"end": 47.667,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "of",
+"start": 47.667,
+"end": 47.767,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "Britain",
+"start": 47.767,
+"end": 48.217,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "uses",
+"start": 48.217,
+"end": 48.767,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "on",
+"start": 48.767,
+"end": 48.867,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "its",
+"start": 48.867,
+"end": 49.017,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "coldest",
+"start": 49.017,
+"end": 49.627,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "*night*.",
+"start": 49.627,
+"end": 50.107,
+"speaker": "nan",
+"line": 20
+},
+{
+"text": "So",
+"start": 50.607,
+"end": 50.927,
+"speaker": "alfie",
+"line": 21
+},
+{
+"text": "the",
+"start": 50.927,
+"end": 51.267,
+"speaker": "alfie",
+"line": 21
+},
+{
+"text": "lights",
+"start": 51.267,
+"end": 51.567,
+"speaker": "alfie",
+"line": 21
+},
+{
+"text": "go",
+"start": 51.567,
+"end": 51.747,
+"speaker": "alfie",
+"line": 21
+},
+{
+"text": "*out*?",
+"start": 51.747,
+"end": 52.097,
+"speaker": "alfie",
+"line": 21
+},
+{
+"text": "Most",
+"start": 52.407,
+"end": 52.837,
+"speaker": "nan",
+"line": 22
+},
+{
+"text": "might",
+"start": 52.837,
+"end": 53.077,
+"speaker": "nan",
+"line": 22
+},
+{
+"text": "never",
+"start": 53.077,
+"end": 53.387,
+"speaker": "nan",
+"line": 22
+},
+{
+"text": "get",
+"start": 53.387,
+"end": 53.627,
+"speaker": "nan",
+"line": 22
+},
+{
+"text": "*built*.",
+"start": 53.627,
+"end": 54.157,
+"speaker": "nan",
+"line": 22
+},
+{
+"text": "They're",
+"start": 54.497,
+"end": 55.035,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "saving",
+"start": 55.035,
+"end": 55.572,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "places.",
+"start": 55.572,
+"end": 56.109,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "Like",
+"start": 56.109,
+"end": 56.646,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "towels",
+"start": 56.646,
+"end": 57.183,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "on",
+"start": 57.183,
+"end": 57.452,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "*sunloungers*.",
+"start": 57.452,
+"end": 58.257,
+"speaker": "nan",
+"line": 23
+},
+{
+"text": "It's",
+"start": 59.737,
+"end": 59.907,
+"speaker": "producer",
+"line": 24
+},
+{
+"text": "found",
+"start": 59.907,
+"end": 60.167,
+"speaker": "producer",
+"line": 24
+},
+{
+"text": "the",
+"start": 60.167,
+"end": 60.257,
+"speaker": "producer",
+"line": 24
+},
+{
+"text": "*other*",
+"start": 60.257,
+"end": 60.407,
+"speaker": "producer",
+"line": 24
+},
+{
+"text": "one!",
+"start": 60.407,
+"end": 60.797,
+"speaker": "producer",
+"line": 24
+},
+{
+"text": "There's",
+"start": 61.027,
+"end": 61.337,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "*two*",
+"start": 61.337,
+"end": 61.637,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "pins?",
+"start": 61.637,
+"end": 62.147,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "Then",
+"start": 62.147,
+"end": 62.487,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "who's",
+"start": 62.487,
+"end": 62.827,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "wearing",
+"start": 62.827,
+"end": 63.177,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "the",
+"start": 63.177,
+"end": 63.267,
+"speaker": "alfie",
+"line": 25
+},
+{
+"text": "ot\u2013",
+"start": 63.267,
+"end": 63.32,
+"speaker": "alfie",
+"line": 25
+}
+]
