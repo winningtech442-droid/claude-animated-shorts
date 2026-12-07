@@ -636,8 +636,12 @@ cam.data.sensor_fit = "VERTICAL"; cam.data.sensor_height = 36; cam.data.dof.use_
 cam.data.clip_end = 300.0
 fill_d = bpy.data.lights.new("cam_fill", "AREA"); fill_d.energy = 60; fill_d.size = 2.0; fill_d.color = (1.0, 0.86, 0.72); fill_d.use_shadow = False
 fill = bpy.data.objects.new("cam_fill", fill_d); col.objects.link(fill); fill.parent = cam; fill.location = (0.35, 0.45, 0.2)
+# the streetlight at x=0 stands between the frame-1 camera and her: it leaves the shot for sn1 and sn2
+POST0 = [o for o in bpy.data.objects if o.name.split(".")[0] in ("s_post", "s_arm", "s_head")
+         and abs((o.matrix_world @ (sum((Vector(b) for b in o.bound_box), Vector()) / 8)).x) < 1.0]
 def set_cam(t):
     name, t0, t1, fn = shot_at(t); r = fn(t); p, tg, lens, foc = r[:4]
+    for o in POST0: o.hide_render = name in ("sn1", "sn2")   # its light stays, so her lighting does not jump at the cut
     cam.location = p; cam.rotation_euler = (tg - p).to_track_quat("-Z", "Y").to_euler()
     if name == "sn1": cam.rotation_euler.rotate_axis("Z", math.radians(-6 * (1 - ramp(t, 0, SLO0))))   # a little roll settling out
     cam.data.lens = lens; cam.data.dof.focus_distance = max(0.03, (foc - p).length)
