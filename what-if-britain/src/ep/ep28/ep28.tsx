@@ -5,7 +5,9 @@ import * as THREE from 'three';
 import words from '../../episodes/ep28/words.json';
 import lines from '../../episodes/ep28/lines.json';
 import { makeEpisode3, cam, Shot, Actor, Key3, prog, lerp } from '../kit3';
-import { Quay, Booth, Clipboard, Container, Present, Splash, Spray, Speedboat, Buoy, waveH, swingAt, BOAT, CRANE, CTR, QUAY, CONTAINER_COLOURS } from './sets';
+import { Quay, Booth, Clipboard, Container, Present, Splash, Spray, Speedboat, Buoy, waveH, swingAt, BOAT, CRANE, CTR, QUAY, CONTAINER_COLOURS,
+  ShipDeck, DECK, ToyShop, SHOP, CraneCab, CAB, LastBox, CAPTAIN, SHOPKEEPER, SHOPPER } from './sets';
+import { FactCard } from '../kit3';
 
 const PI = Math.PI;
 type V3 = [number, number, number];
@@ -33,8 +35,9 @@ const T_BOOTH = S(2) - 0.05;
 const T_B2 = S(3) - 0.1;
 const T_SWITCH = E(3) + 0.05;
 const T_ALFSAY = E(4) + 0.15;
-const T_HORIZON = S(5) + 0.9;
+const T_HORIZON = E(5) - 0.35;
 const T_MATE6 = S(6) - 0.15;
+const LADDER_T = { go: E(15) + 0.45, land: S(17) - 0.15 };
 const SPLASH_AT: V3 = [0.5, QUAY.water, -5.4];
 const BOLLARD: V3 = [-1.6, 0.44, QUAY.edge + 0.55];
 const W = QUAY.water;
@@ -115,8 +118,10 @@ const day = (t: number, extra: React.ReactNode = null) => (
     {extra}
   </Quay>
 );
-const night = (t: number, extra: React.ReactNode = null) => (
-  <Quay t={t} dusk={0.7} sw={0.55} ships={1} hatch stacks={0}>
+const sailAt = (t: number) => (t < LADDER_T.go ? 0 : 1.6 * (t - LADDER_T.go));
+const strobeK = (t: number) => (Math.floor(t * 30 / 3) % 2 ? 1 : 0);
+const night = (t: number, extra: React.ReactNode = null, o: { wall?: boolean } = {}) => (
+  <Quay t={t} dusk={0.7} sw={0.55} ships={1} hatch={!o.wall} stacks={0} sail={sailAt(t)} wall={o.wall} craneLit={t > LADDER_T.go && t < LADDER_T.go + 2.5 ? strobeK(t) : 0}>
     <Hanging t={t} />
     {extra}
   </Quay>
@@ -128,8 +133,10 @@ const Rope: React.FC<{ a: V3; b: V3 }> = ({ a, b }) => {
   const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
   return <mesh position={[(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]} quaternion={q}><cylinderGeometry args={[0.035, 0.035, d.length(), 6]} /><meshStandardMaterial color="#2A2D33" /></mesh>;
 };
+const lowerAt = (t: number) => (t > E(17) + 1.0 ? 0 : 2.2 * prog(t, LADDER_T.go + 0.3, LADDER_T.land, 'io'));
 function Hanging({ t }: { t: number }) {
-  const { p, ax, az } = swingAt(t * 0.5, 1e9);
+  const { p: p0, ax, az } = swingAt(t * 0.5, 1e9);
+  const p: V3 = [p0[0], p0[1] - lowerAt(t), p0[2]];
   return (
     <group>
       <Rope a={[CRANE.x, CRANE.y - 0.2, CRANE.z]} b={[p[0], p[1] + CTR.h / 2, p[2]]} />
@@ -255,11 +262,225 @@ const d2 = shot('who', T_ALFSAY, T_HORIZON,
 const d3 = shot('parked', T_HORIZON, T_MATE6,
   [[-1.0, 1.4, -0.2], [-0.3, 1.3, -30], 72], [[-1.0, 1.4, -0.5], [-0.3, 1.3, -30], 64],
   (c) => night(c.t), [], { sw: 1, onScreen: ['alfie'] });
-const TEND = E(6) + 0.6;
+const TEND = S(7) - 0.3;
 const d4 = shot('all', T_MATE6, TEND,
   [[0.2, 1.3, 1.9], [0.1, 1.3, -20], 66], [[0.15, 1.35, 1.2], [0.1, 1.3, -20], 56],
   (c) => night(c.t), [mateBait], { sw: 1 });
 
+
+// =========================================== 0:17 WHAT IF BRITAIN ===========================================
+const T_WHATIF = S(7) - 0.3, T_DECK = E(7) + 0.3;
+export const TITLE = { at: S(7) + 0.36, until: S(7) + 2.1 };
+const whatif = shot('whatif', T_WHATIF, T_DECK,
+  [[2.5, 4.2, 6.5], [-1.0, 0.2, -14], 56], [[2.2, 4.0, 5.8], [-1.0, 0.2, -14], 56], (c) => night(c.t), [
+    { who: 'lead', seed: 0.3, pin: () => 0.6, bounce: 1, keys: [[T_WHATIF, { x: -0.4, y: 0, z: -0.6, ry: PI, ...STAND, shL: [20, 20], elL: 20, shR: [20, 20], elR: 20, face: 'worried' }]] },
+    { who: 'mate', seed: 2.2, keys: [[T_WHATIF, { x: 0.5, y: 0, z: -0.4, ry: PI - 0.2, ...STAND, shR: [100, -15], elR: 5, handR: 'point', shL: [20, 15], elL: 20, face: 'shock' }]] },
+  ], { sw: 1 });
+
+// =========================================== 0:21 Beat 1: the ship's deck, a canyon of boxes ===========================================
+const T_TAG = S(8) - 0.05, T_INV = S(9) - 0.1, T_PAYS = S(10) - 0.05, T_SHOP = E(10) + 0.4;
+const deck = (t: number) => <ShipDeck t={t} wobble={t > S(8) && t < T_INV + 0.5 ? 1 : 0}><Bx2 /></ShipDeck>;
+function Bx2() { return <mesh position={[0.9, 0.22, DECK.capZ + 0.6]}><boxGeometry args={[0.5, 0.44, 0.5]} /><meshStandardMaterial color="#6B4A2A" /></mesh>; }
+const captain: Actor = {
+  who: 'captain', look: CAPTAIN, seed: 4.4, mute: true,
+  keys: [[0, { x: 0.9, y: 0.44, z: DECK.capZ + 0.6, ry: 0.3, ...SEAT, spine: 25, shL: [10, 15], elL: 20, shR: [10, 15], elR: 20, face: 'bored', headNod: 32, headTilt: 14 }],
+    ...Array.from({ length: 30 }).map((_, i) => [i * 0.9, { spine: i % 2 ? 22 : 28, headNod: i % 2 ? 28 : 34 }] as Key3)],
+};
+const alfDeck: Actor = {
+  who: 'lead', seed: 0.3, pin: () => 0.6, bounce: 1, shuffle: [[S(9), E(9) + 0.3]],
+  keys: [
+    [T_DECK, { x: -0.5, y: 0, z: 0.4, ry: PI - 0.2, ...STAND, shL: [30, 20], elL: 20, shR: [30, 20], elR: 20, face: 'disbelief', headNod: -12 }],
+    [T_TAG, { x: -DECK.wallX + 0.55, z: -2.3, ry: -PI / 2 + 0.3, face: 'happy', shL: [95, 10], elL: 20, handL: 'fist', shR: [95, 10], elR: 20, handR: 'fist', headNod: 0, headTurn: 20 }],
+    [S(8) + 0.3, { spine: -18, shL: [80, 10], shR: [80, 10] }],
+    [S(8) + 0.8, { spine: 10, shL: [100, 10], shR: [100, 10] }],
+    [T_INV, { x: 0.3, z: -0.4, ry: 0.4, spine: 0, shL: [30, 20], elL: 30, shR: [30, 20], elR: 30, handL: 'open', handR: 'open', face: 'shock', headTurn: -30 }],
+    [S(10), { face: 'angry', shL: [70, 40], elL: 30, shR: [70, 40], elR: 30, headTurn: 0 }],
+  ],
+};
+const mateDeck: Actor = {
+  who: 'mate', seed: 2.2,
+  keys: [
+    [T_DECK, { x: 0.5, y: 0, z: 0.8, ry: PI + 0.2, ...STAND, shL: [20, 20], elL: 20, shR: [20, 20], elR: 20, face: 'neutral', headNod: -14 }],
+    [T_INV, { x: DECK.wallX - 0.75, z: DECK.invoiceZ - 1.0, ry: 0.9, shR: [95, 5], elR: 10, handR: 'point', face: 'shock', headNod: 4, headTurn: 0 }],
+    [S(9) + 0.6, { face: 'scream', shL: [90, 40], elL: 30 }],
+    [S(10), { face: 'disbelief', shR: [30, 20], elR: 30, handR: 'open', shL: [30, 20], elL: 30, headTurn: -25 }],
+  ],
+};
+const deckWide = shot('deck-wide', T_DECK, T_TAG,
+  [[0.1, 0.9, 3.4], [0, 1.6, -7], 60], [[0.05, 1.0, 2.9], [0, 1.6, -7], 58], (c) => deck(c.t), [alfDeck, mateDeck, captain], { sw: 1 });
+const deckTag = shot('deck-tag', T_TAG, T_INV,
+  [[0.9, 1.3, -0.6], [-DECK.wallX + 0.4, 1.1, -2.4], 46], [[0.8, 1.3, -0.9], [-DECK.wallX + 0.4, 1.1, -2.4], 44], (c) => deck(c.t), [alfDeck], { sw: 1 });
+const deckInv = shot('deck-invoice', T_INV, T_PAYS,
+  [[0.2, 1.45, 0.2], [DECK.wallX, 1.25, DECK.invoiceZ], 40], [[0.55, 1.35, -0.2], [DECK.wallX, 1.25, DECK.invoiceZ], 34], (c) => deck(c.t), [mateDeck], { sw: 1 });
+const deckPays = shot('deck-pays', T_PAYS, T_SHOP,
+  [[0.9, 1.4, 1.6], [0.2, 1.3, -1.5], 50], [[0.8, 1.4, 1.3], [0.2, 1.3, -1.5], 48], (c) => deck(c.t), [alfDeck, mateDeck, captain], { sw: 1 });
+
+// =========================================== 0:28 Beat 2: the bare toy shop ===========================================
+const T_NANQ = S(11) - 0.05, T_ALFUP = S(12) - 0.05, T_MATESH = S(13) - 0.05, T_HARB = E(13) + 0.4;
+const shop = (t: number) => <ToyShop t={t} />;
+const Receipt: React.FC = () => <mesh position={[0, -0.35, 0.05]} rotation={[0.1, 0, 0]}><planeGeometry args={[0.1, 0.75]} /><meshStandardMaterial color="#FAFAF6" side={THREE.DoubleSide} /></mesh>;
+const keeper: Actor = {
+  who: 'keeper', look: SHOPKEEPER, seed: 6.1, mute: true,
+  keys: [[0, { x: 0.35, y: 0, z: SHOP.counterZ - 0.6, ry: -0.2, ...STAND, spine: 30, shL: [70, 10], elL: 60, handL: 'open', shR: [70, -10], elR: 60, handR: 'open', face: 'smug', headNod: 18 }],
+    ...Array.from({ length: 16 }).map((_, i) => [T_SHOP + i * 0.5, { headTurn: i % 2 ? -20 : 15, spine: i % 2 ? 34 : 26 }] as Key3)],
+};
+const shopper = (k: number, z: number): Actor => ({
+  who: 'shopper' + k, look: SHOPPER(k), seed: 7 + k, mute: true,
+  keys: [[0, { x: -0.2 + 0.1 * k, y: 0, z, ry: PI, ...STAND, shL: [15, 15], elL: 30, shR: [15, 15], elR: 30, face: 'bored', headNod: -4 }]],
+});
+const NAN_SQ = { x: -0.1, z: 1.9 };
+const nanShop: Actor = {
+  who: 'nan', seed: 1.1, heldR: () => <Receipt />,
+  keys: [
+    [T_SHOP, { ...NAN_SQ, y: 0, ry: PI - 0.3, ...STAND, shR: [40, 15], elR: 60, handR: 'fist', shL: [15, 15], elL: 30, face: 'angry', headTurn: 0 }],
+    [S(11), { ry: 0.5, shR: [130, 15], elR: 20, face: 'angry', headTurn: 0, headNod: -6 }, 'out'],
+    [E(11) + 0.3, { shR: [90, 15], elR: 40, face: 'disbelief' }],
+  ],
+};
+const alfShop: Actor = {
+  who: 'lead', seed: 0.3, pin: () => 0.6, bounce: 1,
+  keys: [
+    [T_SHOP, { x: 1.0, y: 0, z: 1.4, ry: -0.5, ...STAND, shL: [30, 20], elL: 30, shR: [30, 20], elR: 30, face: 'worried', headTurn: -20 }],
+    [S(12), { x: 0.85, z: -0.4, ry: -0.6, shR: [150, 10], elR: 5, handR: 'point', face: 'angry', headNod: -14, headTurn: -10 }, 'out'],
+  ],
+};
+const mateShop: Actor = {
+  who: 'mate', seed: 2.2,
+  keys: [
+    [T_SHOP, { x: -1.1, y: 0, z: 1.3, ry: 0.5, ...STAND, shL: [30, 20], elL: 30, shR: [30, 20], elR: 30, face: 'neutral', headTurn: 20 }],
+    [S(13), { shL: [150, 30], elL: 20, shR: [150, 30], elR: 20, face: 'scream', headNod: -10 }, 'out'],
+  ],
+};
+const shopCast = [keeper, shopper(0, 0.0), shopper(1, 0.8), nanShop, alfShop, mateShop];
+const shopWide = shot('shop-wide', T_SHOP, T_NANQ,
+  [[0.6, 1.9, 5.4], [0, 1.1, -1.2], 54], [[0.5, 1.8, 4.9], [0, 1.1, -1.2], 54], (c) => shop(c.t), shopCast, { sw: 1 });
+const shopNan = shot('shop-nan', T_NANQ, T_ALFUP,
+  [[0.9, 1.25, 3.4], [NAN_SQ.x, 1.0, NAN_SQ.z], 40], [[0.85, 1.25, 3.2], [NAN_SQ.x, 1.02, NAN_SQ.z], 38], (c) => shop(c.t), [nanShop, alfShop], { sw: 1 });
+const shopAlf = shot('shop-alf', T_ALFUP, T_MATESH,
+  [[-0.4, 1.4, 1.4], [0.5, 1.3, -1.1], 46], [[-0.35, 1.4, 1.15], [0.5, 1.3, -1.1], 44], (c) => shop(c.t), [alfShop, keeper], { sw: 1 });
+const shopMate = shot('shop-mate', T_MATESH, T_HARB,
+  [[-0.2, 1.6, 3.4], [-1.1, 1.4, 1.3], 44], [[-0.25, 1.6, 3.1], [-1.1, 1.45, 1.3], 42], (c) => shop(c.t), [mateShop, nanShop], { sw: 1 });
+
+// =========================================== 0:36 Beat 3: the harbour wall, the crane cab, the ships move ===========================================
+const T_MTEA = S(15) - 0.05, T_CAB = E(15) + 0.1, T_PARCEL = S(17) - 0.25, T_TWIST = E(17) + 1.0;
+const ALF_W = { x: -3.6, z: 3.4 };
+const alfWall: Actor = {
+  who: 'lead', seed: 0.3, pin: () => 0.6, bounce: 1,
+  keys: [
+    [T_HARB, { ...ALF_W, y: 0, ry: PI - 0.6, ...STAND, shL: [30, 20], elL: 30, shR: [120, -10], elR: 10, handR: 'point', face: 'shock', headNod: -8 }],
+    [S(14) + 0.8, { ry: 0.4, face: 'disbelief', shR: [40, 20], elR: 30, handR: 'open', headNod: 0 }],
+  ],
+};
+const mateWall: Actor = {
+  who: 'mate', seed: 2.2,
+  keys: [
+    [T_HARB, { x: -2.2, y: 0, z: 3.1, ry: PI - 0.3, ...STAND, shL: [30, 20], elL: 30, shR: [30, 20], elR: 30, face: 'neutral', headNod: -10 }],
+    [S(15), { ry: 0.1, face: 'scream', shL: [140, 30], elL: 30, shR: [140, 30], elR: 30, headNod: -4 }, 'out'],
+  ],
+};
+const PRESS = (t: number) => (t > LADDER_T.go - 0.05 && t < LADDER_T.go + 0.3 ? 1 : 0);
+const alfCab: Actor = {
+  who: 'lead', seed: 0.3, pin: () => 0.8, bounce: (t) => (t > LADDER_T.go + 0.3 ? 1 : 0), shuffle: [[S(16), E(16) + 0.3]],
+  keys: [
+    [T_CAB, { x: CAB[0], y: CAB[1], z: CAB[2] - 0.15, ry: PI, ...STAND, shR: [170, 10], elR: 10, handR: 'fist', shL: [40, 20], elL: 30, face: 'angry', headNod: 10 }],
+    [LADDER_T.go, { shR: [80, 10], elR: 10, spine: 25, face: 'scream' }, 'in'],
+    [S(16), { ry: 0.2, spine: 0, shL: [160, 25], elL: 10, shR: [160, 25], elR: 10, handL: 'fist', handR: 'fist', face: 'laugh', headNod: -10 }, 'out'],
+  ],
+};
+const PARCEL_AT: V3 = [-0.5, 0.18, 1.5];
+const Parcel: React.FC<{ t: number }> = ({ t }) => {
+  if (t < T_PARCEL) return null;
+  const u = prog(t, T_PARCEL, T_PARCEL + 0.35, 'in');
+  const torn = prog(t, S(17) + 0.3, E(17) + 0.4);
+  return (
+    <group position={[PARCEL_AT[0], lerp(4, PARCEL_AT[1], u), PARCEL_AT[2]]}>
+      <mesh><boxGeometry args={[0.5, 0.36, 0.4]} /><meshStandardMaterial color="#B8915E" /></mesh>
+      <mesh position={[0, 0.19, 0]} rotation={[-1.4 * torn, 0, 0]}><boxGeometry args={[0.5, 0.02, 0.4]} /><meshStandardMaterial color="#A8814E" /></mesh>
+    </group>
+  );
+};
+const mateParcel: Actor = {
+  who: 'mate', seed: 2.2,
+  keys: [
+    [T_PARCEL, { x: -0.4, y: 0, z: 2.2, ry: PI + 0.1, ...STAND, shL: [30, 20], elL: 30, shR: [30, 20], elR: 30, face: 'shock', headNod: 20 }],
+    [T_PARCEL + 0.45, { crouch: 0.45, spine: 35, shL: [70, 20], elL: 40, shR: [70, 20], elR: 40, handL: 'fist', handR: 'fist', face: 'happy', headNod: 15 }],
+    ...Array.from({ length: 8 }).map((_, i) => [S(17) + 0.3 + i * 0.15, { shL: [i % 2 ? 90 : 60, 20], shR: [i % 2 ? 60 : 90, 20] }] as Key3),
+  ],
+};
+const harbWall = shot('harb-wall', T_HARB, T_MTEA,
+  [[-1.8, 2.0, 8.9], [-4.9, 2.35, 1.6], 54], [[-1.9, 2.0, 8.5], [-4.9, 2.35, 1.6], 52], (c) => night(c.t, null, { wall: true }), [alfWall, mateWall], { sw: 1 });
+const harbTea = shot('harb-tea', T_MTEA, T_CAB,
+  [[-4.0, 1.55, 5.2], [-2.2, 1.45, 3.1], 42], [[-3.9, 1.55, 5.0], [-2.2, 1.47, 3.1], 40], (c) => night(c.t, null, { wall: true }), [mateWall, alfWall], { sw: 1 });
+const cab = shot('cab', T_CAB, T_PARCEL,
+  [[CAB[0] - 0.95, CAB[1] + 1.5, CAB[2] + 0.95], [CAB[0] + 0.55, CAB[1] + 1.1, CAB[2] - 1.5], 70], [[CAB[0] - 0.93, CAB[1] + 1.5, CAB[2] + 0.93], [CAB[0] + 0.55, CAB[1] + 1.08, CAB[2] - 1.5], 69],
+  (c) => night(c.t, <CraneCab press={PRESS(c.t)} />), [alfCab], { sw: 1, shake: [[LADDER_T.go - T_CAB, 0.8]] });
+const parcelShot = shot('parcel', T_PARCEL, T_TWIST,
+  [[0.4, 1.4, -0.6], [-0.4, 0.8, 2.0], 50], [[0.35, 1.38, -0.4], [-0.4, 0.8, 2.0], 48], (c) => night(c.t, <Parcel t={c.t} />), [mateParcel], { sw: 1, shake: [[0.35, 0.6]] });
+
+// =========================================== 0:46 the twist: the real quay, daylight ===========================================
+const flick = (ts: number) => (ts < 0.5 ? (Math.floor(ts * 12) % 2 ? 0.8 : 0) : 0);
+const real = (t: number, extra: React.ReactNode = null, swv = 0) => (
+  <Quay t={t} sw={swv} ships={1} stacks={1} sail={6 + 1.4 * (t - T_TWIST)} craneLit={0}>
+    <Hanging t={t} />
+    {extra}
+  </Quay>
+);
+const T_NAN2 = S(19) - 0.1, T_ALFOUT = E(20) + 0.2, T_NAN3 = S(22) - 0.1, T_BOX = E(22) + 0.45, T_SHOUT = S(23) - 0.05, T_LAST = S(24) - 0.02;
+const NAN_B = { x: 2.4, z: QUAY.edge + 0.55 };
+const Flask: React.FC = () => <mesh position={[0, -0.05, 0.05]}><cylinderGeometry args={[0.04, 0.04, 0.2, 12]} /><meshStandardMaterial color="#2E8B57" /></mesh>;
+const nanReal: Actor = {
+  who: 'nan', seed: 1.1, heldR: () => <Flask />,
+  keys: [
+    [T_TWIST, { ...NAN_B, y: 0.46, ry: -0.5, ...SEAT, shR: [55, 10], elR: 95, handR: 'fist', shL: [20, 15], elL: 30, handL: 'open', face: 'warm', headTurn: -10 }],
+    [S(19), { headTurn: -25, face: 'warm', shL: [50, 25], elL: 50 }],
+    [S(20) + 0.3, { face: 'neutral', headNod: -6 }],
+    [S(22), { face: 'warm', headTurn: -30, shL: [30, 20], elL: 40 }],
+    [E(22), { face: 'smug', headTilt: 10 }],
+  ],
+};
+const ALF_EDGE = { x: 0.6, z: QUAY.edge + 0.35 };
+const alfReal: Actor = {
+  who: 'lead', seed: 0.3, pin: () => 0.3,
+  keys: [
+    [T_TWIST, { ...ALF_EDGE, y: 0.02, ry: 0.5, ...SEAT, spine: 18, shL: [20, 25], elL: 30, shR: [20, 25], elR: 30, face: 'worried', headNod: 12 }],
+    [S(21), { face: 'shock', spine: 0, shL: [80, 40], elL: 20, shR: [80, 40], elR: 20, handL: 'open', handR: 'open', headTurn: 40, headNod: 0 }, 'out'],
+    [E(21) + 0.3, { face: 'disbelief', shL: [30, 25], elL: 30, shR: [30, 25], elR: 30 }],
+  ],
+};
+const tWide = shot('twist-wide', T_TWIST, T_NAN2,
+  [[1.4, 2.0, 6.0], [1.2, 0.6, -6], 54], [[1.3, 1.9, 5.5], [1.2, 0.6, -6], 54], (c) => real(c.t, null, c.sw), [nanReal, alfReal], { crack: 0.02, sw: flick });
+const tNan = shot('twist-nan', T_NAN2, T_ALFOUT,
+  [[1.4, 1.2, 0.6], [NAN_B.x, 1.35, NAN_B.z], 44], [[1.45, 1.2, 0.45], [NAN_B.x, 1.37, NAN_B.z], 42], (c) => real(c.t), [nanReal],
+  { overlay: (c) => <FactCard t={c.t} at={S(20)} until={T_ALFOUT} source="City St George's, University of London, 2026">Doubling container freight costs raises UK inflation by about 0.2 percentage points over two years.</FactCard> });
+const tAlf = shot('twist-alf', T_ALFOUT, T_NAN3,
+  [[1.7, 1.0, 0.6], [ALF_EDGE.x, 0.8, ALF_EDGE.z], 40], [[1.65, 1.0, 0.45], [ALF_EDGE.x, 0.82, ALF_EDGE.z], 38], (c) => real(c.t), [alfReal], { shake: [[0.05, 0.3]] });
+const tNan3 = shot('twist-nan3', T_NAN3, T_BOX,
+  [[0.4, 1.4, 2.4], [1.6, 0.8, QUAY.edge + 0.4], 46], [[0.45, 1.4, 2.2], [1.6, 0.82, QUAY.edge + 0.4], 44], (c) => real(c.t), [nanReal, alfReal]);
+
+// =========================================== 0:58 the cliffhanger: FROM ALFIE, TO ALFIE ===========================================
+const BOX_AT: V3 = [-1.6, CTR.h * 0.8, 1.6];
+const openAt = (t: number) => prog(t, T_BOX + 0.35, T_BOX + 1.1, 'out');
+const cBox = shot('last-box', T_BOX, T_SHOUT,
+  [[2.8, 1.4, 5.6], [-1.3, 0.8, 1.6], 48], [[2.6, 1.35, 5.2], [-1.2, 0.8, 1.6], 46],
+  (c) => real(c.t, <group position={BOX_AT} rotation={[0, -0.22, 0]}><LastBox open={openAt(c.t)} glint={c.t > T_BOX + 0.8 ? 0.6 + 0.4 * Math.sin(c.t * 20) : 0} /></group>),
+  [], { shake: [[0.4, 0.3]], onScreen: [] });
+const cBooth: Shot = {
+  id: 'booth-shout', t0: T_SHOUT, t1: T_LAST,
+  cam: [[0, cam([0.05, 1.55, 2.3], [0.75, 1.3, -0.2], 42)], [T_LAST - T_SHOUT, cam([0.12, 1.55, 2.1], [0.75, 1.32, -0.2], 42), 'lin']],
+  shake: [[0.05, 0.4]], set: () => <Booth />,
+  cast: [from(producer([[T_SHOUT, { ...prodBase, spine: 18, face: 'scream', shR: [108, 20], elR: 6, handR: 'point', headTurn: -10 }], [T_SHOUT + 0.4, { spine: 22, shR: [116, 20] }], [T_SHOUT + 0.85, { spine: 20 }]]), T_SHOUT)],
+};
+const alfLast: Actor = {
+  who: 'lead', seed: 0.3, pin: (t) => (strobeK(t) ? 1 : 0.2),
+  keys: [
+    [T_LAST, { x: 0.2, y: 0, z: 2.6, ry: -0.5, ...STAND, shL: [70, 10], elL: 120, handL: 'open', shR: [40, 30], elR: 30, face: 'shock', headNod: 10, spine: 4 }],
+    [T_LAST + 0.8, { face: 'scream', headNod: 0, spine: -8, shR: [150, 40], elR: 20, shL: [150, 40], elL: 20 }],
+  ],
+};
+const cAlf = shot('alf-last', T_LAST, E(24),
+  [[0.9, 1.5, 4.3], [0.2, 1.5, 2.6], 40], [[0.8, 1.5, 3.9], [0.2, 1.52, 2.6], 38],
+  (c) => real(c.t, <group position={BOX_AT} rotation={[0, -0.22, 0]}><LastBox open={1} glint={0.6 + 0.4 * Math.sin(c.t * 20)} /></group>), [alfLast],
+  { shake: [[E(24) - T_LAST - 0.45, 0.6]] });
 const BOOST = 2.6;
 const boost = (sh: Shot): Shot => {
   if (sh.cam.length !== 2) return sh;
@@ -268,14 +489,15 @@ const boost = (sh: Shot): Shot => {
   return { ...sh, cam: [[t0, { p: B(c0.p, c1.p), t: B(c0.t, c1.t), fov: c1.fov - (c1.fov - c0.fov) * BOOST }, e0], [t1, c1, e1 ?? 'lin']] };
 };
 
-export const TOTAL = TEND;
+export const TOTAL = E(24) + 0.4;
 export const ep28 = makeEpisode3({
   id: 'ep28',
-  shots: [s1, s2, s3, s4, s5, s6, booth1, booth2, d1, d2, d3, d4].map(boost),
+  shots: [s1, s2, s3, s4, s5, s6, booth1, booth2, d1, d2, d3, d4, whatif, deckWide, deckTag, deckInv, deckPays, shopWide, shopNan, shopAlf, shopMate,
+    harbWall, harbTea, cab, parcelShot, tWide, tNan, tAlf, tNan3, cBox, cBooth, cAlf].map(boost),
   words: words as any,
   total: TOTAL,
-  blackAt: TOTAL,
-  title: { at: 99, until: 100 },
+  blackAt: E(24),
+  title: TITLE,
   hook: { node: <>Christmas <span style={{ color: '#FFD43B' }}>postage</span>?</>, until: 3.0 },
 });
 void lerp;

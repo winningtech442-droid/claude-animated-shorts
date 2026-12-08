@@ -18,7 +18,7 @@ def cue(sig, t, g=1.0, pan=0.0): place(sfx, sig, t, g, pan)
 def mcue(sig, t, g=1.0, pan=0.0): place(mus, sig, t, g, pan)
 env = lambda n, a, d: np.minimum(1, tvec(n) / a) * np.exp(-tvec(n) / d)
 
-FULL = False
+FULL = True
 # ---------- effects kit ----------
 def add(*xs):
     out = np.zeros(max(len(x) for x in xs))
@@ -116,6 +116,9 @@ def jingle(d=0.25):
 # ---------- anchors (same as ep28.tsx) ----------
 T_CUT = E(1); T_SPLASH = T_CUT + 0.95
 T_BOOTH = S(2) - 0.05; T_B2 = S(3) - 0.1; T_SWITCH = E(3) + 0.05; T_MATE6 = S(6) - 0.15
+T_WHATIF = S(7) - 0.3; T_TITLE = S(7) + 0.36; T_DECK = E(7) + 0.3; T_TAG = S(8) - 0.05; T_INV = S(9) - 0.1; T_SHOP = E(10) + 0.4
+T_HARB = E(13) + 0.4; T_CAB = E(15) + 0.1; T_GO = E(15) + 0.45; T_PARCEL = S(17) - 0.25; T_TWIST = E(17) + 1.0
+T_BOX = E(22) + 0.45; T_SHOUT = S(23) - 0.05; T_LAST = S(24) - 0.02; BLACK = E(24)
 JUMPS = [(1.2, 0.5, 0.55), (2.4, 0.6, 0.95), (4.15, 0.85, 1.6), (5.6, 0.5, 0.75)]
 LANDS = [a + d for a, d, h in JUMPS]
 def splash():
@@ -145,6 +148,29 @@ cue(whoosh(0.2), T_BOOTH - 0.1, 0.3); cue(whoosh(0.2), T_B2 - 0.1, 0.3)
 cue(crack(), T_SWITCH, 0.5); cue(whoosh(0.4), T_SWITCH - 0.1, 0.3)
 cue(add(whoosh(0.3), thump(90, 0.3, 0.8)), T_MATE6 - 0.1, 0.25)
 
+
+# ---------- the ladder ----------
+cue(add(whoosh(0.4), thump(70, 0.5, 1.0)), T_TITLE - 0.05, 0.5)                                         # title slam
+cue(whoosh(0.3), T_DECK - 0.1, 0.3)
+for k in np.arange(T_DECK + 0.3, T_SHOP, 1.4): cue(lpf(noise(n_of(0.9)), 400) * env(n_of(0.9), 0.3, 0.3), k, 0.25, 0.5)  # the Captain snoring
+for k in np.arange(S(8), T_INV + 0.4, 0.22): cue(clunk(140 + 20 * (int(k * 9) % 3)), k, 0.25, -0.4)    # the stack wobbles
+cue(add(whoosh(0.2), thump(120, 0.2, 0.4)), T_INV + 0.05, 0.35)                                          # the invoice
+cue(whoosh(0.3), T_SHOP - 0.1, 0.3); cue(clink(2600), T_SHOP + 0.1, 0.15, 0.4)                           # shop bell
+cue(whoosh(0.3), T_HARB - 0.1, 0.3)
+cue(add(clunk(160) * 1.3, thump(60, 0.4, 1.0)), T_GO, 0.8)                                               # GO
+cue(add(sum(np.sin(2 * np.pi * f * tvec(n_of(2.2))) for f in (73, 110)) * env(n_of(2.2), 0.3, 1.2) * 0.5), T_GO + 0.2, 0.5, -0.4)   # the ships' horns
+for k in np.arange(T_GO, T_GO + 2.4, 0.2): cue(blip(1200, 0.05), k, 0.05, 0.5)                          # crane lights strobing
+cue(add(thump(90, 0.4, 1.0), rustle(0.3)), T_PARCEL + 0.35, 0.6)                                          # the parcel lands
+for k in np.arange(S(17) + 0.3, E(17) + 0.4, 0.15): cue(rustle(0.12, 1.3), k, 0.2, -0.2)                 # tearing at it
+# ---------- the twist ----------
+cue(crack(), T_TWIST, 0.5); cue(whoosh(0.4), T_TWIST - 0.1, 0.3)
+cue(add(whoosh(0.2), thump(120, 0.2, 0.4)), S(20), 0.4)                                                   # the fact card
+# ---------- the cliffhanger ----------
+cue(add(scrape(0.8), clunk(80)), T_BOX + 0.35, 0.6)                  # the door creaks
+cue(shimmer(1.2), T_BOX + 0.8, 0.4)
+cue(whoosh(0.3), T_SHOUT - 0.05, 0.25); cue(slap(), T_SHOUT + 0.1, 0.5, 0.5)
+cue(riser(BLACK - T_LAST, 500, 1600) * 0.7, T_LAST, 0.6)
+
 # ---------- ambience ----------
 tt = tvec(N)
 def win(a, b): return (tt >= a) & (tt < b)
@@ -153,8 +179,13 @@ amb += win(0, T_BOOTH) * (lpf(noise(N), 700) * 0.09 * (0.7 + 0.3 * np.sin(2 * np
 for k in np.arange(6.5, T_BOOTH, 1.6):                                                                    # gulls, once in the harbour
     cue(blip(1900 + 200 * (int(k * 3) % 3), 0.18), k, 0.07, -0.5); cue(blip(1500, 0.2), k + 0.25, 0.06, -0.5)
 amb += win(T_BOOTH, T_SWITCH) * (0.03 * np.sin(2 * np.pi * 50 * tt) + lpf(noise(N), 300) * 0.03)
-amb += win(T_SWITCH, N / SR) * (0.03 * np.sin(2 * np.pi * 60 * tt) + lpf(noise(N), 250) * 0.05 + bpf(noise(N), 80, 400) * 0.03)  # a foghorn-ish low drone, lapping water
+amb += (win(T_SWITCH, T_SHOP) | win(T_HARB, T_TWIST)) * (0.03 * np.sin(2 * np.pi * 60 * tt) + lpf(noise(N), 250) * 0.05 + bpf(noise(N), 80, 400) * 0.03)  # a foghorn-ish low drone, lapping water
 for k in (T_SWITCH + 1.2, T_SWITCH + 4.4): cue(add(sum(np.sin(2 * np.pi * f * tvec(n_of(1.6))) for f in (92, 138)) * env(n_of(1.6), 0.2, 0.8) * 0.4), k, 0.18, 0.5)  # distant ship horns
+amb += win(T_SHOP, T_HARB) * (lpf(noise(N), 300) * 0.04 + 0.02 * np.sin(2 * np.pi * 50 * tt))   # shop hum
+amb += win(T_TWIST, BLACK) * (lpf(noise(N), 700) * 0.04)
+for k in np.arange(T_TWIST + 0.5, BLACK, 1.7): cue(blip(1900 + 200 * (int(k * 3) % 3), 0.18), k, 0.06, -0.5)
+amb += win(T_SHOUT, T_LAST) * (0.03 * np.sin(2 * np.pi * 50 * tt))
+amb[n_of(BLACK):] = 0
 place(sfx, amb, 0, 1.0)
 
 # ---------- the score ----------
@@ -178,12 +209,23 @@ stop = np.vstack([np.interp(pos, np.arange(N), bait[c]) for c in range(2)]) * np
 bait[:, k0:] = 0; bait[:, k0:k0 + len(kk)] = stop
 mus += bait
 for j, t2 in enumerate(np.arange(T_BOOTH, T_SWITCH, 60 / 80)): place(mus, thump(52, 0.5, 0.9) * (0.6 + 0.15 * j), t2, 0.45)
-P0, P1 = T_SWITCH - 0.05, N / SR - 0.4
+P0, P1 = T_SWITCH - 0.05, T_TWIST - 0.4
 pt = tvec(n_of(P1 - P0))
 pad = sum(np.sin(2 * np.pi * f * pt) + np.sin(2 * np.pi * f * 1.005 * pt) for f in (110.0, 130.8, 164.8)) * np.minimum(1, pt / 0.8) * np.minimum(1, (P1 - P0 - pt) / 0.3) * 0.12
 mcue(lpf(pad, 1500), P0, 1.0)
 arp = [69, 72, 76, 81, 76, 72]
-for k, t2 in enumerate(np.arange(P0 + 0.5, P1 - 0.2, 0.36)): mcue(pluck(hz(arp[k % 6]), 0.3, 0.35), t2, 0.7, 0.3 * (-1) ** k)
+for k, t2 in enumerate(np.arange(P0 + 0.5, P1 - 0.2, 0.36)): mcue(pluck(hz(arp[k % 6] + (5 if t2 > T_GO else 0)), 0.3, 0.35 + (0.15 if t2 > T_GO else 0)), t2, 0.7, 0.3 * (-1) ** k)
+def piano(f, d=1.6, g=0.5):
+    n = n_of(d); t2 = tvec(n)
+    return g * (np.sin(2 * np.pi * f * t2) + 0.4 * np.sin(4 * np.pi * f * t2) + 0.15 * np.sin(6 * np.pi * f * t2)) * np.exp(-t2 / 0.7) * np.minimum(1, t2 / 0.006)
+prog2 = [[48, 64, 67, 72], [53, 65, 69, 72], [55, 62, 67, 71], [48, 64, 67, 76]]
+for k, t2 in enumerate(np.arange(S(18) - 0.2, T_BOX - 0.3, 0.75)):
+    ch = prog2[(k // 4) % 4]
+    mcue(piano(hz(ch[0] - 12 if k % 4 == 0 else ch[1 + k % 3]), 1.6, 0.55 if k % 4 == 0 else 0.4), t2, 1.0, 0.2 * (-1) ** k)
+for k, t2 in enumerate(np.arange(T_BOX + 0.35, BLACK, 0.25)):
+    mcue(thump(55, 0.3, 0.9) * (0.6 + 0.02 * k), t2, 0.5)
+    if t2 > T_LAST: mcue(pluck(hz(74 + (k % 2)), 0.2, 0.4), t2 + 0.125, 0.5)
+mus[:, n_of(BLACK):] = 0
 
 # ---------- mix ----------
 vo, vsr = sf.read(VO, always_2d=True)
@@ -204,7 +246,7 @@ sfx = to_lufs(sfx, -24.0)
 mix = vo + mus + sfx
 if FULL:
     # dynamics: the twist sits back (-4 dB), the cliffhanger comes forward (+2 dB); pure silence after the cut
-    gdb = np.interp(tvec(N), [0, T_TWIST - 0.2, T_TWIST + 0.3, T_SCREENS, T_SCREENS + 0.4, BLACK, BLACK + 0.001], [0, 0, -4, -4, 2, 2, -120])
+    gdb = np.interp(tvec(N), [0, T_TWIST - 0.2, T_TWIST + 0.3, T_BOX, T_BOX + 0.4, BLACK, BLACK + 0.001], [0, 0, -4, -4, 2, 2, -120])
     mix = mix * 10 ** (gdb / 20)
 mix = to_lufs(mix, -13.2 if FULL else -14.0)   # the limiter takes ~0.8 dB off the full mix
 tmp = tempfile.mktemp(suffix='.wav')

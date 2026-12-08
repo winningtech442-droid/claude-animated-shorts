@@ -2,3 +2,5 @@
 2026-12-08  script APPROVED by user (EP28 Stuck at Sea). Next: voices + 10-20 s test render (cold open), then user approves test before full build.
 test render (cold open, 18 s) sent 8 Dec: awaiting approval; next: full voice (24 lines), remaining sets, full sound, render
 test render v2 (speedboat opener, user's call) sent 8 Dec: awaiting approval
+test render v2 APPROVED 8 Dec; next: full voice (24 lines), remaining sets, full sound, render
+full episode (63.0 s) sent 8 Dec: awaiting final approval

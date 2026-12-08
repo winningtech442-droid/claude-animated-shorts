@@ -73,5 +73,207 @@
   "cfg": 0.4,
   "fx": {},
   "file": "voice/06_mate.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "narrator",
+  "text": "What if Britain had every Christmas container... stuck at *sea*?",
+  "start": 17.978,
+  "end": 21.798,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/07_narrator.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "alfie",
+  "text": "Which box is *mine*?",
+  "start": 22.798,
+  "end": 24.338,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_alfie.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "mate",
+  "text": "Four thousand dollars for *one* box?",
+  "start": 24.638,
+  "end": 27.068,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_mate.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "alfie",
+  "text": "Who pays for *that*?",
+  "start": 27.368,
+  "end": 28.468,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/10_alfie.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "nan",
+  "text": "I've queued since *October*!",
+  "start": 29.668,
+  "end": 31.538,
+  "exaggeration": 0.8,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/11_nan.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "alfie",
+  "text": "Why's everything going *up*?",
+  "start": 31.838,
+  "end": 33.238,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_alfie.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "mate",
+  "text": "Is it the *shipping*?",
+  "start": 33.538,
+  "end": 34.428,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/13_mate.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "alfie",
+  "text": "Most of Britain's stuff comes by *ship*?",
+  "start": 35.428,
+  "end": 37.888,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_alfie.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "mate",
+  "text": "Even the *teabags*?",
+  "start": 38.188,
+  "end": 39.348,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_mate.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "alfie",
+  "text": "They're *moving*!",
+  "start": 40.548,
+  "end": 41.578,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_alfie.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "mate",
+  "text": "Is that my *parcel*?",
+  "start": 41.878,
+  "end": 42.888,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_mate.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "nan",
+  "text": "Ships still sail, *love*.",
+  "start": 44.288,
+  "end": 46.128,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/18_nan.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "nan",
+  "text": "Even if shipping a box cost double...",
+  "start": 46.428,
+  "end": 48.618,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/19_nan.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "nan",
+  "text": "...prices only rise twenty pence in a *hundred* pounds.",
+  "start": 48.718,
+  "end": 52.688,
+  "exaggeration": 0.6,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/20_nan.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "alfie",
+  "text": "That's *it*?",
+  "start": 53.088,
+  "end": 53.968,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/21_alfie.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "nan",
+  "text": "It went *eightfold* once. That one you *felt*.",
+  "start": 54.268,
+  "end": 57.338,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {},
+  "file": "voice/22_nan.wav"
+ },
+ {
+  "i": 23,
+  "speaker": "producer",
+  "text": "That box has the *other* pin inside!",
+  "start": 58.738,
+  "end": 60.458,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true
+  },
+  "file": "voice/23_producer.wav"
+ },
+ {
+  "i": 24,
+  "speaker": "alfie",
+  "text": "It's from *me*? But I never posted a par\u2013",
+  "start": 60.608,
+  "end": 62.574,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {
+   "cut": "parcel@0.4"
+  },
+  "file": "voice/24_alfie.wav"
  }
 ]
