@@ -1,4 +1,4 @@
-# EP27 Lights or Servers: post file (What the World Wants, Part 3: electricity for AI data centres) — DRAFT (awaiting final approval)
+# EP27 Lights or Servers: post file (What the World Wants, Part 3: electricity for AI data centres) — APPROVED 8 Dec 2026
 
 **What this episode tests:** the first spoken follow ask (Alfie, ~0:22, just before our average watch time). Read
 retention at 20-30 s and followers gained per 1,000 views against EP26 (0 followers from 1,216 views). The kinetic

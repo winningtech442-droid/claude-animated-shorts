@@ -4,3 +4,4 @@
 2026-12-07 test render SKIPPED at the user's request ("make the full render"); full render goes straight to final approval
 2026-12-07  full render built (no test render); stills framing pass x3; sent for final approval
 2026-12-07  user review of full cut: opener not engaging (just bouncing). Rebuilt 0:00-0:07: night, the house lights pop on group by group as Alfie clicks a remote, then chase/alternate/all-flash; real street (twist, cliffhanger) moved to the same evening
+2026-12-08  FINAL APPROVED by user (v2 with night light-show opener). Ready for the user to post.
