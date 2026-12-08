@@ -114,29 +114,33 @@ def jingle(d=0.25):
     return add(sleigh(d), sleigh(d)[::-1] * 0.3)
 
 # ---------- anchors (same as ep28.tsx) ----------
-T_CUT = E(1); T_SNEEZE = T_CUT - 0.55; T_DOORS = T_CUT + 0.03; T_FLUNG = T_CUT + 0.3; T_SPLASH = T_CUT + 0.95
+T_CUT = E(1); T_SPLASH = T_CUT + 0.95
 T_BOOTH = S(2) - 0.05; T_B2 = S(3) - 0.1; T_SWITCH = E(3) + 0.05; T_MATE6 = S(6) - 0.15
-def creak(d=0.7):
-    n = n_of(d); t = tvec(n); f = np.interp(t, [0, d], [210, 330]) * (1 + 0.04 * np.sin(2 * np.pi * 9 * t))
-    return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.25 * lpf(noise(n), 1200) * 0.5 + 0.12 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d)
+JUMPS = [(1.2, 0.5, 0.55), (2.4, 0.6, 0.95), (4.15, 0.85, 1.6), (5.6, 0.5, 0.75)]
+LANDS = [a + d for a, d, h in JUMPS]
 def splash():
     n = n_of(1.1); t = tvec(n)
     return add(lpf(noise(n), 900) * np.exp(-t / 0.35) * 1.0, hpf(noise(n), 2500) * np.exp(-t / 0.12) * 0.6, thump(60, 0.5, 1.0))
-def boing(d=0.5):
-    n = n_of(d); t = tvec(n); f = 300 + 200 * np.sin(2 * np.pi * 14 * t) * np.exp(-t / 0.2)
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.2) * 0.5
-def achoo():
-    n = n_of(0.45); t = tvec(n); f = np.interp(t, [0, 0.12, 0.3], [500, 900, 280])
-    return add(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-((t - 0.15) / 0.12) ** 2) * 0.5, bpf(noise(n), 1500, 6000) * np.exp(-((t - 0.15) / 0.06) ** 2) * 0.6)
-
-# ---------- cues ----------
-for k in np.arange(0.8, T_CUT - 0.3, 1.9): cue(creak(0.9), k, 0.22, 0.2)                                  # the crane groans
-cue(achoo(), T_SNEEZE, 0.6, 0.3); cue(clink(2200) * 0.5, T_SNEEZE - 0.05, 0.3, 0.3)                      # sneeze on the remote
-cue(add(whoosh(0.45), thump(80, 0.5, 1.0)), T_CUT - 0.02, 0.7); cue(zap(0.5) * 0.3, T_CUT, 0.3)            # the whip
-cue(add(clunk(110) * 1.2, crack() * 0.4), T_DOORS, 0.8, 0.2)                                              # doors burst
-for i in range(14): cue(add(clunk(240 + 25 * (i % 5)) * 0.8, rustle(0.15) * 0.5), T_DOORS + 0.15 + 0.06 * i, 0.35, -0.5 + 0.1 * i)  # the avalanche
-cue(boing(0.5), T_CUT + 0.9 - 0.45, 0.3); cue(fall_whistle(0.65), T_FLUNG, 0.4, -0.2)
-cue(splash(), T_SPLASH, 0.9, -0.2)
+def slam(h):
+    n = n_of(0.6); t = tvec(n)
+    return add(thump(50, 0.5, 1.2) * h, lpf(noise(n), 1200) * np.exp(-t / 0.15) * 0.8 * h, hpf(noise(n), 3000) * np.exp(-t / 0.3) * 0.5)
+# the outboard: a saw buzz that whines up when the prop leaves the water, cut dead at the buoy
+tt0 = tvec(n_of(T_CUT + 0.15))
+air = np.zeros(len(tt0))
+for a, d, h in JUMPS:
+    u = (tt0 - a) / d; air += np.where((u > 0) & (u < 1), h * 4 * u * (1 - u), 0)
+f = 78 + 38 * np.minimum(air, 1.2) + 4 * np.sin(2 * np.pi * 6 * tt0)
+ph = np.cumsum(f) / SR
+eng = (2 * (ph % 1) - 1) * 0.5 + 0.35 * np.sin(2 * np.pi * 2 * ph)
+eng = lpf(eng, 1400) * np.minimum(1, tt0 / 0.05) * np.where(tt0 > T_CUT, np.exp(-(tt0 - T_CUT) / 0.04), 1)
+cue(eng, 0, 0.55)
+for (a, d, h), L in zip(JUMPS, LANDS):
+    cue(whoosh(d), a, 0.25 * h, 0.3); cue(slam(h), L, 0.9, -0.1)
+for k in np.arange(0.3, T_CUT, 0.45): cue(hpf(noise(n_of(0.3)), 2500) * env(n_of(0.3), 0.02, 0.1), k, 0.12, 0.4 * (-1) ** int(k * 3))   # bow spray hiss
+for L in LANDS[1:]: cue(add(rustle(0.25), clunk(260) * 0.6), L + 0.1, 0.3, -0.4)                         # a present tumbles off
+cue(add(clunk(90) * 1.4, thump(45, 0.7, 1.3), crack() * 0.4), T_CUT, 1.0)                                # the buoy: dead stop
+cue(fall_whistle(0.9), T_CUT + 0.05, 0.45, -0.2)
+cue(splash(), T_SPLASH, 1.0, -0.2)
 cue(whoosh(0.2), T_BOOTH - 0.1, 0.3); cue(whoosh(0.2), T_B2 - 0.1, 0.3)
 cue(crack(), T_SWITCH, 0.5); cue(whoosh(0.4), T_SWITCH - 0.1, 0.3)
 cue(add(whoosh(0.3), thump(90, 0.3, 0.8)), T_MATE6 - 0.1, 0.25)
@@ -145,8 +149,8 @@ cue(add(whoosh(0.3), thump(90, 0.3, 0.8)), T_MATE6 - 0.1, 0.25)
 tt = tvec(N)
 def win(a, b): return (tt >= a) & (tt < b)
 amb = np.zeros(N)
-amb += win(0, T_BOOTH) * (lpf(noise(N), 900) * 0.05 * (0.8 + 0.2 * np.sin(2 * np.pi * 0.3 * tt)))        # harbour lap and wind
-for k in np.arange(0.5, T_BOOTH, 1.6):                                                                    # gulls
+amb += win(0, T_BOOTH) * (lpf(noise(N), 700) * 0.09 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.4 * tt)) + bpf(noise(N), 500, 2500) * 0.04)   # rough sea and wind
+for k in np.arange(6.5, T_BOOTH, 1.6):                                                                    # gulls, once in the harbour
     cue(blip(1900 + 200 * (int(k * 3) % 3), 0.18), k, 0.07, -0.5); cue(blip(1500, 0.2), k + 0.25, 0.06, -0.5)
 amb += win(T_BOOTH, T_SWITCH) * (0.03 * np.sin(2 * np.pi * 50 * tt) + lpf(noise(N), 300) * 0.03)
 amb += win(T_SWITCH, N / SR) * (0.03 * np.sin(2 * np.pi * 60 * tt) + lpf(noise(N), 250) * 0.05 + bpf(noise(N), 80, 400) * 0.03)  # a foghorn-ish low drone, lapping water

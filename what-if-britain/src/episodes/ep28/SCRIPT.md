@@ -47,19 +47,20 @@ tags.
 ## Script
 Format: `SPEAKER (tone, exaggeration): line`. `SEE:` is what the viewer watches. `*word*` turns red in the captions.
 
-### 0:00 BAIT · Scene 1: a sunny container quay
-SEE: Alfie, big in frame, riding the top of a bright red container that swings from a crane, a giant POSTAGE label in
-his fist, bouncing and whooping. Mate below on the quay holding the crane's remote in one hand and a mince pie in the
-other. Cranes and stacked boxes behind, blue sky.
+### 0:00 BAIT · Scene 1: open sea, then the harbour (REVISED 8 Dec, user's call: the crane opener was un-captivating)
+SEE: Alfie, big in frame, at the wheel of a speedboat stacked with presents, flat out through big rolling waves in
+bright sunshine. Physical struggle: the boat leaps four rollers and slams down; he crouches, staggers, is lifted clean
+off his feet on the biggest one, loses one hand off the wheel; spray in his face; three presents fly off the back.
+The harbour, its crane and container stacks come up ahead.
 HOOK LINE ON SCREEN (0-3 s): Christmas postage?
 NARRATOR (bright, fast, 0.5): If you shipped every Christmas present from the other side of the world, you might
 think the postage costs a fortune, but you might be surprised to know that-
 
 ### 0:07 REDIRECTION
-SEE: Mate sneezes onto the remote; the crane whips round, the container flips, its doors burst and a thousand wrapped
-presents avalanche over Mate. Alfie is flung off, still clutching the label, and drops into the harbour. Narrator cut
-off mid-word. 0.6 s of stillness: one gift bow floats on the water.
-SFX: a metal clang, a cardboard avalanche, a big splash.
+SEE: On the cut-off word the boat hits a red buoy and stops dead; Alfie carries on over the windscreen, tumbling,
+with the last presents, and drops into the harbour in front of the quay. Narrator cut off mid-word. (Mate first
+appears at the drop.)
+SFX: the outboard roaring and whining on each jump, wave slams, spray hiss, a dead-stop crunch, a falling whistle, a big splash.
 
 ### 0:08 REVEAL · The Booth (3 s)
 PRODUCER (off-mic, panicking, 0.9): B*****, he's gone in the *harbour*!

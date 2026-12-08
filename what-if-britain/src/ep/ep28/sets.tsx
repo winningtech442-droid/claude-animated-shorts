@@ -1,7 +1,8 @@
 // EP28 Stuck at Sea (What the World Wants, Part 4: Christmas shipping). Sets, test build: the container quay by day (the bait),
 // the same quay at teatime in the what-if grade (ships anchored to the horizon, a PRESENTS hatch and its queue, a lamppost sign).
 // Metres, floor y = 0, the quay edge at z = QUAY.edge, water at y = QUAY.water, the camera mostly looks down -z. No brands.
-import React from 'react';
+import React, { useMemo } from 'react';
+import * as THREE from 'three';
 import { textTexture } from '../../kit/text';
 import { Bg } from '../../worlds/kit';
 import { M, Bx, canvasTex, mixC } from '../ep21/sets';
@@ -127,8 +128,8 @@ const Ship: React.FC<{ x: number; z: number; k: number; lit: number }> = ({ x, z
 );
 
 export const Quay: React.FC<{
-  t?: number; dusk?: number; sw?: number; ships?: number; hatch?: boolean; stacks?: number; children?: React.ReactNode;
-}> = ({ t = 0, dusk = 0, sw = 0, ships = 0, hatch = false, stacks = 1, children }) => {
+  t?: number; dusk?: number; sw?: number; ships?: number; hatch?: boolean; stacks?: number; waves?: boolean; children?: React.ReactNode;
+}> = ({ t = 0, dusk = 0, sw = 0, ships = 0, hatch = false, stacks = 1, waves = false, children }) => {
   const sky = mixC(mixC('#7FC6FF', '#E8A27A', dusk), '#4E4890', sw);
   const water = mixC(mixC('#2C86C4', '#2A3A66', dusk), '#2B2B6A', sw);
   const dim = 1 + 0.15 * dusk;
@@ -144,7 +145,8 @@ export const Quay: React.FC<{
       <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 4]}><planeGeometry args={[40, 12.4]} /><M c="#ffffff" map={cn} r={0.9} /></mesh>
       <Bx p={[0, QUAY.water / 2, QUAY.edge]} s={[40, -QUAY.water, 0.4]} c="#7C7A74" r={0.9} />
       <Bx p={[0, 0.03, QUAY.edge + 0.25]} s={[40, 0.02, 0.14]} c="#F2C230" />
-      <mesh rotation={[-PI / 2, 0, 0]} position={[0, QUAY.water, -90]}><planeGeometry args={[400, 200]} /><M c={water} r={0.25} m={0.3} /></mesh>
+      <mesh rotation={[-PI / 2, 0, 0]} position={[0, QUAY.water - (waves ? 0.6 : 0), -90]}><planeGeometry args={[400, 200]} /><M c={water} r={0.25} m={0.3} /></mesh>
+      {waves ? <Waves t={t} /> : null}
       {/* bollards along the edge */}
       {[-3.4, -1.6, 2.4].map((bx, i) => <mesh key={i} position={[bx, 0.22, QUAY.edge + 0.55]}><cylinderGeometry args={[0.16, 0.2, 0.44, 14]} /><M c="#2A2D33" r={0.6} /></mesh>)}
       {/* the crane: a tower on the right, a boom across the top, a trolley, the rope drawn by the child */}
@@ -189,3 +191,86 @@ export const Quay: React.FC<{
     </group>
   );
 };
+
+
+// ================= the open sea (the bait): rolling waves, a speedboat, a buoy =================
+/** Wave height (m, above QUAY.water) at a point: big rollers offshore, calmer inside the harbour. Rolls towards +z. */
+export const waveAmp = (z: number) => 0.22 + 1.25 * clamp01((-z - 13) / 14);
+export const waveH = (x: number, z: number, t: number) =>
+  waveAmp(z) * (0.6 * Math.sin(0.5 * z - 2.4 * t + 0.3 * Math.sin(0.2 * x)) + 0.28 * Math.sin(0.95 * z + 0.4 * x - 3.3 * t) + 0.14 * Math.sin(1.8 * z - 0.9 * x - 4.6 * t));
+
+const C_DEEP = new THREE.Color('#145E96'), C_MID = new THREE.Color('#2A93CF'), C_FOAM = new THREE.Color('#F2FAFF');
+export const Waves: React.FC<{ t: number }> = ({ t }) => {
+  const { geo, base } = useMemo(() => {
+    const g = new THREE.PlaneGeometry(80, 88, 150, 170);
+    g.rotateX(-PI / 2); g.translate(0, 0, -46.2);
+    const n = g.attributes.position.count;
+    g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+    return { geo: g, base: Float32Array.from(g.attributes.position.array as Float32Array) };
+  }, []);
+  const pos = geo.attributes.position.array as Float32Array, col = geo.attributes.color.array as Float32Array;
+  const c = new THREE.Color();
+  for (let i = 0; i < pos.length; i += 3) {
+    const x = base[i], z = base[i + 2], h = waveH(x, z, t), a = waveAmp(z);
+    pos[i + 1] = h;
+    const k = h / a;                                        // -1..1
+    if (k > 0.55) c.copy(C_MID).lerp(C_FOAM, clamp01((k - 0.55) / 0.3));
+    else c.copy(C_DEEP).lerp(C_MID, clamp01((k + 0.8) / 1.35));
+    col[i] = c.r; col[i + 1] = c.g; col[i + 2] = c.b;
+  }
+  geo.attributes.position.needsUpdate = true; geo.attributes.color.needsUpdate = true;
+  geo.computeVertexNormals();
+  return <mesh geometry={geo} position={[0, QUAY.water, 0]}><meshStandardMaterial vertexColors flatShading roughness={0.3} metalness={0.1} /></mesh>;
+};
+
+/** The speedboat, bow towards +z, deck at y = BOAT.deck. Presents strapped at the stern (`keep` = how many are still aboard). */
+export const BOAT = { deck: 0.35, len: 4.4, wheel: [0, 1.12, 0.32] as V3, stand: [0, 0.35, -0.32] as V3, stern: [0, 0.35, -1.45] as V3 };
+export const Speedboat: React.FC<{ keep?: number; t?: number; throttle?: number }> = ({ keep = 6, t = 0, throttle = 1 }) => (
+  <group>
+    <Bx p={[0, 0.1, -0.4]} s={[1.7, 0.5, 3.2]} c="#F4F1EA" r={0.4} />
+    <Bx p={[0, -0.12, -0.4]} s={[1.6, 0.1, 3.2]} c="#C8102E" r={0.5} />
+    <Bx p={[0, 0.28, -0.4]} s={[1.72, 0.08, 3.22]} c="#1F3A5F" r={0.5} />
+    <group position={[0, 0.1, 1.15]} rotation={[0, PI / 4, 0]} scale={[1, 1, 1]}><Bx p={[0, 0, 0]} s={[1.2, 0.5, 1.2]} c="#F4F1EA" r={0.4} /></group>
+    <group position={[0, 0.28, 1.15]} rotation={[0, PI / 4, 0]}><Bx p={[0, 0, 0]} s={[1.22, 0.08, 1.22]} c="#1F3A5F" r={0.5} /></group>
+    {/* deck, console, windscreen, wheel */}
+    <Bx p={[0, BOAT.deck + 0.01, -0.4]} s={[1.5, 0.02, 3.0]} c="#C9B48A" r={0.9} />
+    <Bx p={[0, 0.7, 0.55]} s={[1.1, 0.7, 0.4]} c="#F4F1EA" r={0.5} />
+    <mesh position={[0, 1.22, 0.72]} rotation={[-0.5, 0, 0]}><planeGeometry args={[1.1, 0.5]} /><meshStandardMaterial color="#BFE6FF" transparent opacity={0.45} roughness={0.1} side={THREE.DoubleSide} /></mesh>
+    <mesh position={BOAT.wheel} rotation={[-0.75, 0, t * 0 + Math.sin(t * 7) * 0.6]}><torusGeometry args={[0.17, 0.025, 8, 20]} /><meshStandardMaterial color="#1A1A1E" /></mesh>
+    <Bx p={[0, 1.05, 0.45]} s={[0.05, 0.05, 0.2]} c="#1A1A1E" />
+    {/* the outboard */}
+    <Bx p={[0, 0.55, -2.1]} s={[0.4, 0.6, 0.35]} c="#2A2D33" r={0.5} />
+    <Bx p={[0, 0.05, -2.15]} s={[0.12, 0.6, 0.12]} c="#2A2D33" />
+    <mesh position={[0, -0.2, -2.25]} rotation={[0, 0, t * 40 * throttle]}><boxGeometry args={[0.35, 0.05, 0.02]} /><meshStandardMaterial color="#9A9A9A" /></mesh>
+    {/* presents strapped at the stern */}
+    {Array.from({ length: keep }).map((_, i) => (
+      <group key={i} position={[(i % 2 ? 0.28 : -0.28), BOAT.deck + 0.14 + Math.floor(i / 2) * 0.27, -1.45 + 0.05 * Math.sin(t * 9 + i)]} rotation={[0, 0.2 * (i % 3), 0.06 * Math.sin(t * 11 + i)]}><Present i={i} s={0.3} /></group>
+    ))}
+    <Bx p={[0, BOAT.deck + 0.42, -1.45]} s={[0.9, 0.02, 0.03]} c="#E0A92C" />
+  </group>
+);
+
+export const Buoy: React.FC<{ hit?: number }> = ({ hit = 0 }) => (
+  <group rotation={[0.6 * hit, 0, 0.3 * hit]}>
+    <mesh position={[0, 0.25, 0]}><sphereGeometry args={[0.45, 16, 12]} /><M c="#E8344A" r={0.5} /></mesh>
+    <mesh position={[0, 0.85, 0]}><coneGeometry args={[0.25, 0.7, 12]} /><M c="#E8344A" r={0.5} /></mesh>
+    <mesh position={[0, 0.5, 0]}><cylinderGeometry args={[0.47, 0.47, 0.12, 16]} /><M c="#F4F1EA" r={0.5} /></mesh>
+  </group>
+);
+
+/** White spray: bursts of droplets thrown up at given world points and times, falling under gravity. */
+export const Spray: React.FC<{ t: number; bursts: { t: number; p: V3; n?: number; v?: number; dir?: V3 }[] }> = ({ t, bursts }) => (
+  <group>
+    {bursts.map((b, j) => {
+      const u = t - b.t;
+      if (u < 0 || u > 0.9) return null;
+      const n = b.n ?? 14, v = b.v ?? 4, d = b.dir ?? [0, 0, 0];
+      return Array.from({ length: n }).map((_, i) => {
+        const r = (k: number) => { const x = Math.sin((i + 1) * 12.9898 + (j + 1) * 7.1 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
+        const a = r(1) * 2 * PI, up = v * (0.6 + 0.6 * r(2)), out = v * 0.45 * (0.4 + r(3));
+        const p: V3 = [b.p[0] + (Math.cos(a) * out + d[0]) * u, b.p[1] + up * u - 4.9 * u * u, b.p[2] + (Math.sin(a) * out + d[2]) * u];
+        return <mesh key={`${j}-${i}`} position={p}><sphereGeometry args={[0.03 + 0.05 * r(4) * (1 - u), 6, 5]} /><meshBasicMaterial color="#FFFFFF" transparent opacity={0.95 * (1 - u)} /></mesh>;
+      });
+    })}
+  </group>
+);
