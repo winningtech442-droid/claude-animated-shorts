@@ -1,0 +1,34 @@
+# EP28 Stuck at Sea: voices (tools/cast_voice.py). speaker|exaggeration|cfg|pause|text|fx
+# BAIT: the polished explainer, quick and bright; it keeps going up so the cut lands mid-thought.
+narrator|0.5|0.5|1.3|If you shipped every Christmas present from the other side of the world, you might think the postage costs a *fortune*, but you might be surprised to know that it really|cut=that@0.55,tempo=1.08
+# REVEAL: the Booth, one exchange.
+producer|0.9|0.3|0.0|Bugger, he's gone in the *harbour*!|talkback,bleep=bugger,tempo=1.12
+narrator|0.7|0.3|1.0|Can he... *swim*?
+# DROP: the same quay at dusk, the what-if grade.
+mate|0.8|0.4|0.3|Where've all the *presents* gone?|tempo=1.05
+alfie|0.7|0.4|0.3|Why's every ship... *parked*?
+mate|0.8|0.4|0.5|*All* of them.
+# WHAT IF BRITAIN
+narrator|0.6|0.5|1.0|What if Britain had every Christmas container... stuck at *sea*?
+# LADDER beat 1: the ship's deck
+alfie|0.8|0.4|0.3|Which box is *mine*?
+mate|0.8|0.4|0.3|Four thousand dollars for *one* box?
+alfie|0.7|0.4|1.2|Who pays for *that*?
+# LADDER beat 2: the bare toy shop
+nan|0.8|0.5|0.3|I've queued since *October*!
+alfie|0.7|0.4|0.3|Why's everything going *up*?
+mate|0.8|0.4|1.0|Is it the *shipping*?
+# LADDER beat 3: the crane cab and the harbour wall
+alfie|0.8|0.4|0.3|Most of Britain's stuff comes by *ship*?
+mate|0.8|0.4|1.2|Even the *teabags*?
+alfie|0.9|0.4|0.3|They're *moving*!
+mate|0.9|0.4|1.4|Is that my *parcel*?
+# TWIST
+nan|0.6|0.5|0.3|Ships still sail, *love*.
+nan|0.6|0.5|0.1|Even if shipping a box cost double...
+nan|0.6|0.5|0.4|...prices only rise twenty pence in a *hundred* pounds.
+alfie|0.8|0.4|0.3|That's *it*?
+nan|0.5|0.5|1.4|It went *eightfold* once. That one you *felt*.
+# CLIFFHANGER
+producer|1.1|0.3|0.15|That box has the *other* pin inside!|talkback
+alfie|1.2|0.3|0.0|It's from *me*? But I never posted a parcel to myself|cut=parcel@0.4

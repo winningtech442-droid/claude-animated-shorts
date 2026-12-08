@@ -1,6 +1,6 @@
 # EP28: Stuck at Sea (What the World Wants, Part 4: shipping and freight)
 
-Status: script DRAFT, sent for approval 8 Dec 2026 (nothing voiced yet)
+Status: script APPROVED 8 Dec 2026 · test render pending
 
 What the World Wants, lane 1 (SERIES-WORLD-WANTS.md). Target post: Wed 9 or Thu 10 Dec. History and explainer, never
 advice: no shipping line, port operator, retailer or brand is named or shown; containers are plain colours with invented

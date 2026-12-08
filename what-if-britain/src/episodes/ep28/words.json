@@ -1,0 +1,352 @@
+[
+{
+"text": "If",
+"start": 0.0,
+"end": 0.15,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 0.15,
+"end": 0.28,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "shipped",
+"start": 0.28,
+"end": 0.62,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "every",
+"start": 0.62,
+"end": 0.91,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "Christmas",
+"start": 0.91,
+"end": 1.33,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "present",
+"start": 1.33,
+"end": 1.7,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "from",
+"start": 1.7,
+"end": 1.85,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "the",
+"start": 1.85,
+"end": 1.96,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "other",
+"start": 1.96,
+"end": 2.12,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "side",
+"start": 2.12,
+"end": 2.42,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "of",
+"start": 2.42,
+"end": 2.52,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "the",
+"start": 2.52,
+"end": 2.58,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "world,",
+"start": 2.58,
+"end": 3.02,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 3.27,
+"end": 3.37,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "might",
+"start": 3.37,
+"end": 3.62,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "think",
+"start": 3.62,
+"end": 3.88,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "the",
+"start": 3.88,
+"end": 3.98,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "postage",
+"start": 3.98,
+"end": 4.6,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "costs",
+"start": 4.6,
+"end": 5.02,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "a",
+"start": 5.02,
+"end": 5.06,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "*fortune*,",
+"start": 5.06,
+"end": 5.71,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "but",
+"start": 6.02,
+"end": 6.19,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "you",
+"start": 6.19,
+"end": 6.3,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "might",
+"start": 6.3,
+"end": 6.52,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "be",
+"start": 6.52,
+"end": 6.65,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "surprised",
+"start": 6.65,
+"end": 7.15,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "to",
+"start": 7.15,
+"end": 7.22,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "know",
+"start": 7.22,
+"end": 7.53,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "that\u2013",
+"start": 7.53,
+"end": 7.629,
+"speaker": "narrator",
+"line": 1
+},
+{
+"text": "B*****,",
+"start": 8.929,
+"end": 9.299,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "he's",
+"start": 9.489,
+"end": 9.659,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "gone",
+"start": 9.659,
+"end": 9.889,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "in",
+"start": 9.889,
+"end": 9.999,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "the",
+"start": 9.999,
+"end": 10.079,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "*harbour*!",
+"start": 10.079,
+"end": 10.759,
+"speaker": "producer",
+"line": 2
+},
+{
+"text": "Can",
+"start": 10.769,
+"end": 11.009,
+"speaker": "narrator",
+"line": 3
+},
+{
+"text": "he...",
+"start": 11.009,
+"end": 11.259,
+"speaker": "narrator",
+"line": 3
+},
+{
+"text": "*swim*?",
+"start": 11.679,
+"end": 12.249,
+"speaker": "narrator",
+"line": 3
+},
+{
+"text": "Where've",
+"start": 13.259,
+"end": 13.479,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "all",
+"start": 13.479,
+"end": 13.559,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "the",
+"start": 13.559,
+"end": 13.639,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "*presents*",
+"start": 13.639,
+"end": 14.129,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "gone?",
+"start": 14.129,
+"end": 14.489,
+"speaker": "mate",
+"line": 4
+},
+{
+"text": "Why's",
+"start": 14.798,
+"end": 15.168,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "every",
+"start": 15.168,
+"end": 15.388,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "ship...",
+"start": 15.388,
+"end": 15.748,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "*parked*?",
+"start": 15.748,
+"end": 16.328,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "*All*",
+"start": 16.878,
+"end": 17.088,
+"speaker": "mate",
+"line": 6
+},
+{
+"text": "of",
+"start": 17.088,
+"end": 17.238,
+"speaker": "mate",
+"line": 6
+},
+{
+"text": "them.",
+"start": 17.238,
+"end": 17.468,
+"speaker": "mate",
+"line": 6
+}
+]

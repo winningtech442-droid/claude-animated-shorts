@@ -1,0 +1,77 @@
+[
+ {
+  "i": 1,
+  "speaker": "narrator",
+  "text": "If you shipped every Christmas present from the other side of the world, you might think the postage costs a *fortune*, but you might be surprised to know that\u2013",
+  "start": 0.0,
+  "end": 7.629,
+  "exaggeration": 0.5,
+  "cfg": 0.5,
+  "fx": {
+   "cut": "that@0.55",
+   "tempo": "1.08"
+  },
+  "file": "voice/01_narrator.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "producer",
+  "text": "B*****, he's gone in the *harbour*!",
+  "start": 8.929,
+  "end": 10.769,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {
+   "talkback": true,
+   "bleep": "bugger",
+   "tempo": "1.12"
+  },
+  "file": "voice/02_producer.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "narrator",
+  "text": "Can he... *swim*?",
+  "start": 10.769,
+  "end": 12.259,
+  "exaggeration": 0.7,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/03_narrator.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "mate",
+  "text": "Where've all the *presents* gone?",
+  "start": 13.259,
+  "end": 14.498,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.05"
+  },
+  "file": "voice/04_mate.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "alfie",
+  "text": "Why's every ship... *parked*?",
+  "start": 14.798,
+  "end": 16.578,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_alfie.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "mate",
+  "text": "*All* of them.",
+  "start": 16.878,
+  "end": 17.478,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_mate.wav"
+ }
+]

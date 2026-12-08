@@ -10,6 +10,7 @@ import { ep24 } from './ep/ep24/ep24';
 import { ep25 } from './ep/ep25/ep25';
 import { ep26 } from './ep/ep26/ep26';
 import { ep27 } from './ep/ep27/ep27';
+import { ep28 } from './ep/ep28/ep28';
 import { waitFonts } from './kit/fonts';
 import { ActingTest } from './tests/ActingTest';
 import { PoseLab } from './tests/PoseLab';
@@ -27,6 +28,7 @@ export const Root: React.FC = () => {
       <Composition id="CastSheet" component={CastSheet} durationInFrames={16} fps={30} width={1080} height={1920} />
       <Composition id="PoseLab" component={PoseLab} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="ActingTest" component={ActingTest} durationInFrames={Math.round(ACT_LEN * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="ep28" component={ep28.Comp} durationInFrames={ep28.frames} fps={30} width={1080} height={1920} />
       <Composition id="ep27" component={ep27.Comp} durationInFrames={ep27.frames} fps={30} width={1080} height={1920} />
       <Composition id="ep26" component={ep26.Comp} durationInFrames={ep26.frames} fps={30} width={1080} height={1920} />
       <Composition id="ep25" component={ep25.Comp} durationInFrames={ep25.frames} fps={30} width={1080} height={1920} />
