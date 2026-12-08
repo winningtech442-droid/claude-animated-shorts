@@ -83,3 +83,18 @@ Read the 3 s hold for the bounce; read the 20-30 s retention and followers for t
 more than ~3 points over EP26's shape, the ask costs watch time.
 
 - EP27 late change (7 Dec): opener rebuilt as a night light show (lights pop on every ~0.5 s, then flash patterns escalate) after the user found the bouncing-on-a-ladder opener dull. Second confound with the follow ask: judge the opener on 1 s / 3 s hold, the ask on 20-30 s retention and follows.
+
+### Pulled 8 Dec 2026 (Windsor; EP27 under a day old, 606 views, posted Mon 7 Dec 20:08)
+| Episode | Views | 1 s | 3 s | 10 s | 20 s | 30 s | 60 s | Avg watch | Full watch | Followers | Shares |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EP25 Christmas Money Traps 1 | 632 | 80 % | 57 % | 34 % | 18 % | 10 % | 3 % | 12.2 s | 4.4 % | 0 | 1 |
+| EP26 Golden Britain | 1,220 | 84 % | 67 % | 48 % | 37 % | 29 % | 12 % | 24.8 s | 21.2 % | 0 | 3 |
+| EP27 Lights or Servers | 606 | 81 % | 57 % | 39 % | 24 % | 11 % | 4 % | 17.0 s | 8.2 % | 0 | 0 |
+
+Verdict (8 Dec): (1) The night, wide, Alfie-tiny opener did not lift the 3 s hold: 57 % vs EP26's 67 % (frame 1 broke the
+"bright daylight, big Alfie" rule). Different topic, small sample: a hint, not proof, but 10 points is more than noise.
+(2) The follow ask (spoken 21.5-23.7 s) lines up with a cliff: 22 s to 26 s EP27 lost 22 % to 12 % (45 % of the
+remaining viewers); EP25 lost 17 % to 14 %, EP26 35 % to 32 %. After 26 s the curve is flat. 0 followers from 606 views.
+Verdict: drop the spoken ask. (3) What-if line at 0:16-20 cost 3 points: the early drop is fine. (4) Across the six WIB
+posts of 30 Nov-7 Dec: 5,335 views, 3 followers, 7 shares. Conversion is the real problem, not the hook.
+EP28 changes (vs EP27): no spoken follow ask; frame 1 back to bright daylight with a big Alfie.
