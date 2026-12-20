@@ -124,3 +124,31 @@ if __name__ == "__main__":
     scan(0.3).save(os.path.join(od, "q_scan0.png")); scan(1).save(os.path.join(od, "q_scan1.png")); paid(0.2).save(os.path.join(od, "q_paid0.png"))
     paid(1).save(os.path.join(od, "q_paid1.png")); paid(1, 1).save(os.path.join(od, "q_crack.png")); plate("real").save(os.path.join(od, "q_real.png"))
     plate("sticker").save(os.path.join(od, "q_sticker.png")); ticket().save(os.path.join(od, "q_ticket.png"))
+
+
+def price_tag(s="$12", w=560, h=300):
+    """a yellow swing tag, like a shop price tag (RGBA, the hole is see-through)"""
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(0, h // 2), (90, 0), (w, 0), (w, h), (90, h)], fill=(255, 205, 60, 255), outline=(30, 25, 20, 255))
+    d.line([(0, h // 2), (90, 0), (w - 2, 0), (w - 2, h - 2), (90, h - 2), (0, h // 2)], fill=(30, 25, 20, 255), width=10)
+    d.ellipse((50, h // 2 - 22, 94, h // 2 + 22), fill=(0, 0, 0, 0), outline=(30, 25, 20, 255), width=6)
+    text(d, (w // 2 + 50, h // 2 + 8), s, 190, (30, 25, 20), True, "mm")
+    return im
+
+
+def stolen(p=1.0):
+    """the scammer's phone: card details coming in, one per victim. p 0..1: the newest row slides in at the top."""
+    im = Image.new("RGB", (W, H), (16, 18, 24)); d = ImageDraw.Draw(im); _status(d)
+    text(d, (72, 300), "Cards received", 72, (255, 255, 255), True, "la"); text(d, (72, 390), "Zone 4172 · today", 42, (140, 145, 160), False, "la")
+    rows = [("•••• 4821", "$12.00", "just now"), ("•••• 1180", "$12.00", "4 min"), ("•••• 6623", "$12.00", "11 min"), ("•••• 0397", "$12.00", "18 min"),
+            ("•••• 7754", "$12.00", "26 min"), ("•••• 2209", "$12.00", "31 min")]
+    k = ease(clamp(p / 0.5)); y0 = 500 - int(220 * (1 - k))
+    for i, (c, a, when) in enumerate(rows):
+        y = y0 + i * 220
+        if i == 0 and k < 1: pass
+        col = (36, 120, 70) if i == 0 else (34, 38, 48)
+        rr(d, (60, y, 1020, y + 190), 34, fill=col)
+        rr(d, (100, y + 45, 230, y + 145), 16, fill=(220, 220, 230)); d.rectangle((100, y + 70, 230, y + 88), fill=(60, 60, 70))
+        text(d, (270, y + 60), c, 54, (255, 255, 255), True, "la"); text(d, (270, y + 125), when, 38, (190, 200, 210), False, "la")
+        text(d, (980, y + 95), a, 58, (255, 255, 255), True, "rm")
+    return im

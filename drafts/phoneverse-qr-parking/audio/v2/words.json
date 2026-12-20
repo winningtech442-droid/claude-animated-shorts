@@ -1,0 +1,1066 @@
+[
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "You",
+  "start": 0.35,
+  "end": 0.45
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "paid",
+  "start": 0.45,
+  "end": 0.7
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "twelve",
+  "start": 0.7,
+  "end": 1.025
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "dollars",
+  "start": 1.025,
+  "end": 1.45
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "to",
+  "start": 1.45,
+  "end": 1.55
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "park",
+  "start": 1.55,
+  "end": 1.837
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "with",
+  "start": 1.837,
+  "end": 1.962
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "a",
+  "start": 1.962,
+  "end": 2.025
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "QR",
+  "start": 2.025,
+  "end": 2.425
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "code.",
+  "start": 2.425,
+  "end": 3.3
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "Payment",
+  "start": 4.175,
+  "end": 4.463
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "successful.",
+  "start": 4.463,
+  "end": 5.5
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "Not",
+  "start": 6.475,
+  "end": 6.663
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "your",
+  "start": 6.663,
+  "end": 6.788
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "app.",
+  "start": 6.788,
+  "end": 7.4
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "It's",
+  "start": 8.25,
+  "end": 8.388
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "a",
+  "start": 8.388,
+  "end": 8.45
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "sticker,",
+  "start": 8.45,
+  "end": 8.925
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "slapped",
+  "start": 9.013,
+  "end": 9.388
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "over",
+  "start": 9.388,
+  "end": 9.562
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "the",
+  "start": 9.562,
+  "end": 9.65
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "city's",
+  "start": 9.65,
+  "end": 10.025
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "real",
+  "start": 10.025,
+  "end": 10.325
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "code.",
+  "start": 10.325,
+  "end": 11.225
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "So",
+  "start": 12.2,
+  "end": 12.287
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "the",
+  "start": 12.287,
+  "end": 12.375
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "ticket",
+  "start": 12.375,
+  "end": 12.7
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "shows",
+  "start": 12.7,
+  "end": 12.912
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "up",
+  "start": 12.912,
+  "end": 13.075
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "anyway,",
+  "start": 13.075,
+  "end": 13.925
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "a",
+  "start": 14.7,
+  "end": 14.775
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "stranger",
+  "start": 14.775,
+  "end": 15.25
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "has",
+  "start": 15.25,
+  "end": 15.412
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "your",
+  "start": 15.412,
+  "end": 15.55
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "card,",
+  "start": 15.55,
+  "end": 16.375
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "and",
+  "start": 17.1,
+  "end": 17.188
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "you",
+  "start": 17.188,
+  "end": 17.275
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "delete",
+  "start": 17.275,
+  "end": 17.587
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "your",
+  "start": 17.587,
+  "end": 17.7
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "parking",
+  "start": 17.7,
+  "end": 18.125
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "app.",
+  "start": 18.125,
+  "end": 18.775
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "But",
+  "start": 19.8,
+  "end": 19.925
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "wait.",
+  "start": 19.925,
+  "end": 20.15
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "Stop.",
+  "start": 20.2,
+  "end": 20.9
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "Deleting",
+  "start": 21.75,
+  "end": 22.137
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "the",
+  "start": 22.137,
+  "end": 22.275
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "app",
+  "start": 22.275,
+  "end": 22.5
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "won't",
+  "start": 22.5,
+  "end": 22.7
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "peel",
+  "start": 22.7,
+  "end": 22.937
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "a",
+  "start": 22.937,
+  "end": 23.0
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "sticker",
+  "start": 23.0,
+  "end": 23.35
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "off",
+  "start": 23.35,
+  "end": 23.537
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "a",
+  "start": 23.537,
+  "end": 23.6
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "meter.",
+  "start": 23.6,
+  "end": 24.45
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "When",
+  "start": 25.4,
+  "end": 25.512
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "the",
+  "start": 25.512,
+  "end": 25.6
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "check",
+  "start": 25.6,
+  "end": 25.812
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "is",
+  "start": 25.812,
+  "end": 25.962
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "free",
+  "start": 25.962,
+  "end": 26.325
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "and",
+  "start": 26.325,
+  "end": 26.45
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "takes",
+  "start": 26.45,
+  "end": 26.75
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "ten",
+  "start": 26.75,
+  "end": 27.012
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "seconds,",
+  "start": 27.012,
+  "end": 27.95
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "run",
+  "start": 28.75,
+  "end": 28.912
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "your",
+  "start": 28.912,
+  "end": 29.05
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "thumb",
+  "start": 29.05,
+  "end": 29.262
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "over",
+  "start": 29.262,
+  "end": 29.437
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "the",
+  "start": 29.437,
+  "end": 29.525
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "code.",
+  "start": 29.525,
+  "end": 30.35
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "A",
+  "start": 31.125,
+  "end": 31.2
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "sticker",
+  "start": 31.2,
+  "end": 31.6
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "has",
+  "start": 31.6,
+  "end": 31.787
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "an",
+  "start": 31.787,
+  "end": 31.887
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "edge.",
+  "start": 31.887,
+  "end": 32.625
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "Before",
+  "start": 33.6,
+  "end": 33.887
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "you",
+  "start": 33.887,
+  "end": 33.975
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "tap,",
+  "start": 33.975,
+  "end": 34.25
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "read",
+  "start": 34.288,
+  "end": 34.438
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "the",
+  "start": 34.438,
+  "end": 34.525
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "link.",
+  "start": 34.525,
+  "end": 35.25
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "Not",
+  "start": 36.025,
+  "end": 36.162
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "the",
+  "start": 36.162,
+  "end": 36.25
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "city's",
+  "start": 36.25,
+  "end": 36.575
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "site?",
+  "start": 36.575,
+  "end": 36.825
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "Close",
+  "start": 36.9,
+  "end": 37.275
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "it.",
+  "start": 37.275,
+  "end": 37.875
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "Pay",
+  "start": 38.725,
+  "end": 38.913
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "in",
+  "start": 38.913,
+  "end": 38.987
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "the",
+  "start": 38.987,
+  "end": 39.075
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "city's",
+  "start": 39.075,
+  "end": 39.375
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "own",
+  "start": 39.375,
+  "end": 39.55
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "app",
+  "start": 39.55,
+  "end": 39.775
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "instead.",
+  "start": 39.775,
+  "end": 40.75
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "Already",
+  "start": 41.725,
+  "end": 42.075
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "paid?",
+  "start": 42.075,
+  "end": 42.4
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "Call",
+  "start": 42.45,
+  "end": 42.637
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "your",
+  "start": 42.637,
+  "end": 42.737
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "bank",
+  "start": 42.737,
+  "end": 42.95
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "tonight.",
+  "start": 42.95,
+  "end": 43.825
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "Report",
+  "start": 44.625,
+  "end": 44.987
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "it",
+  "start": 44.987,
+  "end": 45.075
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "at",
+  "start": 45.075,
+  "end": 45.175
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "report",
+  "start": 45.175,
+  "end": 45.6
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "fraud",
+  "start": 45.6,
+  "end": 45.975
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "dot",
+  "start": 45.975,
+  "end": 46.225
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "F",
+  "start": 46.225,
+  "end": 46.425
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "T",
+  "start": 46.425,
+  "end": 46.625
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "C",
+  "start": 46.625,
+  "end": 46.825
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "dot",
+  "start": 46.825,
+  "end": 47.1
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "gov.",
+  "start": 47.1,
+  "end": 48.0
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "Same",
+  "start": 49.075,
+  "end": 49.275
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "meter,",
+  "start": 49.275,
+  "end": 49.55
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "same",
+  "start": 49.6,
+  "end": 49.85
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "street,",
+  "start": 49.85,
+  "end": 50.175
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "same",
+  "start": 50.225,
+  "end": 50.475
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "twelve",
+  "start": 50.475,
+  "end": 50.8
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "dollars.",
+  "start": 50.8,
+  "end": 51.8
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "Your",
+  "start": 52.625,
+  "end": 52.75
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "neighbors",
+  "start": 52.75,
+  "end": 53.112
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "are",
+  "start": 53.112,
+  "end": 53.2
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "still",
+  "start": 53.2,
+  "end": 53.475
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "scanning",
+  "start": 53.475,
+  "end": 53.9
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "stickers.",
+  "start": 53.9,
+  "end": 54.9
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "You're",
+  "start": 55.675,
+  "end": 55.812
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "not.",
+  "start": 55.812,
+  "end": 56.475
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "Do",
+  "start": 57.5,
+  "end": 57.587
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "not",
+  "start": 57.587,
+  "end": 57.8
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "send",
+  "start": 57.8,
+  "end": 58.012
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "this",
+  "start": 58.012,
+  "end": 58.2
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "to",
+  "start": 58.2,
+  "end": 58.287
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "your",
+  "start": 58.287,
+  "end": 58.4
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "mom.",
+  "start": 58.4,
+  "end": 59.2
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "The",
+  "start": 59.9,
+  "end": 59.975
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "scammers",
+  "start": 59.975,
+  "end": 60.425
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "want",
+  "start": 60.425,
+  "end": 60.612
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "her",
+  "start": 60.612,
+  "end": 60.725
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "card.",
+  "start": 60.725,
+  "end": 61.575
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "Next,",
+  "start": 62.575,
+  "end": 62.85
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "the",
+  "start": 62.888,
+  "end": 62.975
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "toll",
+  "start": 62.975,
+  "end": 63.275
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "road",
+  "start": 63.275,
+  "end": 63.55
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "text",
+  "start": 63.55,
+  "end": 63.863
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "that",
+  "start": 63.863,
+  "end": 63.975
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "empties",
+  "start": 63.975,
+  "end": 64.35
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "accounts.",
+  "start": 64.35,
+  "end": 65.35
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "Feel",
+  "start": 66.2,
+  "end": 66.425
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "for",
+  "start": 66.425,
+  "end": 66.537
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "the",
+  "start": 66.537,
+  "end": 66.65
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "edge",
+  "start": 66.65,
+  "end": 66.85
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "tonight",
+  "start": 66.85,
+  "end": 67.138
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "before",
+  "start": 67.138,
+  "end": 67.513
+ },
+ {
+  "line": "L24",
+  "who": "NARR",
+  "word": "you",
+  "start": 67.513,
+  "end": 68.05
+ }
+]
