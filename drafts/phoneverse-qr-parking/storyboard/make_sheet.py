@@ -4,13 +4,13 @@ from PIL import Image, ImageDraw, ImageFont
 I = '/usr/share/fonts/opentype/inter/'
 B = I + ('Inter-Black.otf' if os.path.exists(I + 'Inter-Black.otf') else 'Inter-ExtraBold.otf')
 def f(w, s): return ImageFont.truetype({'b': B, 'r': I + 'Inter-Regular.otf', 's': I + 'Inter-SemiBold.otf'}[w], s)
-S = [('0–3 s', '"You scanned a QR code to pay for parking."', 'Camera already rushing in on a meter at night. QR dead centre.', 'QR square grows into a phone screen.'),
+S = [('0–3 s', '"You paid for parking with a QR code."', 'Camera already rushing in on a meter at night. QR dead centre.', 'QR square grows into a phone screen.'),
      ('3–6 s', '"It said payment successful."', 'Green tick lands, then cracks. Soft chime, then a crack sound.', 'The cracked tick slides away; a ticket slides up.'),
      ('6–10 s', '"Then a ticket showed up anyway. The city never got a cent."', 'Ticket slides up over the phone. $65, paid to city $0.00.', 'Ticket flips into the meter shot.'),
      ('10–16 s', '"That code wasn\'t the city\'s. It was a sticker, slapped over the real one."', 'Slow pull back. A gloved hand peels the sticker; the real Zone plate shows.', 'The peeled sticker flips toward the lens.'),
      ('16–21 s', '"But wait. Stop. Don\'t delete your parking app."', 'Red X slams on with a hit. Meter dims. Slow push in.', 'The X opens; camera dives to the sticker edge.'),
      ('21–29 s', '"Here\'s the 10-second check. Run your thumb over the code. A sticker has an edge."', 'Thumb glides across; the raised edge glows yellow. Mid-video + Follow pill pops.', 'The QR turns into the phone camera view.'),
-     ('29–38 s', '"Before you tap, read the link. If it isn\'t the city\'s site or official app, close it."', 'Phone scans; the link preview drops in with the fake address in yellow.', 'The fake page fills the phone.'),
+     ('29–38 s', '"Before you tap, check the link. If it isn\'t the city\'s site or official app, close it."', 'Phone scans; the link preview drops in with the fake address in yellow.', 'The fake page fills the phone.'),
      ('38–46 s', '"Never type your card into a page a sticker sent you to."', 'Card slides toward the form and bounces off a red lock.', 'The card flips into the bank call screen.'),
      ('46–56 s', '"Already paid? Call your bank tonight. Then tell the city, and report it at reportfraud.ftc.gov."', 'Call screen; green REPORTED stamp lands.', 'Stamp shrinks into the logo.'),
      ('56–66 s', '"Don\'t send this to your mom. Actually… do. Follow for one phone trap a day."', 'End card: logo, + Follow tap, share ask, next-episode tease. Camera dead still.', 'End.')]

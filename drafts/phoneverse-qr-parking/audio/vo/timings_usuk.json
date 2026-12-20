@@ -1,0 +1,65 @@
+{
+ "total": 69.925,
+ "shots": [
+  {
+   "shot": 1,
+   "line": "You paid for parking with a QR code.",
+   "t0": 0.25,
+   "t1": 3.025
+  },
+  {
+   "shot": 2,
+   "line": "It said payment successful.",
+   "t0": 3.625,
+   "t1": 5.85
+  },
+  {
+   "shot": 3,
+   "line": "Then a ticket showed up anyway. The city never got a single cent.",
+   "t0": 6.75,
+   "t1": 11.475
+  },
+  {
+   "shot": 4,
+   "line": "That code wasn't the city's. It was a sticker, slapped over the real one.",
+   "t0": 12.375,
+   "t1": 17.325
+  },
+  {
+   "shot": 5,
+   "line": "But wait. Stop. Don't delete your parking app.",
+   "t0": 18.825,
+   "t1": 21.875
+  },
+  {
+   "shot": 6,
+   "line": "Here's the ten-second check. Run your thumb over the code. A sticker has an edge.",
+   "t0": 22.875,
+   "t1": 28.5
+  },
+  {
+   "shot": 7,
+   "line": "Before you tap, check the link. If it isn't the city's site or its official app, close it.",
+   "t0": 29.7,
+   "t1": 35.7
+  },
+  {
+   "shot": 8,
+   "line": "Never type your card into a page a sticker sent you to.",
+   "t0": 36.9,
+   "t1": 40.725
+  },
+  {
+   "shot": 9,
+   "line": "Already paid? Call your bank tonight. In America, report it at report fraud dot F T C dot gov. In the U K, councils say they don't use QR codes on machines. Report it to Report Fraud.",
+   "t0": 41.925,
+   "t1": 56.2
+  },
+  {
+   "shot": 10,
+   "line": "Don't send this to your mom. Actually. Do. Follow for one phone trap a day.",
+   "t0": 57.4,
+   "t1": 64.925
+  }
+ ]
+}
