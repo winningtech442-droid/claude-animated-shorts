@@ -1,0 +1,46 @@
+PHONEVERSE: THE QR PARKING TRAP (script v2, approved 20 Dec, before your edit)
+Voice: Puck (US). One line per beat. Current length 68.6 s; with the pauses tightened it drops to about 55 s, so it needs about 6 s more to stay over 60 s.
+
+HOOK
+1. You paid $12 to park with a QR code.
+2. Payment successful.
+
+TWIST
+3. Not your app.
+4. It's a sticker, slapped over the city's real code.
+
+CONSEQUENCES
+5. So the ticket shows up anyway,
+6. a stranger has your card,
+7. and you delete your parking app.
+
+STOP
+8. But wait. Stop.
+9. Deleting the app won't peel a sticker off a meter.
+
+BRIDGE
+10. When the check is free and takes 10 seconds,
+
+STEPS
+11. run your thumb over the code.
+12. A sticker has an edge.
+13. Before you tap, read the link.
+14. Not the city's site? Close it.
+15. Pay in the city's own app instead.
+
+ALREADY PAID
+16. Already paid? Call your bank tonight.
+17. Report it at reportfraud.ftc.gov.
+
+PROOF + STATUS FLIP
+18. Same meter, same street, same $12.
+19. Your neighbors are still scanning stickers.
+20. You're not.
+
+SHARE (reverse psychology + villain)
+21. Do not send this to your mom.
+22. The scammers want her card.
+
+NEXT + LOOP
+23. Next, the toll road text that empties accounts.
+24. Feel for the edge tonight before you…   (loops back into line 1: "You paid $12…")
