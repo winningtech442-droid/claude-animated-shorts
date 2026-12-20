@@ -285,7 +285,7 @@ def set_frame(t, camp=None):
     sticker_on(90)
     CAR2.location = Vector((lerp(9.0, -12.0, clamp(t / 0.75)), -2.6, 0)) if t < 0.75 else OFFSTAGE
     if name == "slap": STK.location = OFFSTAGE
-    if name in ("rush", "ots", "screen"): TICKET.location = TK_ON; TICKET.rotation_euler = TK_ROT
+    # no ticket yet while he pays (it shows up while he is away)
     act(t, camp); bpy.context.view_layer.update()
     return name
 
