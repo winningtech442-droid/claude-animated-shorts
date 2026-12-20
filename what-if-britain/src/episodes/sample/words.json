@@ -1,0 +1,65 @@
+[
+ {
+  "text": "A",
+  "start": 0.55,
+  "end": 0.625,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "home",
+  "start": 0.625,
+  "end": 0.95,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "cost",
+  "start": 0.95,
+  "end": 1.287,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "3.5",
+  "start": 1.287,
+  "end": 1.925,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "years",
+  "start": 1.925,
+  "end": 2.138,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "of",
+  "start": 2.138,
+  "end": 2.263,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "pay.",
+  "start": 2.263,
+  "end": 2.95,
+  "speaker": "narrator",
+  "line": 0
+ },
+ {
+  "text": "Now?",
+  "start": 3.3,
+  "end": 3.55,
+  "speaker": "narrator",
+  "line": 1
+ },
+ {
+  "text": "*7.6*",
+  "start": 3.6,
+  "end": 4.825,
+  "speaker": "narrator",
+  "line": 1
+ }
+]

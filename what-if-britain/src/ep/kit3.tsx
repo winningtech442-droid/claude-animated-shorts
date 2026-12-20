@@ -91,14 +91,14 @@ const GUEST_COLOUR = '#8FE8E4';
 const SPEAKER_OF: Record<string, string> = { lead: 'alfie' }; // cast key -> caption speaker
 type Wd = { text: string; start: number; end: number; speaker: string; line: number };
 type Page = { words: number[]; start: number; end: number; speaker: string };
-const pagesOf = (W: Wd[]): Page[] => {
+const pagesOf = (W: Wd[], maxWords = 3, maxLen = 18): Page[] => {
   const pages: Page[] = []; let cur: number[] = [];
   const flush = () => { if (cur.length) pages.push({ words: cur, start: W[cur[0]].start, end: W[cur[cur.length - 1]].end, speaker: W[cur[0]].speaker }); cur = []; };
   W.forEach((w, i) => {
     if (cur.length) {
       const prev = W[cur[cur.length - 1]];
       const len = cur.map((k) => W[k].text).join(' ').length + 1 + w.text.length;
-      if (w.line !== prev.line || cur.length >= 3 || len > 18 || /[.?!,]$/.test(prev.text.replace(/\*/g, ''))) flush();
+      if (w.line !== prev.line || cur.length >= maxWords || len > maxLen || /[.?!,]$/.test(prev.text.replace(/\*/g, ''))) flush();
     }
     cur.push(i);
   });
@@ -126,8 +126,10 @@ export const makeEpisode3 = (cfg: {
   hook?: { node: React.ReactNode; until: number };
   title?: { at: number; until: number };
   blackAt?: number; // the hard cut to black after the cliffhanger: pure black, no captions, to the end
+  caps?: 'lower' | 'centre'; // centre (proposal, 20 Dec 2026): mid-screen, 1-2 words a page, each page fades up blurred to sharp
 }) => {
-  const pages = pagesOf(cfg.words);
+  const centre = cfg.caps === 'centre';
+  const pages = centre ? pagesOf(cfg.words, 2, 11) : pagesOf(cfg.words);
   // lip flap: while a word is being said, the speaker's mouth opens and closes about once a syllable
   const talkOf = (speaker: string, t: number) => {
     for (const w of cfg.words) {
@@ -188,14 +190,15 @@ export const makeEpisode3 = (cfg: {
         })() : null}
 
         {page ? (
-          <div style={{ position: 'absolute', left: 50, right: 50, top: 1300, textAlign: 'center' }}>
+          <div style={centre ? { position: 'absolute', left: 40, right: 40, top: H / 2 - 70, textAlign: 'center', filter: `blur(${10 * (1 - prog(t, page.start - 0.04, page.start + 0.12, 'out'))}px)`, opacity: prog(t, page.start - 0.04, page.start + 0.1), transform: `translateY(${24 * (1 - prog(t, page.start - 0.04, page.start + 0.14, 'out'))}px)` }
+            : { position: 'absolute', left: 50, right: 50, top: 1300, textAlign: 'center' }}>
             {page.words.map((wi, k) => {
               const w = cfg.words[wi]; const raw = w.text; const pop = /^\*.*\*[^*]*$/.test(raw) && !/^\w\*+/.test(raw); const said = w.start <= t;
               const colour = pop ? '#FF4040' : SPEAKER_COLOUR[w.speaker] ?? GUEST_COLOUR;
               return (
-                <span key={wi} style={{ display: 'inline-block', marginRight: k < page.words.length - 1 ? 22 : 0, fontFamily: 'Inter', fontWeight: 800, fontSize: 82,
-                  fontStyle: inShot.has(w.speaker) ? 'normal' : 'italic', color: colour, opacity: said ? 1 : 0.0, textShadow: OUTLINE,
-                  transform: said && t < w.start + 0.1 ? 'scale(1.12)' : undefined }}>{pop ? raw.replace(/^\*/, '').replace(/\*([^*]*)$/, '$1') : raw}</span>
+                <span key={wi} style={{ display: 'inline-block', marginRight: k < page.words.length - 1 ? 22 : 0, fontFamily: 'Inter', fontWeight: centre ? 900 : 800, fontSize: centre ? 120 : 82,
+                  fontStyle: centre || inShot.has(w.speaker) ? 'normal' : 'italic', color: colour, opacity: centre || said ? 1 : 0.0, textShadow: OUTLINE,
+                  transform: !centre && said && t < w.start + 0.1 ? 'scale(1.12)' : undefined }}>{pop ? raw.replace(/^\*/, '').replace(/\*([^*]*)$/, '$1') : raw}</span>
               );
             })}
           </div>
