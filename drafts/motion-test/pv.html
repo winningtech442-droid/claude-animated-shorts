@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Phoneverse motion test</title>
+<style>html,body{margin:0;background:#000} canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script src="gl3d.js"></script><script src="fx.js"></script><script src="pv_words.js"></script>
+<script>
+// Phoneverse 6 s motion test: shots 1 -> 2 of the QR parking short.
+// Effects from the motion-design skill: one continuous fast-then-slow camera, motion blur, depth of field, an anticipation
+// squash, a shape morph (the QR sticker becomes the phone screen, flooded with the next shot's colour first, then 93% -> 100%),
+// a glow flash on the payoff, word captions that fade from blurred to sharp. Captions: centre, 1-2 words, as spoken.
+const { W, H, F, lerp, prog, outExpo, sine, inOutCubic, rr, panel } = FX;
+const TOTAL = 6.0, E = FX.setup(), S3 = E.S3, ctx = E.ctx, YEL = '#FFD600', GRN = '#22C55E';
+const B = { rushEnd: 2.5, squash: [2.55, 2.72], grow: [2.72, 3.2], flood: [2.98, 3.18], pull: [3.18, 4.6], tick: [3.85, 4.15], text: 4.1, money: 4.35, crack: [5.05, 5.4] };
+window.EVENTS = [{ name: 'rush.start', t: 0.0 }, { name: 'squash', t: B.squash[0] }, { name: 'morph.grow', t: B.grow[0] }, { name: 'morph.land', t: B.flood[1] },
+  { name: 'tick.land', t: B.tick[1] }, { name: 'crack', t: B.crack[0] }];
+const CAP = FX.chunks(window.WORDS);
+function qr(g, x, y, s, seed) { const n = 25, c = s / n, R = FX.rng(seed); g.fillStyle = '#fff'; g.fillRect(x, y, s, s); g.fillStyle = '#111';
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) if (R() > 0.52) g.fillRect(x + i * c, y + j * c, c + 0.4, c + 0.4);
+  for (const [fx, fy] of [[0, 0], [n - 7, 0], [0, n - 7]]) { g.fillStyle = '#fff'; g.fillRect(x + (fx - 1) * c, y + (fy - 1) * c, 9 * c, 9 * c); g.fillStyle = '#111'; g.fillRect(x + fx * c, y + fy * c, 7 * c, 7 * c);
+    g.fillStyle = '#fff'; g.fillRect(x + (fx + 1) * c, y + (fy + 1) * c, 5 * c, 5 * c); g.fillStyle = '#111'; g.fillRect(x + (fx + 2) * c, y + (fy + 2) * c, 3 * c, 3 * c); } }
+const T = {};
+T.bg = panel(S3, 2400, 3000, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0a1024'); gr.addColorStop(0.55, '#141a30'); gr.addColorStop(1, '#05060a'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  const R = FX.rng(7); for (let i = 0; i < 10; i++) { const bw = 170 + R() * 230, bh = 800 + R() * 1000, bx = i * 250 - 80; g.fillStyle = '#0b0e18'; g.fillRect(bx, h * 0.62 - bh, bw, bh);
+    for (let k = 0; k < 44; k++) { g.fillStyle = R() > 0.6 ? 'rgba(255,196,110,0.75)' : 'rgba(40,50,80,0.6)'; g.fillRect(bx + 16 + (k % 4) * (bw / 4.4), h * 0.62 - bh + 30 + Math.floor(k / 4) * 70, 22, 34); } }
+  for (let i = 0; i < 34; i++) { const x = R() * w, y = h * (0.45 + R() * 0.25), r = 20 + R() * 70, warm = R() > 0.35; const rg = g.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, warm ? 'rgba(255,190,90,0.9)' : 'rgba(255,60,60,0.85)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } }).redraw();
+T.meter = panel(S3, 520, 1250, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, 0); gr.addColorStop(0, '#2b3038'); gr.addColorStop(0.5, '#4a515c'); gr.addColorStop(1, '#22262d');
+  rr(g, 0, 0, w, h, 46); g.fillStyle = gr; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.18)'; g.lineWidth = 3; g.stroke();
+  rr(g, 30, 30, w - 60, 120, 18); g.fillStyle = '#0e5aa7'; g.fill(); g.fillStyle = '#fff'; g.font = `800 50px ${F}`; g.textAlign = 'center'; g.fillText('CITY PARKING', w / 2, 108);
+  rr(g, 60, 180, w - 120, 150, 14); g.fillStyle = '#9fd3a0'; g.fill(); g.fillStyle = '#16301a'; g.font = `700 44px ${F}`; g.fillText('$3.00 / HR', w / 2, 248); g.font = `600 32px ${F}`; g.fillText('2 HR MAX', w / 2, 300);
+  rr(g, 70, 370, w - 140, 400, 16); g.fillStyle = '#f4f4f0'; g.fill();
+  for (let i = 0; i < 12; i++) { rr(g, 110 + (i % 3) * 110, 820 + Math.floor(i / 3) * 80, 80, 58, 12); g.fillStyle = '#1b1e24'; g.fill(); } rr(g, 150, 1160, w - 300, 22, 11); g.fillStyle = '#05060a'; g.fill(); }).redraw();
+T.pole = panel(S3, 110, 1500, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, 0); gr.addColorStop(0, '#1a1d22'); gr.addColorStop(0.5, '#555c66'); gr.addColorStop(1, '#16181c'); g.fillStyle = gr; g.fillRect(0, 0, w, h); }).redraw();
+T.sticker = panel(S3, 400, 430, (g, w, h) => { rr(g, 6, 6, w - 12, h - 12, 10); g.fillStyle = '#fff'; g.fill(); g.fillStyle = '#e11d48'; g.fillRect(6, 6, w - 12, 64);
+  g.fillStyle = '#fff'; g.font = `900 38px ${F}`; g.textAlign = 'center'; g.fillText('SCAN TO PAY', w / 2, 52); qr(g, 70, 90, 260, 11); g.fillStyle = '#111'; g.font = `700 24px ${F}`; g.fillText('Fast & secure parking', w / 2, 395); }).redraw();
+// the phone: its screen is redrawn per frame (tick growing, text, crack)
+T.phone = panel(S3, 620, 1280, (g, w, h, tk, tx, mo, cr) => {
+  rr(g, 0, 0, w, h, 90); g.fillStyle = '#0b0b0d'; g.fill(); g.strokeStyle = '#6b6f78'; g.lineWidth = 6; g.stroke();
+  g.save(); rr(g, 22, 22, w - 44, h - 44, 72); g.clip(); g.fillStyle = '#f5f6f8'; g.fillRect(0, 0, w, h);
+  g.fillStyle = '#e9eaee'; g.fillRect(22, 22, w - 44, 170); g.fillStyle = '#333'; g.textAlign = 'center'; g.font = `600 30px ${F}`; g.fillText('🔒 pay-citypark-secure.co', w / 2, 160);
+  const cx = w / 2, cy = 470, r = 130 * tk;
+  if (r > 1) { g.beginPath(); g.arc(cx, cy, r, 0, 7); g.fillStyle = cr > 0 ? `rgb(${lerp(34, 120, cr)},${lerp(197, 140, cr)},${lerp(94, 120, cr)})` : GRN; g.fill();
+    const d = FX.clamp01((tk - 0.55) / 0.45); g.strokeStyle = '#fff'; g.lineWidth = 21; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(cx - 55, cy + 3);
+    if (d < 0.4) g.lineTo(lerp(cx - 55, cx - 13, d / 0.4), lerp(cy + 3, cy + 42, d / 0.4)); else { g.lineTo(cx - 13, cy + 42); g.lineTo(lerp(cx - 13, cx + 58, (d - 0.4) / 0.6), lerp(cy + 42, cy - 39, (d - 0.4) / 0.6)); } if (d > 0) g.stroke(); }
+  g.globalAlpha = tx; g.fillStyle = '#111'; g.font = `800 56px ${F}`; g.fillText('Payment successful', cx, 700);
+  g.globalAlpha = mo; g.font = `900 110px ${F}`; g.fillText('$6.00', cx, 850); g.font = `500 34px ${F}`; g.fillStyle = '#555'; g.fillText('Parking · 2 hours · Zone 4127', cx, 920); g.globalAlpha = 1;
+  if (cr > 0) { g.strokeStyle = 'rgba(15,15,15,0.9)'; g.lineWidth = 4; g.lineCap = 'round';   // the crack grows out from the tick
+    const L = [[[0, 0], [-70, -60], [-120, -40], [-210, -130], [-260, -120]], [[0, 0], [60, 40], [140, 30], [230, 120], [280, 260]], [[0, 0], [20, 90], [-10, 170], [10, 300]], [[0, 0], [90, -70], [150, -160]]];
+    for (const P of L) { const n = (P.length - 1) * cr; g.beginPath(); g.moveTo(cx + P[0][0], cy + P[0][1]);
+      for (let i = 1; i <= Math.ceil(n); i++) { const k = Math.min(1, n - (i - 1)); g.lineTo(cx + lerp(P[i - 1][0], P[i][0], k), cy + lerp(P[i - 1][1], P[i][1], k)); } g.stroke(); } }
+  g.restore(); rr(g, w / 2 - 80, 44, 160, 46, 23); g.fillStyle = '#000'; g.fill();
+});
+
+const STK = [0, 190, 8];   // sticker centre in the world
+function camA(t) {   // shot 1: one rush in, fast then slow, arcing one way; sticker held above centre (captions sit on the centre line)
+  const k = outExpo(prog(t, 0, B.rushEnd)), D = Math.exp(lerp(Math.log(5600), Math.log(1050), k)), th = lerp(0.55, 0.06, k), el = lerp(0.22, 0.04, k);
+  const tgt = [STK[0], STK[1] - 0.16 * D, 0];
+  return { eye: [tgt[0] + D * Math.sin(th), STK[1] + D * Math.sin(el), D * Math.cos(th)], target: tgt, fov: 60, focus: D, aperture: 1.8 };
+}
+function camB(t) {   // shot 2: starts inside the screen, pulls back fast then slow, never turning back
+  const k = outExpo(prog(t, B.pull[0], B.pull[1])), D = lerp(lerp(470, 1700, k), 1820, prog(t, B.pull[1], TOTAL) * 0.999);
+  return { eye: [lerp(0, 90, k), 0, D], target: [0, -0.12 * D * (k), 0], fov: 60, focus: D, aperture: 1.2 };
+}
+function sceneAt(t, g) {
+  const fog = { near: 2600, far: 9000, color: [0.02, 0.025, 0.05] };
+  if (t < B.flood[1]) {
+    const cam = camA(Math.min(t, B.rushEnd));
+    const sq = t < B.squash[1] ? 1 - 0.08 * sine(prog(t, B.squash[0], B.squash[1]) * 2 > 1 ? 1 : prog(t, B.squash[0], B.squash[1]) * 2) : 0.92;
+    const gk = FX.inCubic(prog(t, B.grow[0], B.grow[1])), dir = [cam.eye[0] - STK[0], cam.eye[1] - STK[1], cam.eye[2] - STK[2]];
+    const pos = [STK[0] + dir[0] * gk * 0.93, STK[1] + dir[1] * gk * 0.93, STK[2] + dir[2] * gk * 0.93];
+    const P = [{ ...T.bg, pos: [0, 300, -3200], blur: 4 }, { ...T.meter, pos: [0, 200, 0] }, { ...T.pole, pos: [0, -1100, -8] },
+      { ...T.sticker, pos, rot: [0, Math.atan2(dir[0], dir[2]) * gk, lerp(0.045, 0, gk)], scale: sq, bias: 8 }];
+    g.drawImage(S3.render(P, { ...cam, fog, floorY: -1300 }), 0, 0);
+    const fl = prog(t, B.flood[0], B.flood[1]); if (fl > 0) { g.fillStyle = `rgba(245,246,248,${FX.sine(fl)})`; g.fillRect(0, 0, W, H); }   // flood with the next shot's colour
+  } else {
+    const cam = camB(t), ease = lerp(0.93, 1, outExpo(prog(t, B.flood[1], B.flood[1] + 0.5)));   // the next shot eases in 93% -> 100%
+    T.phone.redraw(+outExpo(prog(t, B.tick[0], B.tick[1])).toFixed(3), +FX.sine(prog(t, B.text, B.text + 0.3)).toFixed(2), +FX.sine(prog(t, B.money, B.money + 0.3)).toFixed(2), +FX.inOutCubic(prog(t, B.crack[0], B.crack[1])).toFixed(3));
+    const P = [{ ...T.bg, pos: [0, 300, -3200], blur: 5, light: 0.8 }, { ...T.phone, pos: [0, 0, 0], rot: [0, lerp(0, -0.12, prog(t, B.pull[0], TOTAL)), 0], scale: ease, sheen: 0.18, sheenPos: lerp(-0.2, 1.2, prog(t, 3.3, 5.0)) }];
+    g.fillStyle = '#05060a'; g.fillRect(0, 0, W, H); g.drawImage(S3.render(P, { ...cam, fog }), 0, 0);
+    const wash = 1 - prog(t, B.flood[1], B.flood[1] + 0.25); if (wash > 0) { g.fillStyle = `rgba(245,246,248,${wash})`; g.fillRect(0, 0, W, H); }
+  }
+}
+function render(t) {
+  ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, W, H); ctx.drawImage(FX.layer(E, t, TOTAL, sceneAt, 8), 0, 0);
+  if (t > B.flood[1]) { const cam = camB(t), p = S3.project([0, 1280 / 2 - 470, 0], cam); FX.glow(ctx, p[0], p[1], 420, 'rgba(34,197,94,A)', 0.55 * Math.exp(-Math.max(0, t - B.tick[1]) / 0.25) * (t > B.tick[0] ? 1 : 0)); }
+  FX.vignette(ctx, 0.45);
+  FX.captions(ctx, t, CAP, { size: 128, stroke: 16, outline: '#000', fill: '#fff', key: YEL, keys: ['qr', 'code', 'successful'] });
+}
+window.TOTAL = TOTAL; window.renderAt = render;
+window.ready = document.fonts.load(`900 128px ${F}`).catch(() => {}).then(() => { render(+(new URLSearchParams(location.search).get('t') || 1)); return true; });
+</script></body></html>

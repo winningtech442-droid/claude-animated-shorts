@@ -1,0 +1,10 @@
+[{"type": "bed", "file": "Air Bed", "at": 0, "to": 6.0, "db": -32, "fade_in": 0.3, "fade_out": 0.5},
+ {"at": 0.0, "file": "Whoosh 3", "db": -18, "align": "start"},
+ {"at": 2.55, "file": "Pop", "db": -18, "align": "peak", "pitch": 0.9},
+ {"at": 2.72, "file": "Whoosh 1", "db": -22, "align": "start"},
+ {"at": 3.18, "file": "Soft Hit", "db": -15, "align": "peak"},
+ {"at": 4.15, "file": "Pop", "db": -14, "align": "peak", "pitch": 1.5},
+ {"at": 4.15, "file": "Tick", "db": -18, "align": "peak", "pitch": 1.2},
+ {"at": 5.05, "file": "Shutter", "db": -10, "align": "peak", "pitch": 0.6},
+ {"at": 5.12, "file": "Tick", "db": -14, "align": "peak", "pitch": 0.7},
+ {"at": 5.22, "file": "Tick", "db": -16, "align": "peak", "pitch": 0.55}]

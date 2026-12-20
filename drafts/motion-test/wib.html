@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>What If Britain motion test</title>
+<style>html,body{margin:0;background:#000} canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script src="gl3d.js"></script><script src="fx.js"></script><script src="wib_words.js"></script>
+<script>
+// What If Britain 5.5 s motion test: "Britain only finished paying for World War Two in 2006."
+// Same skill effects as the Phoneverse test, in the WIB palette (navy, red, cream, warm daylight):
+// a pull-back off a 1946 coin, fast then slow, with depth of field over scattered coins; anticipation squash; the coin floods
+// navy and becomes the calendar page; the PAID IN FULL stamp lands with a glow flash and a light sweep. Captions: centre, 1-2 words.
+const { W, H, F, lerp, prog, outExpo, sine, rr, panel } = FX;
+const TOTAL = 5.5, E = FX.setup(), S3 = E.S3, ctx = E.ctx;
+const NAVY = '#12264D', RED = '#C8102E', CREAM = '#F4EAD5', GOLD = '#D4A73A';
+const B = { pull: [0, 2.3], squash: [2.3, 2.45], grow: [2.45, 2.9], flood: [2.7, 2.9], card: [2.9, 3.4], stamp: 3.55, sweep: [3.9, 4.6] };
+window.EVENTS = [{ name: 'pull.start', t: 0 }, { name: 'squash', t: B.squash[0] }, { name: 'morph.grow', t: B.grow[0] }, { name: 'morph.land', t: B.flood[1] }, { name: 'stamp', t: B.stamp }, { name: 'sweep', t: B.sweep[0] }];
+const CAP = FX.chunks(window.WORDS);
+const T = {};
+T.wall = panel(S3, 3000, 3600, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#f7eedc'); gr.addColorStop(0.6, '#e9d9b8'); gr.addColorStop(1, '#cdb48a'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  const R = FX.rng(5); for (let i = 0; i < 30; i++) { const x = R() * w, y = R() * h * 0.7, r = 60 + R() * 140; const rg = g.createRadialGradient(x, y, 0, x, y, r); rg.addColorStop(0, 'rgba(255,240,200,0.55)'); rg.addColorStop(1, 'rgba(255,240,200,0)'); g.fillStyle = rg; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+  g.fillStyle = 'rgba(18,38,77,0.10)'; for (let i = 0; i < 9; i++) g.fillRect(i * 300 + 40, 0, 130, h); }).redraw();   // soft window-light stripes
+T.desk = panel(S3, 3000, 2000, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#5a3b22'); gr.addColorStop(1, '#2e1c0f'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  g.strokeStyle = 'rgba(0,0,0,0.12)'; g.lineWidth = 6; for (let i = 0; i < 40; i++) { g.beginPath(); g.moveTo(0, i * 46); g.bezierCurveTo(w * 0.3, i * 46 + 20, w * 0.6, i * 46 - 20, w, i * 46 + 8); g.stroke(); } }).redraw();
+function coinTex(big) { return panel(S3, 600, 600, (g, w, h) => { const cx = w / 2, cy = h / 2;
+  const gr = g.createRadialGradient(cx - 90, cy - 110, 40, cx, cy, 300); gr.addColorStop(0, '#fbe7a3'); gr.addColorStop(0.55, GOLD); gr.addColorStop(1, '#8a6418');
+  g.beginPath(); g.arc(cx, cy, 290, 0, 7); g.fillStyle = gr; g.fill(); g.lineWidth = 14; g.strokeStyle = '#7a5512'; g.stroke();
+  g.beginPath(); g.arc(cx, cy, 240, 0, 7); g.lineWidth = 6; g.strokeStyle = 'rgba(122,85,18,0.7)'; g.stroke();
+  for (let i = 0; i < 90; i++) { const a = i / 90 * Math.PI * 2; g.beginPath(); g.moveTo(cx + Math.cos(a) * 262, cy + Math.sin(a) * 262); g.lineTo(cx + Math.cos(a) * 280, cy + Math.sin(a) * 280); g.lineWidth = 3; g.strokeStyle = 'rgba(122,85,18,0.55)'; g.stroke(); }
+  g.fillStyle = '#6e4c10'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `900 230px ${F}`; g.fillText('£', cx, cy - 20); g.font = `800 56px ${F}`; g.fillText(big ? '1946' : '', cx, cy + 165); }).redraw(); }
+T.coin = coinTex(true); T.small = coinTex(false);
+T.card = panel(S3, 720, 900, (g, w, h, stampK) => { g.save(); g.shadowColor = 'rgba(0,0,0,0.45)'; g.shadowBlur = 50; g.shadowOffsetY = 24; rr(g, 30, 30, w - 60, h - 60, 26); g.fillStyle = CREAM; g.fill(); g.restore();
+  g.save(); rr(g, 30, 30, w - 60, h - 60, 26); g.clip(); g.fillStyle = RED; g.fillRect(30, 30, w - 60, 170); g.restore();
+  for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(120 + i * 96, 52, 14, 0, 7); g.fillStyle = '#7d0a1c'; g.fill(); }
+  g.fillStyle = CREAM; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `900 70px ${F}`; g.fillText('DECEMBER 2006', w / 2, 130);
+  g.fillStyle = NAVY; g.font = `900 330px ${F}`; g.fillText('29', w / 2, 420); g.font = `700 40px ${F}`; g.fillText('Final payment to the', w / 2, 640); g.fillText('US and Canada', w / 2, 692);
+  if (stampK > 0) { g.save(); g.translate(w / 2, 790); g.rotate(-0.12); const s = lerp(1.6, 1, stampK); g.scale(s, s); g.globalAlpha = Math.min(1, stampK * 1.6); g.strokeStyle = RED; g.lineWidth = 10; rr(g, -230, -58, 460, 116, 14); g.stroke();
+    g.fillStyle = RED; g.font = `900 64px ${F}`; g.fillText('PAID IN FULL', 0, 4); g.restore(); } });
+const COIN = [0, 120, 0], SM = Array.from({ length: 9 }, (_, i) => { const R = FX.rng(31 + i * 7); const z = -400 - R() * 1600; return { pos: [(i / 8 - 0.5) * 1700 + (R() - 0.5) * 200, -470 + R() * 60, z], rot: [-1.2 + R() * 0.3, 0, R() * 6] }; });
+function camA(t) {   // pull back off the coin, fast then slow, drifting one way only
+  const k = outExpo(prog(t, B.pull[0], B.pull[1] + 0.6)), D = Math.exp(lerp(Math.log(420), Math.log(1900), k)), th = lerp(-0.35, -0.08, k);
+  const tgt = [COIN[0], COIN[1] - 0.17 * D, 0]; return { eye: [D * Math.sin(th), COIN[1] + 160 * k, D * Math.cos(th)], target: tgt, fov: 60, focus: D, aperture: 2.6 };
+}
+function camB(t) {   // slow push in on the calendar page, one direction
+  const D = lerp(1850, 1620, sine(prog(t, B.flood[1], TOTAL))); return { eye: [lerp(60, 0, prog(t, B.flood[1], TOTAL)), 0, D], target: [0, -0.27 * D, 0], fov: 60, focus: D, aperture: 1.0 };
+}
+function sceneAt(t, g) {
+  if (t < B.flood[1]) {
+    const cam = camA(t), sq = 1 - 0.08 * sine(Math.min(1, prog(t, B.squash[0], B.squash[1]) * 1)) * (t < B.grow[0] + 0.1 ? 1 : 1);
+    const gk = FX.inCubic(prog(t, B.grow[0], B.grow[1])), dir = [cam.eye[0] - COIN[0], cam.eye[1] - COIN[1], cam.eye[2] - COIN[2]];
+    const pos = [COIN[0] + dir[0] * gk * 0.9, COIN[1] + dir[1] * gk * 0.9, COIN[2] + dir[2] * gk * 0.9];
+    const P = [{ ...T.wall, pos: [0, 900, -3400], blur: 3, scale: 2.4 }, ...SM.map(s => ({ ...T.small, ...s, scale: 0.5 })),
+      { ...T.coin, pos, rot: [0, lerp(Math.atan2(dir[0], dir[2]) * 0.6, Math.atan2(dir[0], dir[2]), gk), lerp(0.25, 0, prog(t, 0, B.grow[1]))], scale: sq, bias: 30, sheen: 0.35, sheenPos: lerp(-0.3, 1.3, prog(t, 0.2, 2.2)) }];
+    g.drawImage(S3.render(P, { ...cam, fog: { near: 3000, far: 9000, color: [0.93, 0.88, 0.78] }, ground: [{ ...T.desk, pos: [0, -560, -1600], rot: [-Math.PI / 2, 0, 0], scale: 2.6, light: 0.9 }] }), 0, 0);
+    const fl = prog(t, B.flood[0], B.flood[1]); if (fl > 0) { g.fillStyle = `rgba(18,38,77,${sine(fl)})`; g.fillRect(0, 0, W, H); }   // flood navy: the next shot's colour
+  } else {
+    const cam = camB(t), ease = lerp(0.93, 1, outExpo(prog(t, B.flood[1], B.card[1])));
+    T.card.redraw(+outExpo(prog(t, B.stamp, B.stamp + 0.18)).toFixed(3));
+    g.fillStyle = NAVY; g.fillRect(0, 0, W, H); const v = g.createRadialGradient(W / 2, H * 0.4, 100, W / 2, H * 0.4, 1200); v.addColorStop(0, 'rgba(60,90,150,0.55)'); v.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+    g.drawImage(S3.render([{ ...T.card, pos: [0, 0, 0], rot: [0, lerp(0.1, 0.02, prog(t, B.flood[1], TOTAL)), 0], scale: ease * 0.82, sheen: 0.5 * sine(prog(t, B.sweep[0], B.sweep[1])), sheenPos: lerp(-0.3, 1.3, prog(t, B.sweep[0], B.sweep[1])) }], cam), 0, 0);
+  }
+}
+function render(t) {
+  ctx.fillStyle = NAVY; ctx.fillRect(0, 0, W, H); ctx.drawImage(FX.layer(E, t, TOTAL, sceneAt, 8), 0, 0);
+  if (t > B.stamp) { const cam = camB(t), p = S3.project([0, (450 - 790) * 0.82, 0], cam); FX.glow(ctx, p[0], p[1], 380, 'rgba(255,214,120,A)', 0.6 * Math.exp(-(t - B.stamp) / 0.3)); }
+  FX.vignette(ctx, 0.35);
+  FX.captions(ctx, t, CAP, { size: 128, stroke: 16, outline: '#000', fill: '#fff', key: RED, keys: ['2006'] });
+}
+window.TOTAL = TOTAL; window.renderAt = render;
+window.ready = document.fonts.load(`900 128px ${F}`).catch(() => {}).then(() => { render(+(new URLSearchParams(location.search).get('t') || 1)); return true; });
+</script></body></html>
