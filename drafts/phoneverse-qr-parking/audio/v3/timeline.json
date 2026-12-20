@@ -1,0 +1,227 @@
+[
+ {
+  "id": "L01",
+  "who": "NARR",
+  "text": "You paid twelve dollars to park with a QR code,",
+  "caption": "You paid $12 to park with a QR code,",
+  "start": 0.15,
+  "end": 2.955,
+  "lips": "OFF"
+ },
+ {
+  "id": "L02",
+  "who": "NARR",
+  "text": "and it shows payment successful.",
+  "caption": "and it shows payment successful.",
+  "start": 3.075,
+  "end": 4.941,
+  "lips": "OFF"
+ },
+ {
+  "id": "L03",
+  "who": "NARR",
+  "text": "But that's actually a fake sticker,",
+  "caption": "But that's actually a fake sticker,",
+  "start": 5.241,
+  "end": 7.27,
+  "lips": "OFF"
+ },
+ {
+  "id": "L04",
+  "who": "NARR",
+  "text": "placed over the city's real code.",
+  "caption": "placed over the city's real code.",
+  "start": 7.39,
+  "end": 9.345,
+  "lips": "OFF"
+ },
+ {
+  "id": "L05",
+  "who": "NARR",
+  "text": "The ticket shows up anyways,",
+  "caption": "The ticket shows up anyways,",
+  "start": 9.645,
+  "end": 11.376,
+  "lips": "OFF"
+ },
+ {
+  "id": "L06",
+  "who": "NARR",
+  "text": "and the thief now has your bank card.",
+  "caption": "and the thief now has your bank card.",
+  "start": 11.496,
+  "end": 13.574,
+  "lips": "OFF"
+ },
+ {
+  "id": "L07",
+  "who": "NARR",
+  "text": "And you delete your parking app.",
+  "caption": "And you delete your parking app.",
+  "start": 13.824,
+  "end": 15.527,
+  "lips": "OFF"
+ },
+ {
+  "id": "L08",
+  "who": "NARR",
+  "text": "But wait. Stop.",
+  "caption": "But wait. Stop.",
+  "start": 16.027,
+  "end": 17.205,
+  "lips": "OFF"
+ },
+ {
+  "id": "L09",
+  "who": "NARR",
+  "text": "Deleting the app won't peel a sticker off a meter.",
+  "caption": "Deleting the app won't peel a sticker off a meter.",
+  "start": 17.455,
+  "end": 20.072,
+  "lips": "OFF"
+ },
+ {
+  "id": "L10",
+  "who": "NARR",
+  "text": "So when the check is free and takes ten seconds,",
+  "caption": "So when the check is free and takes 10 seconds,",
+  "start": 20.522,
+  "end": 23.178,
+  "lips": "OFF"
+ },
+ {
+  "id": "L11",
+  "who": "NARR",
+  "text": "run your thumb over the code.",
+  "caption": "run your thumb over the code.",
+  "start": 23.298,
+  "end": 24.907,
+  "lips": "OFF"
+ },
+ {
+  "id": "L12",
+  "who": "NARR",
+  "text": "Stickers always have an edge.",
+  "caption": "Stickers always have an edge.",
+  "start": 25.107,
+  "end": 26.815,
+  "lips": "OFF"
+ },
+ {
+  "id": "L13",
+  "who": "NARR",
+  "text": "And before you tap, read the link.",
+  "caption": "And before you tap, read the link.",
+  "start": 27.115,
+  "end": 29.022,
+  "lips": "OFF"
+ },
+ {
+  "id": "L14",
+  "who": "NARR",
+  "text": "Not the city's site? Close it.",
+  "caption": "Not the city's site? Close it.",
+  "start": 29.222,
+  "end": 31.103,
+  "lips": "OFF"
+ },
+ {
+  "id": "L15",
+  "who": "NARR",
+  "text": "Pay in the city's own app instead.",
+  "caption": "Pay in the city's own app instead.",
+  "start": 31.353,
+  "end": 33.381,
+  "lips": "OFF"
+ },
+ {
+  "id": "L16",
+  "who": "NARR",
+  "text": "Already paid? Call your bank tonight.",
+  "caption": "Already paid? Call your bank tonight.",
+  "start": 33.681,
+  "end": 35.763,
+  "lips": "OFF"
+ },
+ {
+  "id": "L17",
+  "who": "NARR",
+  "text": "Report it at report fraud dot F T C dot gov.",
+  "caption": "Report it at reportfraud.ftc.gov",
+  "start": 35.963,
+  "end": 39.232,
+  "lips": "OFF"
+ },
+ {
+  "id": "L18",
+  "who": "NARR",
+  "text": "Same meter, same street, same twelve dollars.",
+  "caption": "Same meter, same street, same $12.",
+  "start": 39.732,
+  "end": 42.415,
+  "lips": "OFF"
+ },
+ {
+  "id": "L19",
+  "who": "NARR",
+  "text": "Your neighbors are still scanning stickers.",
+  "caption": "Your neighbors are still scanning stickers.",
+  "start": 42.615,
+  "end": 44.871,
+  "lips": "OFF"
+ },
+ {
+  "id": "L20",
+  "who": "NARR",
+  "text": "You're not.",
+  "caption": "You're not.",
+  "start": 45.071,
+  "end": 45.983,
+  "lips": "OFF"
+ },
+ {
+  "id": "L21",
+  "who": "NARR",
+  "text": "Do not send this to your mom. Tell her to like and follow me.",
+  "caption": "Do not send this to your mom. Tell her to like and follow me.",
+  "start": 46.483,
+  "end": 49.937,
+  "lips": "OFF"
+ },
+ {
+  "id": "L22",
+  "who": "NARR",
+  "text": "The scammers might want her card for their Christmas party too.",
+  "caption": "The scammers might want her card for their Christmas party too.",
+  "start": 50.187,
+  "end": 53.612,
+  "lips": "OFF"
+ },
+ {
+  "id": "L23",
+  "who": "NARR",
+  "text": "Gosh, I lost mine last year.",
+  "caption": "Gosh, I lost mine last year.",
+  "start": 53.812,
+  "end": 55.504,
+  "lips": "OFF"
+ },
+ {
+  "id": "L24",
+  "who": "NARR",
+  "text": "Next, the toll road text that empties accounts.",
+  "caption": "Next, the toll road text that empties accounts.",
+  "start": 55.954,
+  "end": 58.66,
+  "lips": "OFF"
+ },
+ {
+  "id": "L25",
+  "who": "NARR",
+  "text": "Feel for the edge tonight before you",
+  "caption": "Feel for the edge tonight before you",
+  "start": 58.91,
+  "end": 60.904,
+  "lips": "OFF"
+ }
+]
