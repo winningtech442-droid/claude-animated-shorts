@@ -56,6 +56,23 @@ def chip(img, t):
     lay.paste(pill, (int(W / 2 - pill.width / 2), int(470 - pill.height / 2)), pill)
     return Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
 
+F_EMO = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)   # colour emoji font only renders at 109
+def emo_sprite(ch, px):
+    e = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); ImageDraw.Draw(e).text((80, 80), ch, font=F_EMO, embedded_color=True, anchor="mm")
+    return e.resize((px, px), Image.LANCZOS)
+# emoji pops: (line, word after which it lands, emoji, hold seconds). L23 is "Gosh, I lost mine last year." (full video only)
+EMOJI = [("L23", "year", "\U0001F926", 1.1)]
+def emoji_pop(img, t):
+    for line, word, ch, hold in EMOJI:
+        t0 = Wt(line, word, True)
+        if t0 is None or not (t0 <= t < t0 + hold): continue
+        k = min(1.0, (t - t0) / 0.2); sc = 0.4 + 0.6 * k + 0.25 * math.sin(k * math.pi)       # overshoot pop
+        rot = 12 * math.sin((t - t0) * 9) * max(0.0, 1 - (t - t0) / 0.6)                        # a little shake, then still
+        e = emo_sprite(ch, max(1, int(480 * sc))).rotate(rot, Image.BICUBIC, expand=True)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay.paste(e, (int(W / 2 - e.width / 2), int(H / 2 + 300 - e.height / 2)), e)
+        img = Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
+    return img
+
 def chunks():
     out = []
     for lid in [r["id"] for r in TL]:
@@ -107,7 +124,7 @@ def flashback(img, t):
 def compose(f):
     t = f / FPS; src = os.path.join(SRC, f"{f:04d}.png")
     img = Image.open(src).convert("RGB").resize((W, H), Image.LANCZOS)
-    img = flashback(img, t); img = vignette(img); img = chip(img, t); img = caption(img, t)
+    img = flashback(img, t); img = vignette(img); img = chip(img, t); img = caption(img, t); img = emoji_pop(img, t)
     img.save(os.path.join(DST, f"{f:04d}.png"))
 
 MUSIC_DB = float(os.environ.get("MUSIC_DB", "-3"))
@@ -116,8 +133,8 @@ def sound():
     py = os.path.join(ROOT, ".venv_kokoro", "bin", "python")
     if not os.path.exists(kit): subprocess.run([py, os.path.join(mt, "synth_sfx.py"), kit], check=True)
     subprocess.run([py, os.path.join(HERE, "music_bed.py"), kit, str(T_END + 1)], check=True)
-    import shutil; shutil.copyfile(os.path.join(ROOT, "..", "drafts", "phoneverse-qr-parking", "audio", "music", "user_track.mp3"), os.path.join(kit, "User Track.mp3"))
-    cues = [{"type": "bed", "file": "User Track", "at": 0, "to": T_END, "db": MUSIC_DB, "fade_in": 0.05, "fade_out": 0.4},
+    subprocess.run([py, os.path.join(HERE, "music_pluck.py"), os.path.join(kit, "Pluck Bed.wav"), str(T_END + 2)], check=True)   # original track, no licence needed
+    cues = [{"type": "bed", "file": "Pluck Bed", "at": 0, "to": T_END, "db": MUSIC_DB, "fade_in": 0.05, "fade_out": 0.4},
             {"type": "bed", "file": "Street Bed", "at": 0, "to": T_END, "db": -24, "fade_in": 0.2, "fade_out": 0.4},
             {"at": 0.0, "file": "Whoosh 3", "db": -13, "align": "start"},                       # the car tearing past, the rush in
             {"at": Wt("L01", "twelve"), "file": "Pop", "db": -14, "align": "peak", "pitch": 1.1},   # the $12 tag
