@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>QR parking: storyboard stills</title>
+<style>html,body{margin:0;background:#000} canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script src="gl3d.js"></script>
+<script>
+// Phoneverse "QR parking sticker" storyboard stills. 9:16, built on the motion-design skill's gl3d panel engine.
+// ?shot=N renders that shot's key frame. Version B (adapted): people's hands in frame, house captions, CTAs.
+const W = 1080, H = 1920, q = new URLSearchParams(location.search), SHOT = +(q.get('shot') || 1);
+const cv = document.getElementById('c'); cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
+const S3 = GL3D.create(W, H), TS = 2, F = 'Inter, system-ui, sans-serif';
+const YEL = '#FFD600', RED = '#EE1D52', GRN = '#22C55E';
+function panel(w, h, draw) { const c = document.createElement('canvas'); c.width = w * TS; c.height = h * TS; const g = c.getContext('2d'); g.scale(TS, TS); draw(g, w, h); return { tex: S3.texture(c), w, h }; }
+const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
+
+// ---------- textures ----------
+function rng(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+function qr(g, x, y, s, seed) {   // a QR-looking pattern that is NOT a real code (no link can be scanned from it)
+  const n = 25, c = s / n, R = rng(seed); g.fillStyle = '#fff'; g.fillRect(x, y, s, s); g.fillStyle = '#111';
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) if (R() > 0.52) g.fillRect(x + i * c, y + j * c, c + 0.4, c + 0.4);
+  for (const [fx, fy] of [[0, 0], [n - 7, 0], [0, n - 7]]) { g.fillStyle = '#fff'; g.fillRect(x + (fx - 1) * c, y + (fy - 1) * c, 9 * c, 9 * c);
+    g.fillStyle = '#111'; g.fillRect(x + fx * c, y + fy * c, 7 * c, 7 * c); g.fillStyle = '#fff'; g.fillRect(x + (fx + 1) * c, y + (fy + 1) * c, 5 * c, 5 * c); g.fillStyle = '#111'; g.fillRect(x + (fx + 2) * c, y + (fy + 2) * c, 3 * c, 3 * c); }
+}
+const T = {};
+T.bg = panel(1600, 2600, (g, w, h) => {
+  const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0a1024'); gr.addColorStop(0.55, '#141a30'); gr.addColorStop(1, '#05060a'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  const R = rng(7); g.fillStyle = '#0b0e18'; for (let i = 0; i < 7; i++) { const bw = 160 + R() * 220, bh = 700 + R() * 900, bx = i * 240 - 60; g.fillRect(bx, h * 0.62 - bh, bw, bh);
+    for (let k = 0; k < 40; k++) { g.fillStyle = R() > 0.6 ? 'rgba(255,196,110,0.75)' : 'rgba(40,50,80,0.6)'; g.fillRect(bx + 16 + (k % 4) * (bw / 4.4), h * 0.62 - bh + 30 + Math.floor(k / 4) * 70, 22, 34); } g.fillStyle = '#0b0e18'; }
+  for (let i = 0; i < 26; i++) { const x = R() * w, y = h * (0.45 + R() * 0.25), r = 20 + R() * 60, warm = R() > 0.35; const rg = g.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, warm ? 'rgba(255,190,90,0.9)' : 'rgba(255,60,60,0.85)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+});
+T.meter = panel(520, 1250, (g, w, h) => {
+  const gr = g.createLinearGradient(0, 0, w, 0); gr.addColorStop(0, '#2b3038'); gr.addColorStop(0.5, '#4a515c'); gr.addColorStop(1, '#22262d');
+  rr(g, 0, 0, w, h, 46); g.fillStyle = gr; g.fill(); g.strokeStyle = 'rgba(255,255,255,0.18)'; g.lineWidth = 3; g.stroke();
+  rr(g, 30, 30, w - 60, 120, 18); g.fillStyle = '#0e5aa7'; g.fill(); g.fillStyle = '#fff'; g.font = `800 50px ${F}`; g.textAlign = 'center'; g.fillText('CITY PARKING', w / 2, 108);
+  rr(g, 60, 180, w - 120, 150, 14); g.fillStyle = '#9fd3a0'; g.fill(); g.fillStyle = '#16301a'; g.font = `700 44px ${F}`; g.fillText('$3.00 / HR', w / 2, 248); g.font = `600 32px ${F}`; g.fillText('2 HR MAX', w / 2, 300);
+  // the real pay-by-app plate (the sticker covers it)
+  rr(g, 70, 370, w - 140, 400, 16); g.fillStyle = '#f4f4f0'; g.fill(); g.fillStyle = '#0e5aa7'; g.font = `800 40px ${F}`; g.fillText('PAY BY APP', w / 2, 440);
+  g.fillStyle = '#222'; g.font = `600 30px ${F}`; g.fillText('or use the card slot', w / 2, 486); g.font = `900 92px ${F}`; g.fillText('4127', w / 2, 610); g.font = `600 30px ${F}`; g.fillText('ZONE NUMBER', w / 2, 660); g.fillText('Official city app only', w / 2, 730);
+  for (let i = 0; i < 12; i++) { rr(g, 110 + (i % 3) * 110, 820 + Math.floor(i / 3) * 80, 80, 58, 12); g.fillStyle = '#1b1e24'; g.fill(); }
+  rr(g, 150, 1160, w - 300, 22, 11); g.fillStyle = '#05060a'; g.fill();
+});
+T.pole = panel(110, 1500, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, 0); gr.addColorStop(0, '#1a1d22'); gr.addColorStop(0.5, '#555c66'); gr.addColorStop(1, '#16181c'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+function sticker(peel) { return panel(400, 430, (g, w, h) => {
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 18; g.shadowOffsetY = 8; rr(g, 6, 6, w - 12, h - 12, 10); g.fillStyle = '#fff'; g.fill(); g.restore();
+  g.fillStyle = '#e11d48'; g.fillRect(6, 6, w - 12, 64); g.fillStyle = '#fff'; g.font = `900 38px ${F}`; g.textAlign = 'center'; g.fillText('SCAN TO PAY', w / 2, 52);
+  qr(g, 70, 90, 260, 11); g.fillStyle = '#111'; g.font = `700 24px ${F}`; g.fillText('Fast & secure parking', w / 2, 395);
+  if (peel) { g.fillStyle = '#d9d9d4'; g.beginPath(); g.moveTo(w - 6, h - 150); g.lineTo(w - 6, h - 6); g.lineTo(w - 150, h - 6); g.closePath(); g.fill(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.moveTo(w - 150, h - 6); g.lineTo(w - 6, h - 150); g.lineTo(w - 60, h - 40); g.closePath(); g.fill(); }
+}); }
+T.sticker = sticker(false); T.stickerPeel = sticker(true);
+T.edge = panel(400, 430, (g, w, h) => { g.strokeStyle = YEL; g.lineWidth = 10; g.shadowColor = YEL; g.shadowBlur = 30; rr(g, 8, 8, w - 16, h - 16, 10); g.stroke(); });
+function phone(drawScreen) { return panel(620, 1280, (g, w, h) => {
+  rr(g, 0, 0, w, h, 90); g.fillStyle = '#0b0b0d'; g.fill(); g.strokeStyle = '#5b5e66'; g.lineWidth = 6; g.stroke();
+  g.save(); rr(g, 22, 22, w - 44, h - 44, 72); g.clip(); drawScreen(g, 22, 22, w - 44, h - 44); g.restore();
+  rr(g, w / 2 - 80, 44, 160, 46, 23); g.fillStyle = '#000'; g.fill();
+}); }
+const tick = (g, cx, cy, r, col) => { g.beginPath(); g.arc(cx, cy, r, 0, 7); g.fillStyle = col; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = r * 0.16; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx - r * 0.42, cy + 0.02 * r); g.lineTo(cx - r * 0.1, cy + r * 0.32); g.lineTo(cx + r * 0.45, cy - r * 0.3); g.stroke(); };
+const cross = (g, cx, cy, r, col, lw) => { g.strokeStyle = col; g.lineWidth = lw; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx - r, cy - r); g.lineTo(cx + r, cy + r); g.moveTo(cx + r, cy - r); g.lineTo(cx - r, cy + r); g.stroke(); };
+T.paid = phone((g, x, y, w, h) => { g.fillStyle = '#f5f6f8'; g.fillRect(x, y, w, h); g.fillStyle = '#111'; g.textAlign = 'center'; g.font = `600 30px ${F}`; g.fillText('pay-citypark-secure.co', x + w / 2, y + 130);
+  tick(g, x + w / 2, y + 420, 130, GRN); g.font = `800 56px ${F}`; g.fillText('Payment successful', x + w / 2, y + 650); g.font = `900 110px ${F}`; g.fillText('$6.00', x + w / 2, y + 800);
+  g.font = `500 34px ${F}`; g.fillStyle = '#555'; g.fillText('Parking · 2 hours · Zone 4127', x + w / 2, y + 870);
+  g.strokeStyle = 'rgba(20,20,20,0.85)'; g.lineWidth = 4; const P = [[0, 0], [-70, -60], [-120, -40], [-180, -120]], Q = [[0, 0], [60, 40], [140, 30], [210, 110]], Z = [[0, 0], [20, 90], [-10, 160]];
+  for (const L of [P, Q, Z]) { g.beginPath(); L.forEach(([a, b], i) => i ? g.lineTo(x + w / 2 + a, y + 420 + b) : g.moveTo(x + w / 2 + a, y + 420 + b)); g.stroke(); } });
+T.ticket = panel(560, 1000, (g, w, h) => { g.fillStyle = '#fbf8ef'; g.fillRect(0, 0, w, h); g.fillStyle = '#c81e1e'; g.fillRect(0, 0, w, 150);
+  g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = `900 46px ${F}`; g.fillText('NOTICE OF', w / 2, 66); g.fillText('VIOLATION', w / 2, 122);
+  g.fillStyle = '#222'; g.textAlign = 'left'; g.font = `600 30px ${F}`; const rows = [['Violation', 'Expired meter'], ['Zone', '4127'], ['Paid to city', '$0.00']];
+  rows.forEach(([a, b], i) => { g.fillStyle = '#777'; g.fillText(a, 40, 240 + i * 90); g.fillStyle = '#111'; g.font = `800 36px ${F}`; g.fillText(b, 40, 282 + i * 90); g.font = `600 30px ${F}`; });
+  g.fillStyle = '#111'; g.font = `900 120px ${F}`; g.textAlign = 'center'; g.fillText('$65', w / 2, 690); g.font = `600 28px ${F}`; g.fillStyle = '#777'; g.fillText('FINE DUE', w / 2, 740);
+  for (let i = 0; i < 40; i++) { g.fillStyle = '#111'; g.fillRect(70 + i * 10.5, 820, i % 3 ? 4 : 7, 110); } });
+T.glove = panel(380, 300, (g, w, h) => { g.fillStyle = '#16171b'; g.strokeStyle = '#2c2e35'; g.lineWidth = 4;
+  for (let i = 0; i < 4; i++) { rr(g, 40 + i * 62, 20 + Math.abs(i - 1.5) * 14, 56, 180, 28); g.fill(); g.stroke(); } rr(g, 30, 130, 300, 170, 60); g.fill(); g.stroke(); rr(g, 280, 90, 70, 150, 35); g.fill(); g.stroke(); });
+T.thumb = panel(260, 520, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, 0); gr.addColorStop(0, '#b27a5a'); gr.addColorStop(0.5, '#d9a07c'); gr.addColorStop(1, '#a86f50');
+  rr(g, 20, 0, 220, 520, 110); g.fillStyle = gr; g.fill(); rr(g, 60, 26, 140, 150, 60); g.fillStyle = 'rgba(255,230,215,0.65)'; g.fill(); g.strokeStyle = 'rgba(90,50,30,0.35)'; g.lineWidth = 4; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(50, 300 + i * 24); g.quadraticCurveTo(130, 290 + i * 24, 210, 300 + i * 24); g.stroke(); } });
+T.bigX = panel(700, 700, (g, w, h) => { g.shadowColor = 'rgba(238,29,82,0.8)'; g.shadowBlur = 50; cross(g, w / 2, h / 2, 250, RED, 110); g.shadowBlur = 0; cross(g, w / 2, h / 2, 250, '#ff3b6b', 70); });
+T.scan = phone((g, x, y, w, h) => { const gr = g.createLinearGradient(0, y, 0, y + h); gr.addColorStop(0, '#20242c'); gr.addColorStop(1, '#0d0f13'); g.fillStyle = gr; g.fillRect(x, y, w, h);
+  g.save(); g.translate(x + w / 2, y + 640); g.rotate(0.04); g.fillStyle = '#fff'; g.fillRect(-160, -160, 320, 320); qr(g, -140, -140, 280, 11); g.restore();
+  g.strokeStyle = YEL; g.lineWidth = 8; const c = 190, cx = x + w / 2, cy = y + 640; for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { g.beginPath(); g.moveTo(cx + sx * c, cy + sy * (c - 60)); g.lineTo(cx + sx * c, cy + sy * c); g.lineTo(cx + sx * (c - 60), cy + sy * c); g.stroke(); }
+  rr(g, x + 26, y + 150, w - 52, 210, 34); g.fillStyle = 'rgba(245,245,247,0.97)'; g.fill(); g.fillStyle = '#666'; g.font = `600 26px ${F}`; g.textAlign = 'left'; g.fillText('QR CODE · OPEN IN BROWSER', x + 60, y + 205);
+  rr(g, x + 52, y + 230, w - 104, 66, 12); g.fillStyle = 'rgba(255,214,0,0.45)'; g.fill(); g.fillStyle = '#111'; g.font = `800 36px ${F}`; g.fillText('pay-citypark-secure.co', x + 66, y + 276);
+  g.fillStyle = RED; g.font = `800 28px ${F}`; g.fillText('✕  Not the city. Not the app.', x + 60, y + 336); });
+T.form = phone((g, x, y, w, h) => { g.fillStyle = '#fff'; g.fillRect(x, y, w, h); g.fillStyle = '#e11d48'; g.fillRect(x, y, w, 230); g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = `900 46px ${F}`; g.fillText('SCAN TO PAY', x + w / 2, y + 170);
+  g.textAlign = 'left'; ['Card number', 'Expiry', 'CVV', 'ZIP code'].forEach((s, i) => { g.fillStyle = '#666'; g.font = `600 28px ${F}`; g.fillText(s, x + 50, y + 320 + i * 150); rr(g, x + 50, y + 340 + i * 150, w - 100, 80, 14); g.strokeStyle = '#ccc'; g.lineWidth = 3; g.stroke(); });
+  rr(g, x + 50, y + 980, w - 100, 110, 20); g.fillStyle = '#e11d48'; g.fill(); g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = `800 40px ${F}`; g.fillText('PAY $6.00', x + w / 2, y + 1050); });
+T.card = panel(640, 404, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#1e3a8a'); gr.addColorStop(1, '#0f766e'); rr(g, 0, 0, w, h, 34); g.fillStyle = gr; g.fill();
+  rr(g, 56, 120, 92, 70, 12); g.fillStyle = '#e8c766'; g.fill(); g.fillStyle = '#fff'; g.font = `600 44px ${F}`; g.fillText('4000  ••••  ••••  1234', 56, 290); g.font = `600 26px ${F}`; g.fillText('YOUR NAME', 56, 350); });
+T.lock = panel(300, 300, (g, w, h) => { g.beginPath(); g.arc(w / 2, h / 2, 140, 0, 7); g.fillStyle = RED; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 18; g.beginPath(); g.arc(w / 2, h / 2 - 20, 46, Math.PI, 0); g.stroke(); rr(g, w / 2 - 70, h / 2 - 10, 140, 100, 16); g.fillStyle = '#fff'; g.fill(); });
+T.call = phone((g, x, y, w, h) => { const gr = g.createLinearGradient(0, y, 0, y + h); gr.addColorStop(0, '#1f2937'); gr.addColorStop(1, '#0b1220'); g.fillStyle = gr; g.fillRect(x, y, w, h);
+  g.fillStyle = '#9ca3af'; g.textAlign = 'center'; g.font = `600 34px ${F}`; g.fillText('calling…', x + w / 2, y + 260); g.fillStyle = '#fff'; g.font = `800 64px ${F}`; g.fillText('Your Bank', x + w / 2, y + 340);
+  g.font = `500 30px ${F}`; g.fillStyle = '#9ca3af'; g.fillText('Number on the back of your card', x + w / 2, y + 395);
+  g.beginPath(); g.arc(x + w / 2, y + h - 200, 70, 0, 7); g.fillStyle = '#ef4444'; g.fill(); g.fillStyle = '#fff'; g.font = `800 40px ${F}`; g.fillText('End', x + w / 2, y + h - 186); });
+T.stamp = panel(560, 300, (g, w, h) => { g.translate(w / 2, h / 2); g.rotate(-0.14); g.strokeStyle = GRN; g.lineWidth = 14; rr(g, -250, -95, 500, 190, 20); g.stroke(); g.fillStyle = GRN; g.textAlign = 'center'; g.font = `900 88px ${F}`; g.fillText('REPORTED', 0, 20); g.font = `800 30px ${F}`; g.fillText('reportfraud.ftc.gov', 0, 70); });
+
+// ---------- shots: camera + panels at each storyboard key frame ----------
+const meterSet = (stk) => [ { ...T.bg, pos: [0, 300, -2600], blur: 4 }, { ...T.meter, pos: [0, 200, 0] }, { ...T.pole, pos: [0, -1100, -8] }, stk && { ...stk, pos: [0, 190, 8], rot: [0, 0, 0.045], bias: 8 } ];
+const SHOTS = {
+  1: { cam: { eye: [70, 60, 1000], target: [0, 20, 0], fov: 60, focus: 1000, aperture: 2.2 }, panels: meterSet(T.sticker), cap: ['You', 'scanned', 'a', 'QR', 'code', 'to', 'pay.'], key: ['QR', 'code'] },
+  2: { cam: { eye: [0, 0, 1650], target: [0, 0, 0], fov: 60, focus: 1650, aperture: 1.5 }, panels: [{ ...T.bg, pos: [0, 300, -2600], blur: 5 }, { ...T.paid, pos: [0, 150, 0], rot: [0, -0.08, 0] }], cap: ['It', 'said', 'payment', 'successful.'], key: ['successful.'] },
+  3: { cam: { eye: [0, 0, 1650], target: [0, 0, 0], fov: 60, focus: 1500, aperture: 2.2 }, panels: [{ ...T.bg, pos: [0, 300, -2600], blur: 5 }, { ...T.paid, pos: [-60, 260, -300], rot: [0, -0.08, 0], light: 0.55 }, { ...T.ticket, pos: [30, 120, 120], rot: [0, 0.05, -0.05] }], cap: ['Then', 'a', 'ticket', 'showed', 'up', 'anyway.'], key: ['ticket'] },
+  4: { cam: { eye: [-330, 260, 1750], target: [0, 120, 0], fov: 60, focus: 1750, aperture: 1.4 }, panels: [...meterSet(null), { ...T.stickerPeel, pos: [70, 130, 60], rot: [0.05, -0.35, 0.22], bias: 8 }, { ...T.glove, pos: [250, 40, 110], rot: [0, -0.25, -0.5], bias: 20 }], cap: ['It', 'was', 'a', 'sticker', 'over', 'the', 'real', 'one.'], key: ['sticker'] },
+  5: { cam: { eye: [0, 120, 1250], target: [0, 100, 0], fov: 60, focus: 1250, aperture: 2.5 }, panels: [...meterSet(T.sticker).map(p => p && ({ ...p, light: 0.55 })), { ...T.bigX, pos: [0, 190, 300], bias: 600 }], cap: ['But', 'wait.', 'Stop.'], key: ['Stop.'] },
+  6: { cam: { eye: [40, 110, 980], target: [20, 80, 0], fov: 60, focus: 980, aperture: 2.4 }, panels: [...meterSet(T.sticker), { ...T.edge, pos: [0, 190, 12], rot: [0, 0, 0.045], bias: 12 }, { ...T.thumb, pos: [190, -40, 60], rot: [0.2, -0.3, 0.55], bias: 30 }], cap: ['A', 'sticker', 'has', 'an', 'edge.'], key: ['edge.'], follow: true },
+  7: { cam: { eye: [0, 0, 1650], target: [0, 0, 0], fov: 60, focus: 1650, aperture: 1.6 }, panels: [...meterSet(T.sticker).map(p => p && ({ ...p, pos: [p.pos[0] + 120, p.pos[1] + 200, p.pos[2] - 900], light: 0.6 })), { ...T.scan, pos: [0, 150, 0], rot: [0, 0.06, 0] }], cap: ['Before', 'you', 'tap,', 'read', 'the', 'link.'], key: ['link.'] },
+  8: { cam: { eye: [0, 0, 1650], target: [0, 0, 0], fov: 60, focus: 1650, aperture: 1.6 }, panels: [{ ...T.bg, pos: [0, 300, -2600], blur: 5 }, { ...T.form, pos: [-40, 220, -150], rot: [0, 0.1, 0], light: 0.8 }, { ...T.card, pos: [60, -120, 180], rot: [-0.25, -0.15, 0.18], bias: 20 }, { ...T.lock, pos: [0, 330, 260], bias: 500 }], cap: ['Never', 'type', 'your', 'card', 'in', 'there.'], key: ['card'] },
+  9: { cam: { eye: [0, 0, 1650], target: [0, 0, 0], fov: 60, focus: 1650, aperture: 1.6 }, panels: [{ ...T.bg, pos: [0, 300, -2600], blur: 5 }, { ...T.call, pos: [0, 160, 0], rot: [0, -0.06, 0] }, { ...T.stamp, pos: [30, 20, 200], bias: 500 }], cap: ['Already', 'paid?', 'Call', 'your', 'bank.'], key: ['bank.'] },
+  10: { end: true },
+};
+
+function caption(words, key, y) {
+  ctx.textBaseline = 'middle'; ctx.font = `900 88px ${F}`; const gap = 22; const lines = [[]]; let lw = 0;
+  for (const w of words) { const ww = ctx.measureText(w).width; if (lw + ww > W - 120 && lines.at(-1).length) { lines.push([]); lw = 0; } lines.at(-1).push(w); lw += ww + gap; }
+  lines.forEach((ln, li) => { const tot = ln.reduce((s, w) => s + ctx.measureText(w).width, 0) + gap * (ln.length - 1); let x = (W - tot) / 2; const yy = y + li * 108;
+    for (const w of ln) { ctx.lineJoin = 'round'; ctx.lineWidth = 14; ctx.strokeStyle = '#000'; ctx.strokeText(w, x, yy); ctx.fillStyle = key.includes(w) ? YEL : '#fff'; ctx.fillText(w, x, yy); x += ctx.measureText(w).width + gap; } });
+}
+function followPill(done) {   // the house mid-video ask
+  const cx = W / 2, cy = H * 0.17, bw = 520, bh = 140; rr(ctx, cx - bw / 2, cy - bh / 2, bw, bh, 40); ctx.fillStyle = done ? '#3c3c48' : RED; ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.font = `900 64px ${F}`; ctx.textBaseline = 'middle'; const s = done ? 'Following' : '+ Follow'; ctx.fillText(s, cx - ctx.measureText(s).width / 2, cy);
+  ctx.font = `900 40px ${F}`; const sub = 'for the next trap'; ctx.lineWidth = 10; ctx.strokeStyle = '#000'; ctx.strokeText(sub, cx - ctx.measureText(sub).width / 2, cy + bh / 2 + 46); ctx.fillText(sub, cx - ctx.measureText(sub).width / 2, cy + bh / 2 + 46);
+}
+function endCard() {
+  const gr = ctx.createRadialGradient(W / 2, H * 0.42, 50, W / 2, H * 0.42, 1100); gr.addColorStop(0, '#1b2140'); gr.addColorStop(1, '#05060a'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+  // logo: a phone outline with a shield tick, then the wordmark
+  ctx.save(); ctx.translate(W / 2, H * 0.30); rr(ctx, -95, -170, 190, 340, 34); ctx.lineWidth = 14; ctx.strokeStyle = '#fff'; ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(0, -80); ctx.lineTo(62, -55); ctx.lineTo(55, 30); ctx.quadraticCurveTo(30, 85, 0, 100); ctx.quadraticCurveTo(-30, 85, -55, 30); ctx.lineTo(-62, -55); ctx.closePath(); ctx.fillStyle = YEL; ctx.fill();
+  ctx.strokeStyle = '#111'; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-24, 8); ctx.lineTo(-4, 30); ctx.lineTo(30, -16); ctx.stroke(); ctx.restore();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#fff'; ctx.font = `900 110px ${F}`; ctx.fillText('Phoneverse', W / 2, H * 0.445);
+  ctx.font = `600 44px ${F}`; ctx.fillStyle = '#aab'; ctx.fillText('One phone trap a day.', W / 2, H * 0.50);
+  const cy = H * 0.60; rr(ctx, W / 2 - 300, cy - 75, 600, 150, 44); ctx.fillStyle = RED; ctx.fill(); ctx.fillStyle = '#fff'; ctx.font = `900 70px ${F}`; ctx.fillText('+ Follow', W / 2, cy);
+  ctx.beginPath(); ctx.arc(W / 2 + 190, cy + 70, 44, 0, 7); ctx.fillStyle = 'rgba(240,200,170,0.95)'; ctx.fill();
+  ctx.font = `900 60px ${F}`; ctx.lineWidth = 12; ctx.strokeStyle = '#000'; const L1 = 'Send this to whoever', L2 = 'pays for parking.';
+  for (const [s, y, c] of [[L1, H * 0.74, '#fff'], [L2, H * 0.74 + 78, YEL]]) { ctx.strokeText(s, W / 2, y); ctx.fillStyle = c; ctx.fillText(s, W / 2, y); }
+  ctx.font = `600 34px ${F}`; ctx.fillStyle = '#8890a6'; ctx.fillText('Next: the "toll road" text that empties accounts', W / 2, H * 0.86);
+}
+function render(n) {
+  const s = SHOTS[n]; ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, W, H);
+  if (s.end) { endCard(); return; }
+  ctx.drawImage(S3.render(s.panels, { ...s.cam, fog: { near: 2600, far: 7000, color: [0.02, 0.025, 0.05] }, floorY: -1300 }), 0, 0);
+  const v = ctx.createRadialGradient(W / 2, H / 2, 500, W / 2, H / 2, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.55)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  if (s.follow) followPill(false);
+  caption(s.cap, s.key, H * 0.70);
+}
+window.ready = document.fonts.load(`900 88px ${F}`).catch(() => {}).then(() => { render(SHOT); return true; });
+</script></body></html>
