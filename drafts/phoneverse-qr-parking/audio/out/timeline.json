@@ -1,0 +1,34 @@
+[
+ {
+  "id": "L01",
+  "who": "NARR",
+  "text": "You paid for parking with a QR code.",
+  "start": 0.25,
+  "end": 3.025,
+  "lips": "OFF"
+ },
+ {
+  "id": "L02",
+  "who": "NARR",
+  "text": "It said payment successful.",
+  "start": 3.625,
+  "end": 5.85,
+  "lips": "OFF"
+ },
+ {
+  "id": "L03",
+  "who": "NARR",
+  "text": "Then a ticket showed up anyway. The city never got a single cent.",
+  "start": 6.75,
+  "end": 11.475,
+  "lips": "OFF"
+ },
+ {
+  "id": "L04",
+  "who": "NARR",
+  "text": "That code wasn't the city's. It was a sticker, slapped over the real one.",
+  "start": 12.375,
+  "end": 17.325,
+  "lips": "OFF"
+ }
+]
