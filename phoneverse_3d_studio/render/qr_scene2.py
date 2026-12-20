@@ -267,7 +267,7 @@ def stm_cards(t, camp=None):
     pp = ch + F * 0.32 + R * 0.06 + Vector((0, 0, 0.12)); hold(STM, "R", DPH, pp, hd + Vector((0, 0, 0.02)))
     hand_to(STM, "L", pp - R * 0.09 + Vector((0, 0, -0.03)), (0, 0, -0.5))
     p_ = ramp(t, T_STRANGER + 0.1, W("L06", "card") + 0.2); show(DPH_TX, f"stolen{int(p_ * 20)}", lambda: UI.stolen(p_))
-    look_at(STM, DPH.location, 0.9); bpy.context.view_layer.update(); wear_head(HOOD, STM, 0.08)
+    look_at(STM, DPH.location, 0.9); bpy.context.view_layer.update()     # no hood here: the lens sits by his head, it would fill the frame
 
 # ---------------------------------------------------------------- shots: (id, t0, t1, action, camera)
 def cam_of(p, tg, lens, foc): return p, tg, lens, foc
