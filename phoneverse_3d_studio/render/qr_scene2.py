@@ -5,7 +5,7 @@ camera, so no lip sync). The QR and the payment UI exist only on the phone scree
 
 Set: one night street. Road along X (y<0), kerb at y=0, pavement to a brick wall at y=3. A pay station by the kerb with
 the city's sign; a sticker over it. The driver's car parked at the kerb. One streetlight.
-Cast (new for this video): the DRIVER (Male_Adult_03, facial) and the STICKER MAN (Male_Adult_01, hood up, face unseen).
+Cast: YOU, the page's main character (Female_Adult_01, the lady in the pink dress), as the driver; and the STICKER MAN (Male_Adult_01, hood up, face unseen).
 
   .venv/bin/python render/qr_scene.py --test            # one still per shot -> build/qr_test/
   .venv/bin/python render/qr_scene.py --frames 0 430    # a range (resumable) -> build/qr/NNNN.png
@@ -188,7 +188,7 @@ def tag_frame(t):
     TAG.rotation_euler = (math.radians(90), sw, math.radians(180))
 
 # ---------------------------------------------------------------- cast
-DRV = load_char("Male_Adult_03", True, "tex"); STM = load_char("Male_Adult_01", False, "tex")
+DRV = load_char("Female_Adult_01", True, "tex"); STM = load_char("Male_Adult_01", False, "tex")   # DRV is You
 HOOD = empty("hood"); sphere("hood_cap", 0.125, (0, 0.0, 0.02), mat("hoodm", (0.025, 0.025, 0.03), 0.9), seg=20, parent=HOOD); HOOD.children[0].scale = (1.0, 1.05, 0.85)
 def head_of(c): return bone_world(c["arm"], "Bip01 Head")
 D_AT = P_AT + Vector((0.02, 0.62, 0)); H_SIGN = hdg(Vector((0, -1, 0)))
@@ -197,7 +197,7 @@ D_TK = WALK1; H_TK = hdg(TK_ON - D_TK)
 
 # ---------------------------------------------------------------- per-frame action
 def driver_pay(t, camp=None):
-    drive(DRV, "DRV", D_AT, H_SIGN, "m_idle_neutral_01", t); bpy.context.view_layer.update()
+    drive(DRV, "DRV", D_AT, H_SIGN, "f_idle_neutral_01", t); bpy.context.view_layer.update()
     hd = head_of(DRV); F, R = body_frame(DRV); ch = bone_world(DRV["arm"], "Bip01 Spine2")
     up = ramp(t, 0.1, 0.85); low = ch + F * 0.28 + R * 0.12 + Vector((0, 0, -0.32)); hi = hd + F * 0.36 + R * 0.06 + Vector((0, 0, -0.12))
     hold(DRV, "R", DPH, low.lerp(hi, up), hd + Vector((0, 0, 0.02)))
@@ -211,7 +211,7 @@ def driver_pay(t, camp=None):
 def driver_ticket(t, camp=None):
     pos, h_, walking = (lambda d_: (WALK0.lerp(WALK1, d_), hdg(WALK1 - WALK0), 0 < d_ < 1))(clamp((t - T_WALK) / 1.75))
     if not walking and t > T_WALK: h_ = lerp(hdg(WALK1 - WALK0), H_TK, ramp(t, T_WALK + 1.75, T_WALK + 2.1))
-    drive(DRV, "DRV", pos, h_, "m_walk_neutral" if walking else "m_idle_neutral_01", t - T_WALK); bpy.context.view_layer.update()
+    drive(DRV, "DRV", pos, h_, "f_walk_neutral_01" if walking else "f_idle_neutral_01", t - T_WALK); bpy.context.view_layer.update()
     hd = head_of(DRV); F, R = body_frame(DRV); ch = bone_world(DRV["arm"], "Bip01 Spine2")
     DPH.location = OFFSTAGE
     if t < T_GRAB - 0.35:
@@ -228,7 +228,7 @@ def driver_ticket(t, camp=None):
     set_face(DRV, t, "DRV", [[0, "pleased", 0.4], [T_WALK + 1.8, "shock", 1.0]], lips=False)
 
 def driver_react(t, camp=None):
-    h_ = hdg(Vector((-1, 0.2, 0))); drive(DRV, "DRVR", D_TK, h_, "m_idle_neutral_01", t); bpy.context.view_layer.update()
+    h_ = hdg(Vector((-1, 0.2, 0))); drive(DRV, "DRVR", D_TK, h_, "f_idle_neutral_01", t); bpy.context.view_layer.update()
     hd = head_of(DRV); F, R = body_frame(DRV); ch = bone_world(DRV["arm"], "Bip01 Spine2")
     pp = ch + F * 0.34 + R * 0.1 + Vector((0, 0, 0.1)); hold(DRV, "R", DPH, pp, hd + Vector((0, 0, 0.02)))
     tk = ch + F * 0.34 - R * 0.02 + Vector((0, 0, -0.2)); hand_to(DRV, "L", tk, (0, 0, -0.5))
@@ -251,7 +251,7 @@ def stm_slap(t, camp=None):
     bpy.context.view_layer.update(); wear_head(HOOD, STM, 0.08)
 
 def driver_peel(t, camp=None):
-    drive(DRV, "DRVP", P_AT + Vector((0.42, 0.5, 0)), hdg(Vector((-0.55, -1, 0))), "m_idle_neutral_01", t); bpy.context.view_layer.update()
+    drive(DRV, "DRVP", P_AT + Vector((0.42, 0.5, 0)), hdg(Vector((-0.55, -1, 0))), "f_idle_neutral_01", t); bpy.context.view_layer.update()
     F, R = body_frame(DRV); ch = bone_world(DRV["arm"], "Bip01 Spine2")
     u = ramp(t, *T_PEEL); sticker_on(lerp(90, -55, u))
     c_ = sticker_corner(); reach = ramp(t, T_PEEL[0] - 0.55, T_PEEL[0])
@@ -344,7 +344,7 @@ sc.cycles.max_bounces = 4; sc.cycles.transparent_max_bounces = 8; sc.cycles.diff
 sc.render.resolution_x, sc.render.resolution_y = a.res; sc.render.fps = FPS
 if a.threads: sc.render.threads_mode = "FIXED"; sc.render.threads = a.threads
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
-for clip in ("m_idle_neutral_01", "m_walk_neutral", "m_idle_look_around_01"): bake(clip)
+for clip in ("m_idle_neutral_01", "f_idle_neutral_01", "f_walk_neutral_01"): bake(clip)
 sc.frame_set(1)
 
 def render_frame(f, path):
