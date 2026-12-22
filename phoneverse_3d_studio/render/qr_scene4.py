@@ -417,7 +417,7 @@ def c_walkup(t):               # low, behind the meter: she walks up into frame
     u = ramp(t, S["L10"] - 0.1, S["L11"]); p = P_AT + Vector((0.6, -0.35, 0.75)).lerp(Vector((0.55, -0.3, 0.9)), u)
     return cam_of(p, head_of(DRV) + Vector((0, 0, -0.35)), 26, head_of(DRV))
 def c_thumb(t):
-    u = ramp(t, S["L11"] - 0.1, S["L12"]); p = SG_C + Vector((0.18, 0.42, 0.06)).lerp(Vector((0.14, 0.36, 0.05)), u)
+    u = ramp(t, S["L11"] - 0.1, S["L12"]); p = SG_C + Vector((-0.22, 0.4, 0.1)).lerp(Vector((-0.17, 0.33, 0.08)), u)
     return cam_of(p, SG_C + Vector((0, 0, -0.02)), 36, SG_C)
 def c_edge(t):
     u = ramp(t, S["L12"] - 0.1, S["L13"]); cn = SG_C + Vector((SG_W * 0.35, 0, -SG_H * 0.45))

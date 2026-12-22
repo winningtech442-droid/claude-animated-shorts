@@ -8,7 +8,8 @@ import numpy as np
 from scipy.signal import butter, sosfilt
 
 SR = 48000
-BPM = 81.0
+import os
+BPM = float(os.environ.get('PLUCK_BPM', 81.0))
 BEAT = 60 / BPM
 E8 = BEAT / 2
 
@@ -42,6 +43,9 @@ def add(buf, a, s):
 
 # C - Am - F - G (I vi IV V), one bar each, as MIDI chord tones
 PROG = [(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [53, 57, 60]), (43, [55, 59, 62])]
+if os.environ.get('PLUCK_PROG') == 'wib':   # What If Britain bed: vi-IV-I-V, so it is not the Phoneverse tune
+    PROG = [(45, [57, 60, 64]), (41, [53, 57, 60]), (48, [55, 60, 64]), (43, [55, 59, 62])]
+TR = int(os.environ.get('PLUCK_TRANSPOSE', 0)); PROG = [(r + TR, [n + TR for n in c]) for r, c in PROG]
 # eighth-note arpeggio pattern over the chord (index into chord tones + octave)
 ARP = [0, 1, 2, 1, 3, 2, 1, 2]
 # original 2-bar melodies per chord pair (MIDI, None = rest), eighths
@@ -49,6 +53,10 @@ MEL = [
     [72, None, 76, 74, 72, None, 69, None,  69, None, 72, 71, 69, None, 67, None],
     [65, None, 69, 72, 71, None, 69, 67,    67, None, 71, None, 74, 72, 71, None],
 ]
+if os.environ.get('PLUCK_PROG') == 'wib':
+    MEL = [[69, None, 72, None, 76, 74, 72, None,  69, None, 65, 67, 69, None, None, None],
+           [67, None, 72, 74, 76, None, 79, 76,    74, None, 71, None, 67, 69, 71, None]]
+MEL = [[(n + TR) if n is not None else None for n in m] for m in MEL]
 
 
 def music(sec):

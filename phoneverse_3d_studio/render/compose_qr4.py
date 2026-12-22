@@ -120,16 +120,18 @@ def caption(img, t):
     if not c: return img
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     vis = [w for w, (a, b) in zip(c["words"], c["times"]) if t >= a - 0.02]
-    gap = 30; total = sum(d.textlength(w, font=F_CAP) for w in vis) + gap * (len(vis) - 1); x = (W - total) / 2; y = H // 2
+    FC = F_CAP; full = sum(d.textlength(w, font=F_CAP) for w in c["words"]) + 30 * (len(c["words"]) - 1)
+    if full > W - 90: FC = ImageFont.truetype(BLACK, int(128 * (W - 90) / full))      # long chunks (the web address) shrink to fit
+    gap = 30; total = sum(d.textlength(w, font=FC) for w in vis) + gap * (len(vis) - 1); x = (W - total) / 2; y = H // 2
     for w, (a, b) in zip(c["words"], c["times"]):
         if t < a - 0.02: continue
         k = min(1.0, (t - a + 0.02) / 0.12)                               # 0.12 s from blurred to sharp, a small rise
         one = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(one)
         col = (255, 214, 0) if re.sub(r"[^a-z0-9]", "", w.lower()) in KEY else (255, 255, 255)
-        od.text((x + 4, y + int(20 * (1 - k)) + 8), w, font=F_CAP, fill=(0, 0, 0, 150), anchor="lm")
-        od.text((x, y + int(20 * (1 - k))), w, font=F_CAP, fill=col + (255,), anchor="lm", stroke_width=9, stroke_fill=(0, 0, 0, 255))
+        od.text((x + 4, y + int(20 * (1 - k)) + 8), w, font=FC, fill=(0, 0, 0, 150), anchor="lm")
+        od.text((x, y + int(20 * (1 - k))), w, font=FC, fill=col + (255,), anchor="lm", stroke_width=9, stroke_fill=(0, 0, 0, 255))
         if k < 1: one = one.filter(ImageFilter.GaussianBlur(8 * (1 - k)))
-        layer = Image.alpha_composite(layer, one); x += d.textlength(w, font=F_CAP) + gap
+        layer = Image.alpha_composite(layer, one); x += d.textlength(w, font=FC) + gap
     return Image.alpha_composite(img.convert("RGBA"), layer).convert("RGB")
 
 VIG = None
