@@ -1,0 +1,24 @@
+# EP22 Beer Minutes v1.1: narrator michael (US), Alfie and Nan British. Performed by Chatterbox, with feeling.
+michael|0.75|0.4|0.15|You buy a beer in Britain today, and it costs {£4.77|four pounds seventy-seven}!
+michael|0.85|0.35|0.25|And you think, wow, beer got way too expensive!
+michael|0.7|0.4|0.1|But back in {1997|nineteen ninety-seven}, that same beer was just {£1.81|one pound eighty-one},
+michael|0.6|0.45|0.25|and people earned {£7.83|seven pounds eighty-three} an hour.
+michael|0.7|0.4|0.3|So one beer took about {14|fourteen} minutes of work.
+michael|0.8|0.35|0.25|And today? About {15|fifteen}!
+michael|0.9|0.35|0.25|That's just one minute more!
+michael|0.7|0.4|0.4|So beer is not the reason you feel broke.
+michael|1.0|0.3|0.3|But wait. Look at this!
+michael|0.7|0.4|0.25|In {1997|nineteen ninety-seven}, a home cost three and a half years of pay.
+michael|0.9|0.3|0.1|Today it costs {7.6|seven point six}!
+alfie|1.2|0.3|0.25|Seven point six years?!
+michael|0.85|0.35|0.2|That's more than double, and that's where your money is going!
+nan|0.6|0.45|0.35|Told you, love. It's the house.
+michael|0.7|0.4|0.1|So when someone tells you to stop buying beer to afford a home,
+michael|0.9|0.35|0.3|show them this chart!
+michael|0.85|0.35|0.35|Beer didn't really get expensive. Homes did!
+michael|0.7|0.4|0.15|Your friends are still blaming the beer.
+michael|1.0|0.3|0.4|You're not!
+michael|0.8|0.4|0.15|Send this to your dad who says beer was cheaper in his day, and tell him to follow me!
+michael|0.95|0.35|0.35|He's right about the price, and wrong about everything else. Classic dad!
+michael|0.8|0.4|0.25|Next, why your rent goes up faster than your pay.
+michael|0.8|0.4|0|Next time you buy a beer,

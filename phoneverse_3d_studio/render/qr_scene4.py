@@ -18,6 +18,7 @@ import rig
 from rig import *          # noqa: F401,F403
 import qr_ui as UI
 import qr_ui2 as UI2
+from PIL import Image, ImageDraw, ImageFont
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--test", action="store_true"); ap.add_argument("--frames", nargs=2, type=int); ap.add_argument("--list", nargs="*", type=int)
@@ -26,6 +27,9 @@ ap.add_argument("--out", default="build/qr4"); ap.add_argument("--shots", nargs=
 a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else None)
 TLR = json.load(open(os.path.join(EP, "timeline.json"))); S = {r["id"]: r["start"] for r in TLR}; E = {r["id"]: r["end"] for r in TLR}
 WORDS = json.load(open(os.path.join(EP, "words.json")))
+_FIT = os.path.join(EP, "..", "v4", "fit", "words.json")
+if os.path.exists(_FIT):   # v4 (emotional take): same line slots; word times from L18 on follow the new voice
+    WORDS = [w for w in WORDS if w["line"] < "L21"] + [w for w in json.load(open(_FIT)) if w["line"] >= "L21"]
 def W(line, word, end=False):
     k = lambda x: x["word"].lower().strip(".,!?'\"…–")
     h = [x for x in WORDS if x["line"] == line and k(x) == word]
@@ -69,6 +73,12 @@ def paper_mat(name, im_path, rough=0.6):
     tx = nt.nodes.new("ShaderNodeTexImage"); tx.image = bpy.data.images.load(im_path, check_existing=True)
     nt.links.new(tx.outputs["Color"], bs.inputs["Base Color"]); bs.inputs["Roughness"].default_value = rough
     return m
+def emit_img_mat(name, im_path, strength=1.3):
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree
+    for nd in list(nt.nodes): nt.nodes.remove(nd)
+    tx = nt.nodes.new("ShaderNodeTexImage"); em = nt.nodes.new("ShaderNodeEmission"); ou = nt.nodes.new("ShaderNodeOutputMaterial")
+    tx.image = bpy.data.images.load(im_path, check_existing=True); nt.links.new(tx.outputs["Color"], em.inputs["Color"])
+    em.inputs["Strength"].default_value = strength; nt.links.new(em.outputs[0], ou.inputs[0]); return m
 def cached(key, make):
     p = os.path.join(UIC, "qr_" + key + ".png")
     if not os.path.exists(p): make().save(p)
@@ -202,6 +212,50 @@ _c.data.materials.append(mat("hatred", (0.6, 0.03, 0.04), 0.8)); _c.parent = HAT
 bpy.ops.mesh.primitive_torus_add(major_radius=0.1, minor_radius=0.019, location=(0, 0, 0.0)); _t = bpy.context.active_object
 _t.data.materials.append(mat("hatwhite", (0.9, 0.9, 0.88), 0.95)); _t.parent = HAT
 sphere("hat_bob", 0.035, (0, -0.08, 0.25), mat("hatwhite2", (0.92, 0.92, 0.9), 0.95), seg=12, parent=HAT)
+MOM = load_char("Female_Adult_04", True, "tex")   # line 21: You's mom, liking and following on her own phone
+def grp(name): return empty(name)
+CARD = grp("bankcard")      # lines 6, 22: the stolen bank card itself
+box("card_body", (0.0856, 0.054, 0.0025), (0, 0, 0), mat("cardm", (0.05, 0.2, 0.62), 0.35), bevel=0.003, parent=CARD)
+box("card_chip", (0.012, 0.01, 0.001), (-0.025, 0.004, 0.0015), mat("chipm", (0.85, 0.68, 0.25), 0.3, 0.8), parent=CARD)
+box("card_strip", (0.06, 0.004, 0.001), (0.0, -0.016, 0.0015), mat("cardnum", (0.85, 0.88, 0.95), 0.5), parent=CARD)
+PARTY = grp("party")        # line 22: the scammers' Christmas party around him
+WALLDEC = grp("walldec")
+_gm = mat("treem", (0.03, 0.22, 0.07), 0.8); _TR = Vector((3.0, 2.75, 0.12))
+cyl("trunk", 0.06, 0.25, _TR + Vector((0, 0, 0.12)), mat("trunkm", (0.25, 0.14, 0.06), 0.8), parent=PARTY)
+for i, (r_, z_) in enumerate(((0.55, 0.55), (0.42, 0.95), (0.28, 1.3))):
+    bpy.ops.mesh.primitive_cone_add(vertices=20, radius1=r_, radius2=0.02, depth=0.6, location=_TR + Vector((0, 0, z_))); _o = bpy.context.active_object
+    _o.data.materials.append(_gm); _o.parent = PARTY
+sphere("star", 0.06, _TR + Vector((0, 0, 1.66)), emit_mat("starm", (1.0, 0.85, 0.3), 25), parent=PARTY)
+_bulbs = [emit_mat(f"bulb{i}", c_, 30) for i, c_ in enumerate(((1, 0.15, 0.1), (1, 0.8, 0.2), (0.2, 1, 0.3), (0.2, 0.4, 1)))]
+for i in range(26):
+    a_ = i * 2.4; z_ = 0.3 + i * 0.045; r_ = 0.56 - z_ * 0.33
+    sphere(f"tb{i}", 0.022, _TR + Vector((r_ * math.cos(a_), r_ * math.sin(a_), z_)), _bulbs[i % 4], seg=8, parent=PARTY)
+for i in range(30):          # a string of lights along the wall
+    x_ = 2.4 + i * 0.15; sphere(f"wl{i}", 0.03, Vector((x_, 2.96, 1.75 - 0.12 * math.sin((i % 10) / 9 * math.pi))), _bulbs[i % 4], seg=8, parent=WALLDEC)
+for i, (dx, dy, sz, c_) in enumerate(((-0.45, -0.25, 0.22, (0.7, 0.05, 0.08)), (0.35, -0.3, 0.18, (0.1, 0.4, 0.15)), (0.0, -0.5, 0.15, (0.85, 0.7, 0.2)), (0.6, 0.05, 0.25, (0.15, 0.2, 0.6)))):
+    box(f"gift{i}", (sz, sz, sz * 0.8), _TR + Vector((dx, dy, sz * 0.4)), mat(f"giftm{i}", c_, 0.5), parent=PARTY)
+    box(f"ribbon{i}", (sz + 0.005, 0.03, sz * 0.8 + 0.005), _TR + Vector((dx, dy, sz * 0.4)), mat(f"ribm{i}", (0.95, 0.9, 0.8), 0.4), parent=PARTY)
+_ban = cached("partybanner", lambda: (lambda im: (ImageDraw.Draw(im).text((40, 30), "XMAS PARTY", fill=(255, 230, 120), font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 150)), im)[1])(Image.new("RGB", (1024, 220), (150, 15, 25))))
+_bp = plane("banner", 1.6, 0.34, emit_img_mat("banm", _ban, 1.0), WALLDEC, (3.5, 2.99, 2.05)); _bp.rotation_euler = (math.radians(90), 0, math.radians(180))
+PARTY.location = OFFSTAGE; WALLDEC.location = OFFSTAGE
+LOST = grp("lost")           # line 23: last year, her card drops into the snow
+_LP = Vector((-1.2, 1.1, 0.12)); LOSTCARD = grp("lostcard")
+box("lc_body", (0.0856, 0.054, 0.0025), (0, 0, 0), mat("cardm2", (0.55, 0.1, 0.45), 0.35), bevel=0.003, parent=LOSTCARD)
+box("lc_chip", (0.012, 0.01, 0.001), (-0.025, 0.004, 0.0015), mat("chipm2", (0.85, 0.68, 0.25), 0.3, 0.8), parent=LOSTCARD)
+_snm = mat("snowm", (0.95, 0.96, 1.0), 0.9); _rng = __import__("random").Random(23); SNOW = []
+for i in range(90):
+    o_ = sphere(f"sn{i}", _rng.uniform(0.006, 0.014), (0, 0, 0), _snm, seg=6, parent=LOST); SNOW.append((o_, _rng.uniform(-1.2, 1.2), _rng.uniform(-0.6, 1.2), _rng.uniform(0, 1.6), _rng.uniform(0.25, 0.5)))
+for i in range(40):          # settled snow: flattened flakes on the pavement
+    o_ = sphere(f"drift{i}", _rng.uniform(0.02, 0.06), _LP + Vector((_rng.uniform(-0.8, 0.8), _rng.uniform(-0.4, 0.8), 0.0)), _snm, seg=8, parent=LOST); o_.scale = (1, 1, 0.15)
+LOST.location = OFFSTAGE
+GANTRY = grp("gantry")       # line 24: the toll road
+_gx = -7.5; _gpm = mat("gantrym", (0.35, 0.37, 0.4), 0.4, 0.6)
+for y_ in (-7.2, -0.35): tube(f"gpost{y_}", (_gx, y_, 0), (_gx, y_, 5.8), 0.12, _gpm, parent=GANTRY)
+box("gbeam", (0.3, 7.2, 0.5), (_gx, -3.8, 5.6), _gpm, parent=GANTRY)
+_tsign = cached("tollsign", lambda: (lambda im: (ImageDraw.Draw(im).text((60, 40), "TOLL ROAD", fill=(255, 255, 255), font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 180)), ImageDraw.Draw(im).text((70, 260), "PAY BY PLATE  ·  NO CASH", fill=(255, 220, 90), font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 80)), im)[2])(Image.new("RGB", (1400, 400), (20, 90, 55))))
+_ts = plane("tollsign", 3.4, 0.97, emit_img_mat("tollsignm", _tsign, 1.3), GANTRY, (_gx + 0.17, -3.8, 5.3)); _ts.rotation_euler = (math.radians(90), 0, math.radians(90))
+for i in range(3): box(f"cam{i}", (0.2, 0.15, 0.15), (_gx + 0.1, -5.6 + i * 1.8, 5.25), mat("camm", (0.1, 0.1, 0.12), 0.4), parent=GANTRY)
+GANTRY.location = OFFSTAGE
 def head_of(c): return bone_world(c["arm"], "Bip01 Head")
 D_AT = P_AT + Vector((0.02, 0.62, 0)); H_SIGN = hdg(Vector((0, -1, 0)))
 WALK0, WALK1 = Vector((2.2, 1.3, 0)), Vector((-0.3, 0.28, 0))     # back to the car
@@ -277,7 +331,8 @@ def stm_cards(t, camp=None):
     drive(STM, "STMC", STR_AT, H_STR, "m_idle_neutral_01", t); bpy.context.view_layer.update()
     hd = head_of(STM); F, R = body_frame(STM); ch = bone_world(STM["arm"], "Bip01 Spine2")
     pp = ch + F * 0.32 + R * 0.06 + Vector((0, 0, 0.12)); hold(STM, "R", DPH, pp, hd + Vector((0, 0, 0.02)))
-    hand_to(STM, "L", pp - R * 0.09 + Vector((0, 0, -0.03)), (0, 0, -0.5))
+    n_, up_, axR_ = phone_frame(DPH); cp = DPH.location - axR_ * 0.075 - up_ * 0.03 + n_ * 0.012
+    CARD.location = cp; CARD.rotation_euler = DPH.rotation_euler.copy(); hand_to(STM, "L", cp - axR_ * 0.035 - n_ * 0.02, (0, 0, -0.5))
     p_ = ramp(t, T_STRANGER + 0.1, W("L06", "card") + 0.2); show(DPH_TX, f"stolen{int(p_ * 20)}", lambda: UI.stolen(p_))
     look_at(STM, DPH.location, 0.9); bpy.context.view_layer.update()     # no hood here: the lens sits by his head, it would fill the frame
 
@@ -396,7 +451,7 @@ def a_gosh(t, camp=None):      # facepalm on "Gosh"
     hand_to(DRV, "L", (ch - R * 0.2 + Vector((0, 0, -0.4))).lerp(hd + F * 0.12 + Vector((0, 0, 0.06)), k), (0, 0, -0.5) if k < 0.5 else (0, 0, 0.6), fingers=(R if k > 0.5 else None), across=Vector((0, 0, 1)))
     hand_to(DRV, "R", ch + R * 0.2 + Vector((0, 0, -0.4)), (0, 0, -0.4))
 def a_toll(t, camp=None):
-    p_ = ramp(t, S["L24"] + 0.2, E["L24"]); you_hold(t, camp, D_TK, hdg(Vector((-1, 0.2, 0))), (f"toll{int(p_ * 30)}", lambda: UI2.toll_text(p_)))
+    p_ = ramp(t, Wn("L24", "text", 0), Wn("L24", "empties", 0)); you_hold(t, camp, D_TK, hdg(Vector((-1, 0.2, 0))), (f"toll{int(p_ * 30)}", lambda: UI2.toll_text(p_)))
 def a_loop(t, camp=None):      # back to the opening: she raises her phone at the meter (the loop to "You paid $12...")
     driver_pay(t - S["L25"] + 0.6, camp)
 
@@ -443,9 +498,49 @@ def c_neighbor(t):             # side-on: the neighbour scanning, You just behin
 def c_xmas_wide(t):            # behind the scammer: the Santa hat, the phone; no face
     u = ramp(t, S["L22"] - 0.1, Wn("L22", "christmas", 0)); hd = head_of(STM); F, R = body_frame(STM)
     return cam_of(hd - F * lerp(0.9, 0.7, u) + R * 0.35 + Vector((0, 0, 0.2)), hd + F * 0.2 + Vector((0, 0, -0.15)), 30, hd)
+def c_xmas_party(t):           # close on his phone and the card, the lit tree behind
+    u = ramp(t, Wn("L22", "christmas", 0) - 0.1, S["L23"]); hd = head_of(STM); F, R = body_frame(STM)
+    return cam_of(hd - F * lerp(0.55, 0.45, u) + R * 0.32 + Vector((0, 0, 0.05)), DPH.location + Vector((0, 0, 0.02)), 30, DPH.location)
 def c_loop(t):                 # mirrors the opening rush (the loop back to line 1)
     u = 1 - (1 - ramp(t, S["L25"] - 0.1, T_END)) ** 2; hd = head_of(DRV)
     return cam_of(Vector((3.0, 1.8, 0.9)).lerp(Vector((1.05, 1.55, 1.45)), u), hd + Vector((-0.05, -0.32, -0.22)), lerp(28, 32, u), hd)
+
+def a_xmas_party(t, camp=None):
+    a_xmas(t, camp); F, R = body_frame(STM); cp_ = camp if camp is not None else head_of(STM) - F
+    d_ = head_of(STM) - cp_; d_.z = 0; d_.normalize(); r_ = Vector((d_.y, -d_.x, 0)); tg = cp_ + d_ * 3.2 + r_ * 1.0
+    PARTY.location = Vector((tg.x - _TR.x, tg.y - _TR.y, 0)); WALLDEC.location = Vector((0, 0, 0))
+MOM_AT = Vector((-4.6, 1.9, 0)); H_MOM = hdg(Vector((0.5, -1, 0)))
+def a_mom(t, camp=None):      # line 21: Mom on her phone: a heart on "like", Follow -> Following on "follow"
+    drive(MOM, "MOM", MOM_AT, H_MOM, "f_idle_neutral_01", t); bpy.context.view_layer.update()
+    hd = head_of(MOM); F, R = body_frame(MOM); ch = bone_world(MOM["arm"], "Bip01 Spine2")
+    hold(MOM, "R", DPH, ch + F * 0.3 + R * 0.08 + Vector((0, 0, 0.06)), hd + Vector((0, 0, 0.02)))
+    tl_ = Wn("L21", "like", 0); fo = Wn("L21", "follow", 0); p_ = 0.1 if t < tl_ - 0.1 else (0.3 if t < fo else min(1.0, 0.62 + (t - fo) * 0.6))
+    show(DPH_TX, f"mom{int(p_ * 40)}", lambda: UI2.mom_like(p_))
+    tap = ramp(t, tl_ - 0.25, tl_) * (1 - ramp(t, tl_ + 0.1, tl_ + 0.35)) + ramp(t, fo - 0.25, fo) * (1 - ramp(t, fo + 0.1, fo + 0.35))
+    hand_to(MOM, "L", ch - R * 0.2 + Vector((0, 0, -0.4)), (0, 0, -0.4))
+    look_at(MOM, DPH.location, 0.9); set_face(MOM, t, "MOM", [[0, "pleased", 0.6], [tl_, "pleased", 1.0]], lips=False)
+def c_mom_face(t):
+    u = ramp(t, Wn("L21", "tell", 0), Wn("L21", "like", 0)); hd = head_of(MOM); F, R = body_frame(MOM)
+    return cam_of(hd + F * lerp(1.1, 0.85, u) + R * 0.25 + Vector((0, 0, -0.15)), hd + Vector((0, 0, -0.25)), 30, hd)
+T_LOST = Wn("L23", "lost", 0)
+def a_lost(t, camp=None):     # line 23, "last year": her card slips from her pocket into the snow as she walks on
+    LOST.location = Vector((0, 0, 0)); k = ramp(t, T_LOST - 0.05, T_LOST + 0.45)
+    LOSTCARD.location = _LP + Vector((0.05, 0.1, lerp(0.85, 0.004, k * k))); LOSTCARD.rotation_euler = (math.radians(lerp(70, 0, k)), math.radians(lerp(30, 0, k)), math.radians(lerp(0, 25, k)))
+    for o_, x_, y_, z0, v_ in SNOW: o_.location = _LP + Vector((x_ + 0.05 * math.sin(t * 2 + z0 * 7), y_, (z0 - v_ * (t - T_LOST)) % 1.6))
+    w_ = ramp(t, T_LOST - 0.4, T_LOST + 1.6); pos = (_LP + Vector((0.6, 0.15, -0.12))).lerp(_LP + Vector((-1.4, 0.15, -0.12)), w_)
+    drive(DRV, "DRVL", pos, hdg(Vector((-1, 0, 0))), "f_walk_neutral_01", t); bpy.context.view_layer.update()
+    F, R = body_frame(DRV); ch = bone_world(DRV["arm"], "Bip01 Spine2")
+    for sd, s_ in (("L", -1), ("R", 1)): hand_to(DRV, sd, ch + R * 0.2 * s_ + Vector((0, 0, -0.4)), (0, 0, -0.4))
+def c_lost(t):
+    u = ramp(t, T_LOST - 0.1, S["L24"]); c_ = _LP + Vector((0.05, 0.1, 0.0))
+    return cam_of(c_ + Vector((0.32, -0.42, 0.14)).lerp(Vector((0.25, -0.33, 0.11)), u), c_ + Vector((-0.06, 0.12, 0.09)), 30, c_)
+def a_tollroad(t, camp=None):  # line 24: the toll gantry, a car passing under it
+    GANTRY.location = Vector((0, 0, 0)); CAR2.location = Vector((lerp(-1.0, -13.0, ramp(t, S["L24"] - 0.1, Wn("L24", "text", 0))), -2.6, 0))
+def c_tollroad(t):
+    u = ramp(t, S["L24"] - 0.1, Wn("L24", "text", 0))
+    return cam_of(Vector((1.5, -3.6, 1.3)).lerp(Vector((0.6, -3.6, 1.6)), u), Vector((-7.5, -3.8, 3.8)), 24, Vector((-7.5, -3.8, 4)))
+def a_drain(t, camp=None):
+    p_ = ramp(t, Wn("L24", "empties", 0) - 0.1, S["L25"] - 0.15); you_hold(t, camp, D_TK, hdg(Vector((-1, 0.2, 0))), (f"drain{int(p_ * 40)}", lambda: UI2.bank_drain(p_)), face=[[0, "dread", 1.0]])
 
 SHOTS = [("rush", -1, 1.35, driver_pay, c_rush), ("ots", 1.35, T_PAID[0], driver_pay, c_ots),
          ("screen", T_PAID[0], T_SLAPSHOT, driver_pay, c_screen), ("slap", T_SLAPSHOT, T_PEELSHOT, stm_slap, c_slap),
@@ -468,11 +563,15 @@ SHOTS = [("rush", -1, 1.35, driver_pay, c_rush), ("ots", 1.35, T_PAID[0], driver
          ("neighbor", S["L19"] - 0.1, S["L20"] - 0.1, a_neighbor, c_neighbor),
          ("notyou", S["L20"] - 0.1, S["L21"] - 0.1, a_notyou, c_face(S["L20"] - 0.1, S["L21"], 0.8, 0.68)),
          ("share_ots", S["L21"] - 0.1, Wn("L21", "tell", 0) - 0.05, a_share, c_ots2(S["L21"], Wn("L21", "tell", 0))),
-         ("share", Wn("L21", "tell", 0) - 0.05, S["L22"] - 0.1, a_share, c_phone(Wn("L21", "tell", 0), S["L22"])),
-         ("xmas_wide", S["L22"] - 0.1, Wn("L22", "christmas", 0) - 0.1, a_xmas, c_xmas_wide),
-         ("xmas", Wn("L22", "christmas", 0) - 0.1, S["L23"] - 0.1, a_xmas, c_cards),
-         ("gosh", S["L23"] - 0.1, S["L24"] - 0.1, a_gosh, c_face(S["L23"] - 0.1, S["L24"], 0.95, 0.8)),
-         ("toll", S["L24"] - 0.1, S["L25"] - 0.1, a_toll, c_phone(S["L24"], S["L25"])),
+         ("mom_face", Wn("L21", "tell", 0) - 0.05, Wn("L21", "like", 0) - 0.15, a_mom, c_mom_face),
+         ("mom_phone", Wn("L21", "like", 0) - 0.15, S["L22"] - 0.1, a_mom, c_phone(Wn("L21", "like", 0), S["L22"], 0.26, 0.21)),
+         ("xmas_wide", S["L22"] - 0.1, Wn("L22", "christmas", 0) - 0.1, a_xmas_party, c_xmas_wide),
+         ("xmas", Wn("L22", "christmas", 0) - 0.1, S["L23"] - 0.1, a_xmas_party, c_xmas_party),
+         ("gosh", S["L23"] - 0.1, T_LOST - 0.1, a_gosh, c_face(S["L23"] - 0.1, T_LOST, 0.95, 0.8)),
+         ("lost", T_LOST - 0.1, S["L24"] - 0.1, a_lost, c_lost),
+         ("tollroad", S["L24"] - 0.1, Wn("L24", "text", 0) - 0.1, a_tollroad, c_tollroad),
+         ("toll", Wn("L24", "text", 0) - 0.1, Wn("L24", "empties", 0) - 0.1, a_toll, c_phone(Wn("L24", "text", 0), Wn("L24", "empties", 0))),
+         ("drain", Wn("L24", "empties", 0) - 0.1, S["L25"] - 0.1, a_drain, c_phone(Wn("L24", "empties", 0), S["L25"], 0.25, 0.2)),
          ("loop", S["L25"] - 0.1, T_END + 1, a_loop, c_loop)]
 def shot_at(t):
     for sh in SHOTS:
@@ -481,7 +580,8 @@ def shot_at(t):
 
 def set_frame(t, camp=None):
     rig.T_NOW = t; name, _, _, act, _ = shot_at(t)
-    for c in (DRV, STM, NB): place_arm(c, OFFSTAGE, 0)
+    for c in (DRV, STM, NB, MOM): place_arm(c, OFFSTAGE, 0)
+    CARD.location = OFFSTAGE; PARTY.location = OFFSTAGE; WALLDEC.location = OFFSTAGE; LOST.location = OFFSTAGE; GANTRY.location = OFFSTAGE
     HAT.location = OFFSTAGE; HOOD.location = OFFSTAGE; TICKET.location = OFFSTAGE; DPH.location = OFFSTAGE
     sticker_on(90)
     CAR2.location = Vector((lerp(9.0, -12.0, clamp(t / 0.75)), -2.6, 0)) if t < 0.75 else OFFSTAGE
@@ -499,7 +599,7 @@ fill = bpy.data.objects.new("cam_fill", fill_d); col.objects.link(fill); fill.pa
 def set_cam(t):
     name = shot_at(t)[0]; p, tg, lens, foc = shot_at(t)[4](t)
     cam.location = p; cam.rotation_euler = (tg - p).to_track_quat("-Z", "Y").to_euler(); cam.data.lens = lens
-    cam.data.dof.focus_distance = max(0.03, (foc - p).length); CLOSE = ("bank", "screen", "peel", "cards", "delete", "thumb", "edge", "link", "city", "report", "same3", "share", "xmas", "toll")
+    cam.data.dof.focus_distance = max(0.03, (foc - p).length); CLOSE = ("bank", "screen", "peel", "cards", "delete", "thumb", "edge", "link", "city", "report", "same3", "share", "xmas", "toll", "mom_phone", "drain", "lost")
     cam.data.dof.aperture_fstop = 4.0 if name in CLOSE else 2.4
     fill_d.energy = 25 if name in CLOSE else 110
     return name

@@ -8,7 +8,7 @@ import os, re, json, glob, subprocess, sys, math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-EP = os.path.join(ROOT, "..", "drafts", "phoneverse-qr-parking", "audio", "v3")
+EP = os.path.join(ROOT, "..", "drafts", "phoneverse-qr-parking", "audio", "v4", "fit")   # v4: the emotional Chatterbox take, fitted to the v3 slots
 SRC = os.path.join(ROOT, "build", "qr4"); DST = os.path.join(ROOT, "build", "qr4_comp"); os.makedirs(DST, exist_ok=True)
 FPS = 24; W, H = 1080, 1920; T_END = 60.95; NF = int(round(T_END * FPS))
 BLACK = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
@@ -54,9 +54,13 @@ CHIPS = [   # (t0, t1, text, colour) : the second line of information, top third
     (S["L16"], S["L17"] - 0.1, "ALREADY PAID? CALL YOUR BANK", (30, 150, 80)),
     (S["L17"], S["L18"] - 0.1, "REPORT IT", (30, 150, 80)),
     (S["L19"], S["L20"] - 0.1, "STILL SCANNING", (205, 35, 45)),
-    (S["L21"], S["L22"] - 0.1, "SEND TO MOM", (30, 30, 36)),
+    (S["L21"], Wt("L21", "tell"), "SEND TO MOM", (30, 30, 36)),
+    (Wt("L21", "tell"), S["L22"] - 0.1, "MOM: LIKE + FOLLOW", (30, 150, 80)),
+    (Wt("L22", "scammers"), Wt("L22", "christmas"), "THE SCAMMERS' PARTY", (205, 35, 45)),
     (Wt("L22", "christmas"), S["L23"] - 0.1, "SCAMMER XMAS FUND", (205, 35, 45)),
-    (S["L24"], S["L25"] - 0.1, "NEXT: THE TOLL TEXT SCAM", (30, 30, 36))]
+    (Wt("L23", "lost"), S["L24"] - 0.1, "LAST YEAR", (30, 30, 36)),
+    (S["L24"], Wt("L24", "empties"), "NEXT: THE TOLL TEXT SCAM", (30, 30, 36)),
+    (Wt("L24", "empties"), S["L25"] - 0.1, "ACCOUNT EMPTIED", (205, 35, 45))]
 F_CHIP = ImageFont.truetype(BLACK, 52)
 def chip(img, t):
     c = next((c for c in CHIPS if c[0] <= t < c[1]), None)
@@ -151,10 +155,21 @@ def flashback(img, t):
     d.text((W / 2, 335), "EARLIER THAT NIGHT", font=F_TAG, fill=(255, 255, 255), anchor="mm")
     return img
 
+def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
+def stopwatch(img, t):       # line 10, "takes ten seconds": a stopwatch counts 10 -> 0 over the check
+    t0 = Wt("L10", "ten") - 0.2; t1 = S["L12"] + 0.5
+    if not (t0 <= t < t1): return img
+    k = clamp((t - t0) / 0.25); out = 1 - clamp((t - t1 + 0.25) / 0.25); left = 10 - 10 * clamp((t - t0 - 0.3) / (t1 - t0 - 0.6))
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay); r = int(120 * (0.6 + 0.4 * k)); cx, cy = W - 190, 420
+    a = int(255 * out)
+    d.ellipse((cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14), fill=(20, 20, 26, a)); d.rectangle((cx - 18, cy - r - 46, cx + 18, cy - r - 12), fill=(20, 20, 26, a))
+    d.pieslice((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * left / 10, fill=(30, 150, 80, a)); d.ellipse((cx - r + 26, cy - r + 26, cx + r - 26, cy + r - 26), fill=(255, 255, 255, a))
+    d.text((cx, cy), f"{math.ceil(left - 1e-6)}s", font=ImageFont.truetype(BLACK, int(r * 0.75)), fill=(20, 20, 26, a), anchor="mm")
+    return Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
 def compose(f):
     t = f / FPS; src = os.path.join(SRC, f"{f:04d}.png")
     img = Image.open(src).convert("RGB").resize((W, H), Image.LANCZOS)
-    img = flashback(img, t); img = vignette(img); img = chip(img, t); img = caption(img, t); img = emoji_pop(img, t)
+    img = flashback(img, t); img = vignette(img); img = chip(img, t); img = stopwatch(img, t); img = caption(img, t); img = emoji_pop(img, t)
     img.save(os.path.join(DST, f"{f:04d}.png"))
 
 MUSIC_DB = float(os.environ.get("MUSIC_DB", "-3"))
@@ -206,7 +221,7 @@ if __name__ == "__main__":
     for f in range(NF):
         if os.path.exists(os.path.join(SRC, f"{f:04d}.png")) and ("--redo" in sys.argv or not os.path.exists(os.path.join(DST, f"{f:04d}.png"))): compose(f)
     if "--frames-only" in sys.argv: sys.exit()
-    mixw = sound(); out = os.path.join(ROOT, "..", "drafts", "phoneverse-qr-parking", "qr_parking_full_v1.mp4")
+    mixw = sound(); out = os.path.join(ROOT, "..", "drafts", "phoneverse-qr-parking", "qr_parking_full_v2.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(DST, "%04d.png"), "-i", mixw, "-frames:v", str(NF),
                     "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
     print("->", os.path.abspath(out))

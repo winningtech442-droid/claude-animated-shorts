@@ -1,163 +1,255 @@
 [
  {
-  "line": 1,
-  "speaker": "narrator",
-  "text": "You buy a beer in Britain today, and it costs \u00a34.77.",
-  "start": 0.12,
-  "end": 4.078
+  "i": 1,
+  "speaker": "michael",
+  "text": "You buy a beer in Britain today, and it costs \u00a34.77!",
+  "start": 0.0,
+  "end": 3.73,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_michael.wav"
  },
  {
-  "line": 2,
-  "speaker": "narrator",
-  "text": "And you think, beer got way too expensive.",
-  "start": 4.228,
-  "end": 6.713
+  "i": 2,
+  "speaker": "michael",
+  "text": "And you think, wow, beer got way too expensive!",
+  "start": 3.88,
+  "end": 7.27,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/02_michael.wav"
  },
  {
-  "line": 3,
-  "speaker": "narrator",
-  "text": "But back in 1997, that same beer was \u00a31.81,",
-  "start": 7.013,
-  "end": 11.427
+  "i": 3,
+  "speaker": "michael",
+  "text": "But back in 1997, that same beer was just \u00a31.81,",
+  "start": 7.52,
+  "end": 12.0,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_michael.wav"
  },
  {
-  "line": 4,
-  "speaker": "narrator",
+  "i": 4,
+  "speaker": "michael",
   "text": "and people earned \u00a37.83 an hour.",
-  "start": 11.527,
-  "end": 14.058
+  "start": 12.1,
+  "end": 15.32,
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/04_michael.wav"
  },
  {
-  "line": 5,
-  "speaker": "narrator",
+  "i": 5,
+  "speaker": "michael",
   "text": "So one beer took about 14 minutes of work.",
-  "start": 14.308,
-  "end": 17.222
+  "start": 15.57,
+  "end": 18.32,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_michael.wav"
  },
  {
-  "line": 6,
-  "speaker": "narrator",
-  "text": "And today? About 15.",
-  "start": 17.572,
-  "end": 19.346
+  "i": 6,
+  "speaker": "michael",
+  "text": "And today? About 15!",
+  "start": 18.62,
+  "end": 20.76,
+  "exaggeration": 0.8,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/06_michael.wav"
  },
  {
-  "line": 7,
-  "speaker": "narrator",
-  "text": "That's just one minute more.",
-  "start": 19.646,
-  "end": 21.516
+  "i": 7,
+  "speaker": "michael",
+  "text": "That's just one minute more!",
+  "start": 21.01,
+  "end": 22.46,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/07_michael.wav"
  },
  {
-  "line": 8,
-  "speaker": "narrator",
+  "i": 8,
+  "speaker": "michael",
   "text": "So beer is not the reason you feel broke.",
-  "start": 21.816,
-  "end": 24.48
+  "start": 22.71,
+  "end": 25.46,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_michael.wav"
  },
  {
-  "line": 9,
-  "speaker": "narrator",
-  "text": "But wait. Look at this.",
-  "start": 24.93,
-  "end": 26.406
+  "i": 9,
+  "speaker": "michael",
+  "text": "But wait. Look at this!",
+  "start": 25.86,
+  "end": 28.24,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/09_michael.wav"
  },
  {
-  "line": 10,
-  "speaker": "narrator",
+  "i": 10,
+  "speaker": "michael",
   "text": "In 1997, a home cost three and a half years of pay.",
-  "start": 26.756,
-  "end": 30.704
+  "start": 28.54,
+  "end": 31.95,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/10_michael.wav"
  },
  {
-  "line": 11,
-  "speaker": "narrator",
-  "text": "Today it costs 7.6.",
-  "start": 31.004,
-  "end": 33.02
+  "i": 11,
+  "speaker": "michael",
+  "text": "Today it costs 7.6!",
+  "start": 32.2,
+  "end": 35.26,
+  "exaggeration": 0.9,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/11_michael.wav"
  },
  {
-  "line": 12,
+  "i": 12,
   "speaker": "alfie",
   "text": "Seven point six years?!",
-  "start": 33.17,
-  "end": 35.443
+  "start": 35.36,
+  "end": 37.36,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/12_alfie.wav"
  },
  {
-  "line": 13,
-  "speaker": "narrator",
-  "text": "That's more than double, and that's where your money is going.",
-  "start": 35.743,
-  "end": 39.074
+  "i": 13,
+  "speaker": "michael",
+  "text": "That's more than double, and that's where your money is going!",
+  "start": 37.61,
+  "end": 40.09,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/13_michael.wav"
  },
  {
-  "line": 14,
+  "i": 14,
   "speaker": "nan",
   "text": "Told you, love. It's the house.",
-  "start": 39.274,
-  "end": 41.564
+  "start": 40.29,
+  "end": 42.35,
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/14_nan.wav"
  },
  {
-  "line": 15,
-  "speaker": "narrator",
+  "i": 15,
+  "speaker": "michael",
   "text": "So when someone tells you to stop buying beer to afford a home,",
-  "start": 41.964,
-  "end": 45.337
+  "start": 42.7,
+  "end": 46.02,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_michael.wav"
  },
  {
-  "line": 16,
-  "speaker": "narrator",
-  "text": "show them this chart.",
-  "start": 45.437,
-  "end": 46.758
+  "i": 16,
+  "speaker": "michael",
+  "text": "show them this chart!",
+  "start": 46.12,
+  "end": 47.44,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/16_michael.wav"
  },
  {
-  "line": 17,
-  "speaker": "narrator",
-  "text": "Beer didn't really get expensive. Homes did.",
-  "start": 47.058,
-  "end": 49.967
+  "i": 17,
+  "speaker": "michael",
+  "text": "Beer didn't really get expensive. Homes did!",
+  "start": 47.74,
+  "end": 50.13,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/17_michael.wav"
  },
  {
-  "line": 18,
-  "speaker": "narrator",
+  "i": 18,
+  "speaker": "michael",
   "text": "Your friends are still blaming the beer.",
-  "start": 50.367,
-  "end": 52.552
+  "start": 50.48,
+  "end": 52.45,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/18_michael.wav"
  },
  {
-  "line": 19,
-  "speaker": "narrator",
-  "text": "You're not.",
-  "start": 52.752,
-  "end": 53.736
+  "i": 19,
+  "speaker": "michael",
+  "text": "You're not!",
+  "start": 52.6,
+  "end": 53.35,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/19_michael.wav"
  },
  {
-  "line": 20,
-  "speaker": "narrator",
-  "text": "Send this to your dad who says beer was cheaper in his day, and tell him to follow me.",
-  "start": 54.186,
-  "end": 59.089
+  "i": 20,
+  "speaker": "michael",
+  "text": "Send this to your dad who says beer was cheaper in his day, and tell him to follow me!",
+  "start": 53.75,
+  "end": 58.85,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/20_michael.wav"
  },
  {
-  "line": 21,
-  "speaker": "narrator",
-  "text": "He's right about the price, and wrong about everything else. Classic dad.",
-  "start": 59.289,
-  "end": 63.342
+  "i": 21,
+  "speaker": "michael",
+  "text": "He's right about the price, and wrong about everything else. Classic dad!",
+  "start": 59.0,
+  "end": 62.78,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/21_michael.wav"
  },
  {
-  "line": 22,
-  "speaker": "narrator",
+  "i": 22,
+  "speaker": "michael",
   "text": "Next, why your rent goes up faster than your pay.",
-  "start": 63.742,
-  "end": 66.537
+  "start": 63.13,
+  "end": 65.6,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/22_michael.wav"
  },
  {
-  "line": 23,
-  "speaker": "narrator",
+  "i": 23,
+  "speaker": "michael",
   "text": "Next time you buy a beer,",
-  "start": 66.837,
-  "end": 68.444
+  "start": 65.85,
+  "end": 67.29,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/23_michael.wav"
  }
 ]

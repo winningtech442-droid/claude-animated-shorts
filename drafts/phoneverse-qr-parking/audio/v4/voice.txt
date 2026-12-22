@@ -1,0 +1,26 @@
+# QR Parking v4: Puck (US) performed by Chatterbox with feeling. One row per v3 line (L01..L25), same order.
+puck|0.7|0.45|0|You paid {$12|twelve dollars} to park with a QR code,
+puck|0.85|0.4|0|and it shows payment successful!
+puck|0.95|0.35|0|But that's actually a fake sticker,
+puck|0.8|0.4|0|placed over the city's real code!
+puck|0.85|0.4|0|The ticket shows up anyways,
+puck|1.0|0.35|0|and the thief now has your bank card!
+puck|0.75|0.45|0|And you delete your parking app.
+puck|1.2|0.3|0|But wait. Stop!
+puck|0.8|0.4|0|Deleting the app won't peel a sticker off a meter.
+puck|0.75|0.45|0|So when the check is free and takes {10|ten} seconds,
+puck|0.8|0.4|0|run your thumb over the code.
+puck|0.9|0.35|0|Stickers always have an edge!
+puck|0.75|0.45|0|And before you tap, read the link.
+puck|0.95|0.35|0|Not the city's site? Close it!
+puck|0.75|0.45|0|Pay in the city's own app instead.
+puck|0.9|0.4|0|Already paid? Call your bank tonight!
+puck|0.7|0.45|0|Report it at {reportfraud.ftc.gov|report fraud dot F T C dot gov}.
+puck|0.8|0.4|0|Same meter, same street, same {$12|twelve dollars}.
+puck|0.85|0.4|0|Your neighbors are still scanning stickers.
+puck|1.1|0.3|0|You're not!
+puck|0.9|0.4|0|Do not send this to your mom. Tell her to like and follow me!
+puck|0.95|0.35|0|The scammers might want her card for their Christmas party too!
+puck|1.1|0.35|0|Gosh, I lost mine last year!
+puck|0.85|0.4|0|Next, the toll road text that empties accounts!
+puck|0.8|0.4|0|Feel for the edge tonight before you

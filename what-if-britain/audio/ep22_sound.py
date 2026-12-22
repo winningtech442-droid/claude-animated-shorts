@@ -8,7 +8,7 @@ EP = os.path.join(HERE, "..", "src", "episodes", "ep22"); OUT = os.path.join(HER
 KIT = os.path.join(ROOT, "phoneverse_3d_studio", "build", "sfxkit"); MT = os.path.join(ROOT, "drafts", "motion-test")
 PY = os.path.join(ROOT, "phoneverse_3d_studio", ".venv_kokoro", "bin", "python")
 W = json.load(open(os.path.join(EP, "words.json"))); L = json.load(open(os.path.join(EP, "lines.json")))
-S = {l["line"]: l["start"] for l in L}; E = {l["line"]: l["end"] for l in L}; T_END = E[23] + 0.15
+S = {l["i"]: l["start"] for l in L}; E = {l["i"]: l["end"] for l in L}; T_END = E[23] + 0.15
 def at(line, txt):
     for w in W:
         if w["line"] == line and w["text"].rstrip(".,?!").lower().startswith(txt.lower()): return w["start"]

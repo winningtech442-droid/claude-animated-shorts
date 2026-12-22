@@ -1,1283 +1,1297 @@
 [
- {
-  "text": "You",
-  "start": 0.445,
-  "end": 0.784,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "buy",
-  "start": 0.804,
-  "end": 1.143,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "a",
-  "start": 1.163,
-  "end": 1.502,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "beer",
-  "start": 1.522,
-  "end": 1.861,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "in",
-  "start": 1.881,
-  "end": 2.22,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "Britain",
-  "start": 2.24,
-  "end": 2.58,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "today,",
-  "start": 2.6,
-  "end": 2.939,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "and",
-  "start": 2.959,
-  "end": 3.298,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "it",
-  "start": 3.318,
-  "end": 3.657,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "costs",
-  "start": 3.677,
-  "end": 4.016,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "\u00a34.77.",
-  "start": 4.036,
-  "end": 4.078,
-  "speaker": "narrator",
-  "line": 1
- },
- {
-  "text": "And",
-  "start": 4.528,
-  "end": 4.641,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "you",
-  "start": 4.641,
-  "end": 4.791,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "think,",
-  "start": 4.791,
-  "end": 5.103,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "beer",
-  "start": 5.178,
-  "end": 5.428,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "got",
-  "start": 5.428,
-  "end": 5.628,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "way",
-  "start": 5.628,
-  "end": 5.841,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "too",
-  "start": 5.841,
-  "end": 6.053,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "expensive.",
-  "start": 6.053,
-  "end": 6.713,
-  "speaker": "narrator",
-  "line": 2
- },
- {
-  "text": "But",
-  "start": 7.288,
-  "end": 7.763,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "back",
-  "start": 7.783,
-  "end": 8.257,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "in",
-  "start": 8.277,
-  "end": 8.751,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "1997,",
-  "start": 8.771,
-  "end": 9.246,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "that",
-  "start": 9.266,
-  "end": 9.74,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "same",
-  "start": 9.76,
-  "end": 10.235,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "beer",
-  "start": 10.255,
-  "end": 10.729,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "was",
-  "start": 10.749,
-  "end": 11.224,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "\u00a31.81,",
-  "start": 11.244,
-  "end": 11.427,
-  "speaker": "narrator",
-  "line": 3
- },
- {
-  "text": "and",
-  "start": 11.852,
-  "end": 12.249,
-  "speaker": "narrator",
-  "line": 4
- },
- {
-  "text": "people",
-  "start": 12.269,
-  "end": 12.666,
-  "speaker": "narrator",
-  "line": 4
- },
- {
-  "text": "earned",
-  "start": 12.686,
-  "end": 13.082,
-  "speaker": "narrator",
-  "line": 4
- },
- {
-  "text": "\u00a37.83",
-  "start": 13.102,
-  "end": 13.499,
-  "speaker": "narrator",
-  "line": 4
- },
- {
-  "text": "an",
-  "start": 13.519,
-  "end": 13.916,
-  "speaker": "narrator",
-  "line": 4
- },
- {
-  "text": "hour.",
-  "start": 13.936,
-  "end": 14.058,
-  "speaker": "narrator",
-  "line": 4
- },
- {
-  "text": "So",
-  "start": 14.658,
-  "end": 14.846,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "one",
-  "start": 14.846,
-  "end": 15.121,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "beer",
-  "start": 15.121,
-  "end": 15.433,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "took",
-  "start": 15.433,
-  "end": 15.596,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "about",
-  "start": 15.596,
-  "end": 15.896,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "14",
-  "start": 15.896,
-  "end": 16.433,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "minutes",
-  "start": 16.433,
-  "end": 16.721,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "of",
-  "start": 16.721,
-  "end": 16.833,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "work.",
-  "start": 16.833,
-  "end": 17.222,
-  "speaker": "narrator",
-  "line": 5
- },
- {
-  "text": "And",
-  "start": 17.872,
-  "end": 18.022,
-  "speaker": "narrator",
-  "line": 6
- },
- {
-  "text": "today?",
-  "start": 18.022,
-  "end": 18.372,
-  "speaker": "narrator",
-  "line": 6
- },
- {
-  "text": "About",
-  "start": 18.447,
-  "end": 18.747,
-  "speaker": "narrator",
-  "line": 6
- },
- {
-  "text": "15.",
-  "start": 18.747,
-  "end": 19.346,
-  "speaker": "narrator",
-  "line": 6
- },
- {
-  "text": "That's",
-  "start": 19.971,
-  "end": 20.271,
-  "speaker": "narrator",
-  "line": 7
- },
- {
-  "text": "just",
-  "start": 20.271,
-  "end": 20.596,
-  "speaker": "narrator",
-  "line": 7
- },
- {
-  "text": "one",
-  "start": 20.596,
-  "end": 20.871,
-  "speaker": "narrator",
-  "line": 7
- },
- {
-  "text": "minute",
-  "start": 20.871,
-  "end": 21.146,
-  "speaker": "narrator",
-  "line": 7
- },
- {
-  "text": "more.",
-  "start": 21.146,
-  "end": 21.516,
-  "speaker": "narrator",
-  "line": 7
- },
- {
-  "text": "So",
-  "start": 22.166,
-  "end": 22.354,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "beer",
-  "start": 22.354,
-  "end": 22.741,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "is",
-  "start": 22.741,
-  "end": 22.891,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "not",
-  "start": 22.891,
-  "end": 23.104,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "the",
-  "start": 23.104,
-  "end": 23.216,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "reason",
-  "start": 23.216,
-  "end": 23.591,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "you",
-  "start": 23.591,
-  "end": 23.754,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "feel",
-  "start": 23.754,
-  "end": 24.041,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "broke.",
-  "start": 24.041,
-  "end": 24.48,
-  "speaker": "narrator",
-  "line": 8
- },
- {
-  "text": "But",
-  "start": 25.23,
-  "end": 25.393,
-  "speaker": "narrator",
-  "line": 9
- },
- {
-  "text": "wait.",
-  "start": 25.393,
-  "end": 25.68,
-  "speaker": "narrator",
-  "line": 9
- },
- {
-  "text": "Look",
-  "start": 25.73,
-  "end": 25.893,
-  "speaker": "narrator",
-  "line": 9
- },
- {
-  "text": "at",
-  "start": 25.893,
-  "end": 25.98,
-  "speaker": "narrator",
-  "line": 9
- },
- {
-  "text": "this.",
-  "start": 25.98,
-  "end": 26.406,
-  "speaker": "narrator",
-  "line": 9
- },
- {
-  "text": "In",
-  "start": 27.081,
-  "end": 27.181,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "1997,",
-  "start": 27.181,
-  "end": 28.406,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "a",
-  "start": 28.531,
-  "end": 28.643,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "home",
-  "start": 28.643,
-  "end": 28.981,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "cost",
-  "start": 28.981,
-  "end": 29.293,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "three",
-  "start": 29.293,
-  "end": 29.493,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "and",
-  "start": 29.493,
-  "end": 29.593,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "a",
-  "start": 29.593,
-  "end": 29.656,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "half",
-  "start": 29.656,
-  "end": 29.931,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "years",
-  "start": 29.931,
-  "end": 30.193,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "of",
-  "start": 30.193,
-  "end": 30.318,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "pay.",
-  "start": 30.318,
-  "end": 30.704,
-  "speaker": "narrator",
-  "line": 10
- },
- {
-  "text": "Today",
-  "start": 31.304,
-  "end": 31.566,
-  "speaker": "narrator",
-  "line": 11
- },
- {
-  "text": "it",
-  "start": 31.566,
-  "end": 31.654,
-  "speaker": "narrator",
-  "line": 11
- },
- {
-  "text": "costs",
-  "start": 31.654,
-  "end": 31.992,
-  "speaker": "narrator",
-  "line": 11
- },
- {
-  "text": "7.6.",
-  "start": 31.992,
-  "end": 33.02,
-  "speaker": "narrator",
-  "line": 11
- },
- {
-  "text": "Seven",
-  "start": 33.445,
-  "end": 33.77,
-  "speaker": "alfie",
-  "line": 12
- },
- {
-  "text": "point",
-  "start": 33.77,
-  "end": 34.108,
-  "speaker": "alfie",
-  "line": 12
- },
- {
-  "text": "six",
-  "start": 34.108,
-  "end": 34.433,
-  "speaker": "alfie",
-  "line": 12
- },
- {
-  "text": "years?!",
-  "start": 34.433,
-  "end": 35.42,
-  "speaker": "alfie",
-  "line": 12
- },
- {
-  "text": "That's",
-  "start": 36.068,
-  "end": 36.368,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "more",
-  "start": 36.368,
-  "end": 36.618,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "than",
-  "start": 36.618,
-  "end": 36.806,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "double,",
-  "start": 36.806,
-  "end": 37.393,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "and",
-  "start": 37.493,
-  "end": 37.618,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "that's",
-  "start": 37.618,
-  "end": 37.918,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "where",
-  "start": 37.918,
-  "end": 38.068,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "your",
-  "start": 38.068,
-  "end": 38.243,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "money",
-  "start": 38.243,
-  "end": 38.543,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "is",
-  "start": 38.543,
-  "end": 38.693,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "going.",
-  "start": 38.693,
-  "end": 39.074,
-  "speaker": "narrator",
-  "line": 13
- },
- {
-  "text": "Told",
-  "start": 39.574,
-  "end": 39.874,
-  "speaker": "nan",
-  "line": 14
- },
- {
-  "text": "you,",
-  "start": 39.874,
-  "end": 40.049,
-  "speaker": "nan",
-  "line": 14
- },
- {
-  "text": "love.",
-  "start": 40.099,
-  "end": 40.449,
-  "speaker": "nan",
-  "line": 14
- },
- {
-  "text": "It's",
-  "start": 40.486,
-  "end": 40.724,
-  "speaker": "nan",
-  "line": 14
- },
- {
-  "text": "the",
-  "start": 40.724,
-  "end": 40.849,
-  "speaker": "nan",
-  "line": 14
- },
- {
-  "text": "house.",
-  "start": 40.849,
-  "end": 41.564,
-  "speaker": "nan",
-  "line": 14
- },
- {
-  "text": "So",
-  "start": 42.289,
-  "end": 42.376,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "when",
-  "start": 42.376,
-  "end": 42.551,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "someone",
-  "start": 42.551,
-  "end": 42.864,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "tells",
-  "start": 42.864,
-  "end": 43.139,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "you",
-  "start": 43.139,
-  "end": 43.264,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "to",
-  "start": 43.264,
-  "end": 43.389,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "stop",
-  "start": 43.389,
-  "end": 43.714,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "buying",
-  "start": 43.714,
-  "end": 44.076,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "beer",
-  "start": 44.076,
-  "end": 44.389,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "to",
-  "start": 44.389,
-  "end": 44.539,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "afford",
-  "start": 44.539,
-  "end": 44.901,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "a",
-  "start": 44.901,
-  "end": 44.964,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "home,",
-  "start": 44.964,
-  "end": 45.337,
-  "speaker": "narrator",
-  "line": 15
- },
- {
-  "text": "show",
-  "start": 45.812,
-  "end": 45.999,
-  "speaker": "narrator",
-  "line": 16
- },
- {
-  "text": "them",
-  "start": 45.999,
-  "end": 46.187,
-  "speaker": "narrator",
-  "line": 16
- },
- {
-  "text": "this",
-  "start": 46.187,
-  "end": 46.399,
-  "speaker": "narrator",
-  "line": 16
- },
- {
-  "text": "chart.",
-  "start": 46.399,
-  "end": 46.758,
-  "speaker": "narrator",
-  "line": 16
- },
- {
-  "text": "Beer",
-  "start": 47.383,
-  "end": 47.608,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "didn't",
-  "start": 47.608,
-  "end": 47.833,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "really",
-  "start": 47.833,
-  "end": 48.108,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "get",
-  "start": 48.108,
-  "end": 48.245,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "expensive.",
-  "start": 48.245,
-  "end": 49.083,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "Homes",
-  "start": 49.22,
-  "end": 49.62,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "did.",
-  "start": 49.62,
-  "end": 49.967,
-  "speaker": "narrator",
-  "line": 17
- },
- {
-  "text": "Your",
-  "start": 50.692,
-  "end": 50.854,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "friends",
-  "start": 50.854,
-  "end": 51.267,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "are",
-  "start": 51.267,
-  "end": 51.367,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "still",
-  "start": 51.367,
-  "end": 51.654,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "blaming",
-  "start": 51.654,
-  "end": 52.079,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "the",
-  "start": 52.079,
-  "end": 52.167,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "beer.",
-  "start": 52.167,
-  "end": 52.552,
-  "speaker": "narrator",
-  "line": 18
- },
- {
-  "text": "You're",
-  "start": 53.077,
-  "end": 53.252,
-  "speaker": "narrator",
-  "line": 19
- },
- {
-  "text": "not.",
-  "start": 53.252,
-  "end": 53.736,
-  "speaker": "narrator",
-  "line": 19
- },
- {
-  "text": "Send",
-  "start": 54.536,
-  "end": 54.748,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "this",
-  "start": 54.748,
-  "end": 54.911,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "to",
-  "start": 54.911,
-  "end": 55.011,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "your",
-  "start": 55.011,
-  "end": 55.198,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "dad",
-  "start": 55.198,
-  "end": 55.548,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "who",
-  "start": 55.548,
-  "end": 55.698,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "says",
-  "start": 55.698,
-  "end": 55.973,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "beer",
-  "start": 55.973,
-  "end": 56.286,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "was",
-  "start": 56.286,
-  "end": 56.473,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "cheaper",
-  "start": 56.473,
-  "end": 56.886,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "in",
-  "start": 56.886,
-  "end": 56.973,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "his",
-  "start": 56.973,
-  "end": 57.148,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "day,",
-  "start": 57.148,
-  "end": 57.711,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "and",
-  "start": 57.836,
-  "end": 57.973,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "tell",
-  "start": 57.973,
-  "end": 58.223,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "him",
-  "start": 58.223,
-  "end": 58.386,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "to",
-  "start": 58.386,
-  "end": 58.523,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "follow",
-  "start": 58.523,
-  "end": 58.886,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "me.",
-  "start": 58.886,
-  "end": 59.089,
-  "speaker": "narrator",
-  "line": 20
- },
- {
-  "text": "He's",
-  "start": 59.589,
-  "end": 59.789,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "right",
-  "start": 59.789,
-  "end": 59.977,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "about",
-  "start": 59.977,
-  "end": 60.202,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "the",
-  "start": 60.202,
-  "end": 60.289,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "price,",
-  "start": 60.289,
-  "end": 60.639,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "and",
-  "start": 60.689,
-  "end": 60.827,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "wrong",
-  "start": 60.827,
-  "end": 61.102,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "about",
-  "start": 61.102,
-  "end": 61.339,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "everything",
-  "start": 61.339,
-  "end": 61.764,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "else.",
-  "start": 61.764,
-  "end": 62.339,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "Classic",
-  "start": 62.477,
-  "end": 62.952,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "dad.",
-  "start": 62.952,
-  "end": 63.342,
-  "speaker": "narrator",
-  "line": 21
- },
- {
-  "text": "Next,",
-  "start": 64.092,
-  "end": 64.467,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "why",
-  "start": 64.517,
-  "end": 64.717,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "your",
-  "start": 64.717,
-  "end": 64.867,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "rent",
-  "start": 64.867,
-  "end": 65.092,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "goes",
-  "start": 65.092,
-  "end": 65.304,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "up",
-  "start": 65.304,
-  "end": 65.504,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "faster",
-  "start": 65.504,
-  "end": 65.904,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "than",
-  "start": 65.904,
-  "end": 66.004,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "your",
-  "start": 66.004,
-  "end": 66.154,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "pay.",
-  "start": 66.154,
-  "end": 66.537,
-  "speaker": "narrator",
-  "line": 22
- },
- {
-  "text": "Next",
-  "start": 67.162,
-  "end": 67.387,
-  "speaker": "narrator",
-  "line": 23
- },
- {
-  "text": "time",
-  "start": 67.387,
-  "end": 67.637,
-  "speaker": "narrator",
-  "line": 23
- },
- {
-  "text": "you",
-  "start": 67.637,
-  "end": 67.762,
-  "speaker": "narrator",
-  "line": 23
- },
- {
-  "text": "buy",
-  "start": 67.762,
-  "end": 67.975,
-  "speaker": "narrator",
-  "line": 23
- },
- {
-  "text": "a",
-  "start": 67.975,
-  "end": 68.062,
-  "speaker": "narrator",
-  "line": 23
- },
- {
-  "text": "beer,",
-  "start": 68.062,
-  "end": 68.444,
-  "speaker": "narrator",
-  "line": 23
- }
+{
+"text": "You",
+"start": 0.04,
+"end": 0.23,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "buy",
+"start": 0.23,
+"end": 0.42,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "a",
+"start": 0.42,
+"end": 0.61,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "beer",
+"start": 0.61,
+"end": 0.8,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "in",
+"start": 0.8,
+"end": 0.99,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "Britain",
+"start": 0.99,
+"end": 1.37,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "today,",
+"start": 1.37,
+"end": 1.75,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "and",
+"start": 1.75,
+"end": 1.94,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "it",
+"start": 1.94,
+"end": 2.13,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "costs",
+"start": 2.13,
+"end": 2.32,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "\u00a34.77!",
+"start": 2.32,
+"end": 3.65,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "And",
+"start": 3.88,
+"end": 4.01,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "you",
+"start": 4.01,
+"end": 4.13,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "think,",
+"start": 4.13,
+"end": 4.48,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "wow,",
+"start": 4.78,
+"end": 5.3,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "beer",
+"start": 5.48,
+"end": 5.81,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "got",
+"start": 5.81,
+"end": 6.06,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "way",
+"start": 6.06,
+"end": 6.44,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "too",
+"start": 6.44,
+"end": 6.64,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "expensive!",
+"start": 6.64,
+"end": 7.26,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "But",
+"start": 7.56,
+"end": 7.742,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "back",
+"start": 7.742,
+"end": 7.923,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "in",
+"start": 7.923,
+"end": 8.105,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "1997,",
+"start": 8.105,
+"end": 9.558,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "that",
+"start": 9.558,
+"end": 9.74,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "same",
+"start": 9.74,
+"end": 10.103,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "beer",
+"start": 10.103,
+"end": 10.285,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "was",
+"start": 10.285,
+"end": 10.467,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "just",
+"start": 10.467,
+"end": 10.648,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "\u00a31.81,",
+"start": 10.648,
+"end": 11.92,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "and",
+"start": 12.14,
+"end": 12.38,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "people",
+"start": 12.38,
+"end": 12.86,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "earned",
+"start": 12.86,
+"end": 13.34,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "\u00a37.83",
+"start": 13.34,
+"end": 14.78,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "an",
+"start": 14.78,
+"end": 15.02,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "hour.",
+"start": 15.02,
+"end": 15.26,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "So",
+"start": 15.74,
+"end": 15.89,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "one",
+"start": 15.89,
+"end": 16.21,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "beer",
+"start": 16.21,
+"end": 16.54,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "took",
+"start": 16.54,
+"end": 16.74,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "about",
+"start": 16.74,
+"end": 16.97,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "14",
+"start": 16.97,
+"end": 17.55,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "minutes",
+"start": 17.55,
+"end": 17.83,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "of",
+"start": 17.83,
+"end": 17.97,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "work.",
+"start": 17.97,
+"end": 18.31,
+"speaker": "michael",
+"line": 5
+},
+{
+"text": "And",
+"start": 18.62,
+"end": 18.97,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "today?",
+"start": 18.97,
+"end": 19.55,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "About",
+"start": 19.83,
+"end": 20.05,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "15!",
+"start": 20.05,
+"end": 20.75,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "That's",
+"start": 21.01,
+"end": 21.23,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "just",
+"start": 21.23,
+"end": 21.41,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "one",
+"start": 21.41,
+"end": 21.71,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "minute",
+"start": 21.71,
+"end": 21.95,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "more!",
+"start": 21.95,
+"end": 22.45,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "So",
+"start": 22.88,
+"end": 23.05,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "beer",
+"start": 23.05,
+"end": 23.48,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "is",
+"start": 23.48,
+"end": 23.69,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "not",
+"start": 23.69,
+"end": 24.11,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "the",
+"start": 24.11,
+"end": 24.27,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "reason",
+"start": 24.27,
+"end": 24.69,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "you",
+"start": 24.69,
+"end": 24.79,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "feel",
+"start": 24.79,
+"end": 25.05,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "broke.",
+"start": 25.05,
+"end": 25.45,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "But",
+"start": 25.86,
+"end": 25.95,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "wait.",
+"start": 25.95,
+"end": 26.38,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "Look",
+"start": 26.47,
+"end": 26.71,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "at",
+"start": 26.71,
+"end": 26.81,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "this!",
+"start": 26.81,
+"end": 27.14,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "In",
+"start": 28.57,
+"end": 28.735,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "1997,",
+"start": 28.735,
+"end": 30.055,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "a",
+"start": 30.055,
+"end": 30.22,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "home",
+"start": 30.22,
+"end": 30.55,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "cost",
+"start": 30.55,
+"end": 30.715,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "three",
+"start": 30.715,
+"end": 30.88,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "and",
+"start": 30.88,
+"end": 31.045,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "a",
+"start": 31.045,
+"end": 31.21,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "half",
+"start": 31.21,
+"end": 31.375,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "years",
+"start": 31.375,
+"end": 31.54,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "of",
+"start": 31.54,
+"end": 31.705,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "pay.",
+"start": 31.705,
+"end": 31.87,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "Today",
+"start": 32.2,
+"end": 32.84,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "it",
+"start": 32.84,
+"end": 32.98,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "costs",
+"start": 32.98,
+"end": 33.4,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "7.6!",
+"start": 33.4,
+"end": 35.25,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "Seven",
+"start": 35.36,
+"end": 35.81,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "point",
+"start": 35.81,
+"end": 36.1,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "six",
+"start": 36.1,
+"end": 36.43,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "years?!",
+"start": 36.43,
+"end": 37.19,
+"speaker": "alfie",
+"line": 12
+},
+{
+"text": "That's",
+"start": 37.61,
+"end": 37.84,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "more",
+"start": 37.84,
+"end": 38.04,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "than",
+"start": 38.04,
+"end": 38.21,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "double,",
+"start": 38.21,
+"end": 38.58,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "and",
+"start": 38.58,
+"end": 38.87,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "that's",
+"start": 38.87,
+"end": 39.08,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "where",
+"start": 39.08,
+"end": 39.23,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "your",
+"start": 39.23,
+"end": 39.35,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "money",
+"start": 39.35,
+"end": 39.63,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "is",
+"start": 39.63,
+"end": 39.73,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "going!",
+"start": 39.73,
+"end": 40.08,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "Told",
+"start": 40.29,
+"end": 40.66,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "you,",
+"start": 40.66,
+"end": 40.83,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "love.",
+"start": 40.83,
+"end": 41.22,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "It's",
+"start": 41.41,
+"end": 41.64,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "the",
+"start": 41.64,
+"end": 41.72,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "house.",
+"start": 41.72,
+"end": 42.34,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "So",
+"start": 42.86,
+"end": 42.98,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "when",
+"start": 42.98,
+"end": 43.12,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "someone",
+"start": 43.12,
+"end": 43.47,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "tells",
+"start": 43.47,
+"end": 43.78,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "you",
+"start": 43.78,
+"end": 43.87,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "to",
+"start": 43.87,
+"end": 43.95,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "stop",
+"start": 43.95,
+"end": 44.32,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "buying",
+"start": 44.32,
+"end": 44.69,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "beer",
+"start": 44.69,
+"end": 45.02,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "to",
+"start": 45.02,
+"end": 45.19,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "afford",
+"start": 45.19,
+"end": 45.51,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "a",
+"start": 45.51,
+"end": 45.54,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "home,",
+"start": 45.54,
+"end": 46.01,
+"speaker": "michael",
+"line": 15
+},
+{
+"text": "show",
+"start": 46.12,
+"end": 46.54,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "them",
+"start": 46.54,
+"end": 46.74,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "this",
+"start": 46.74,
+"end": 46.89,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "chart!",
+"start": 46.89,
+"end": 47.43,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "Beer",
+"start": 47.74,
+"end": 48.01,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "didn't",
+"start": 48.01,
+"end": 48.22,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "really",
+"start": 48.22,
+"end": 48.44,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "get",
+"start": 48.44,
+"end": 48.62,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "expensive.",
+"start": 48.62,
+"end": 49.11,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "Homes",
+"start": 49.11,
+"end": 49.78,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "did!",
+"start": 49.78,
+"end": 50.12,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "Your",
+"start": 50.61,
+"end": 50.76,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "friends",
+"start": 50.76,
+"end": 51.2,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "are",
+"start": 51.2,
+"end": 51.25,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "still",
+"start": 51.25,
+"end": 51.57,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "blaming",
+"start": 51.57,
+"end": 51.95,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "the",
+"start": 51.95,
+"end": 52.01,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "beer.",
+"start": 52.01,
+"end": 52.44,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "You're",
+"start": 52.6,
+"end": 52.79,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "not!",
+"start": 52.79,
+"end": 53.34,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "Send",
+"start": 53.86,
+"end": 54.19,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "this",
+"start": 54.19,
+"end": 54.33,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "to",
+"start": 54.33,
+"end": 54.44,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "your",
+"start": 54.44,
+"end": 54.61,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "dad",
+"start": 54.61,
+"end": 54.95,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "who",
+"start": 54.95,
+"end": 55.08,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "says",
+"start": 55.08,
+"end": 55.36,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "beer",
+"start": 55.36,
+"end": 55.68,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "was",
+"start": 55.68,
+"end": 55.86,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "cheaper",
+"start": 55.86,
+"end": 56.29,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "in",
+"start": 56.29,
+"end": 56.41,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "his",
+"start": 56.41,
+"end": 56.7,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "day,",
+"start": 56.7,
+"end": 57.0,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "and",
+"start": 57.22,
+"end": 57.44,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "tell",
+"start": 57.44,
+"end": 57.7,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "him",
+"start": 57.7,
+"end": 57.89,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "to",
+"start": 57.89,
+"end": 58.0,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "follow",
+"start": 58.0,
+"end": 58.43,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "me!",
+"start": 58.43,
+"end": 58.84,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "He's",
+"start": 59.0,
+"end": 59.17,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "right",
+"start": 59.17,
+"end": 59.35,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "about",
+"start": 59.35,
+"end": 59.52,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "the",
+"start": 59.52,
+"end": 59.59,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "price,",
+"start": 59.59,
+"end": 59.97,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "and",
+"start": 60.1,
+"end": 60.3,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "wrong",
+"start": 60.3,
+"end": 60.52,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "about",
+"start": 60.52,
+"end": 60.7,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "everything",
+"start": 60.7,
+"end": 61.08,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "else.",
+"start": 61.08,
+"end": 61.43,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "Classic",
+"start": 61.7,
+"end": 62.16,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "dad!",
+"start": 62.16,
+"end": 62.77,
+"speaker": "michael",
+"line": 21
+},
+{
+"text": "Next,",
+"start": 63.13,
+"end": 63.57,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "why",
+"start": 63.57,
+"end": 63.87,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "your",
+"start": 63.87,
+"end": 64.0,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "rent",
+"start": 64.0,
+"end": 64.2,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "goes",
+"start": 64.2,
+"end": 64.47,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "up",
+"start": 64.47,
+"end": 64.55,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "faster",
+"start": 64.55,
+"end": 64.98,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "than",
+"start": 64.98,
+"end": 65.11,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "your",
+"start": 65.11,
+"end": 65.22,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "pay.",
+"start": 65.22,
+"end": 65.59,
+"speaker": "michael",
+"line": 22
+},
+{
+"text": "Next",
+"start": 65.85,
+"end": 66.09,
+"speaker": "michael",
+"line": 23
+},
+{
+"text": "time",
+"start": 66.09,
+"end": 66.38,
+"speaker": "michael",
+"line": 23
+},
+{
+"text": "you",
+"start": 66.38,
+"end": 66.52,
+"speaker": "michael",
+"line": 23
+},
+{
+"text": "buy",
+"start": 66.52,
+"end": 66.76,
+"speaker": "michael",
+"line": 23
+},
+{
+"text": "a",
+"start": 66.76,
+"end": 66.82,
+"speaker": "michael",
+"line": 23
+},
+{
+"text": "beer,",
+"start": 66.82,
+"end": 67.28,
+"speaker": "michael",
+"line": 23
+}
 ]

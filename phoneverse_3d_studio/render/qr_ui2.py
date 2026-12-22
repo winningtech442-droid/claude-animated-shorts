@@ -158,9 +158,40 @@ def toll_text(p=1.0):
     return im
 
 
+def mom_like(p=1.0):
+    """Mom's phone: the video playing, a big heart tapped, then Follow -> Following (p)"""
+    im = Image.new("RGB", (W, H), (18, 18, 22)); d = ImageDraw.Draw(im); _status(d)
+    rr(d, (60, 260, W - 60, 1420), 40, fill=(70, 80, 100)); text(d, (W // 2, 840), "▶", 220, (235, 235, 245), True, "mm")
+    text(d, (W // 2, 1340), "Phoneverse · QR parking", 44, (235, 235, 245), True, "mm")
+    lk = ease(clamp((p - 0.15) / 0.2)); x, y = W - 150, 1000
+    c = (240, 50, 80) if lk > 0.5 else (235, 235, 245); r = int(70 + 40 * math.sin(math.pi * lk))
+    d.ellipse((x - r, y - r, x + r, y + r), fill=(40, 40, 48)); text(d, (x, y + 6), "♥", int(r * 1.4), c, True, "mm")
+    if 0.3 < lk < 1 or (p > 0.15 and p < 0.5):
+        g = int(260 * ease(clamp((p - 0.15) / 0.25))); text(d, (W // 2, 760), "♥", 60 + g, (240, 50, 80), True, "mm") if p < 0.45 else None
+    fo = p > 0.6; rr(d, (150, 1520, W - 150, 1680), 60, fill=(60, 60, 70) if fo else (240, 50, 80))
+    text(d, (W // 2, 1600), "Following ✓" if fo else "Follow", 64, (255, 255, 255), True, "mm")
+    return im
+
+
+def bank_drain(p=1.0):
+    """the bank app after paying the fake toll link: the balance runs down to $0.00 (p)"""
+    im = Image.new("RGB", (W, H), (246, 247, 250)); d = ImageDraw.Draw(im); _status(d, INK)
+    text(d, (80, 260), "Checking", 56, (90, 90, 100), True, "la")
+    bal = 2847.32 * (1 - ease(clamp((p - 0.1) / 0.7))); col = RED if bal < 500 else INK
+    text(d, (80, 400), f"${bal:,.2f}", 140, col, True, "la")
+    rows = [("tollpay-notice.web", 4.15), ("TRANSFER", 950.0), ("TRANSFER", 950.0), ("TRANSFER", 943.17)]
+    for i, (n, a) in enumerate(rows):
+        k = clamp((p - 0.1 - i * 0.17) / 0.12)
+        if k <= 0: continue
+        y = 640 + i * 180; rr(d, (60, y, W - 60, y + 150), 30, fill=(255, 255, 255))
+        text(d, (100, y + 75), n, 46, INK, True, "lm"); text(d, (W - 100, y + 75), f"-${a:,.2f}", 50, RED, True, "rm")
+    if p > 0.85: rr(d, (100, 1460, W - 100, 1600), 50, fill=RED); text(d, (W // 2, 1530), "Account empty", 60, (255, 255, 255), True, "mm")
+    return im
+
+
 if __name__ == "__main__":
     import sys, os
-    od = sys.argv[1]; fs = [home(0.05), home(0.5), home(0.7), home(0.95), link_check(1), closed(1), city_app(0.2), city_app(1), calling(0.7), report(1), share_mom(1), xmas_cards(1), toll_text(1)]
+    od = sys.argv[1]; fs = [home(0.05), home(0.5), home(0.7), home(0.95), link_check(1), closed(1), city_app(0.2), city_app(1), calling(0.7), report(1), share_mom(1), xmas_cards(1), toll_text(1), mom_like(0.3), mom_like(1), bank_drain(0.5), bank_drain(1)]
     sheet = Image.new("RGB", (len(fs) * 216, 384))
     for i, f in enumerate(fs): sheet.paste(f.resize((216, 384)), (i * 216, 0))
     sheet.save(os.path.join(od, "ui2_sheet.jpg"))

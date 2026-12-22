@@ -10,11 +10,11 @@ import { Street } from '../../worlds/outdoor';
 import { textTexture } from '../../kit/text';
 import { Look } from '../../cast/Person';
 import { Teacup } from '../ep21/sets2';
-import { Envelope } from '../ep21/sets';
+import { Envelope, FallingNote } from '../ep21/sets';
 
 const PI = Math.PI;
-const W = words as { text: string; start: number; end: number; speaker: string; line: number }[];
-const LN = lines as { line: number; start: number; end: number }[];
+const W = (words as { text: string; start: number; end: number; speaker: string; line: number }[]).map((w) => ({ ...w, speaker: w.speaker === 'michael' ? 'narrator' : w.speaker }));
+const LN = lines as unknown as { start: number; end: number }[];
 const S = (n: number) => LN[n - 1].start, E = (n: number) => LN[n - 1].end;
 const at = (line: number, txt: string) => W.find((w) => w.line === line && w.text.replace(/\*/g, '').replace(/[.,?!]+$/, '').toLowerCase().startsWith(txt.toLowerCase()))!.start;
 const TOTAL = E(23) + 0.15;
@@ -23,6 +23,12 @@ const NAVY = '#12264D', RED = '#C8102E', CREAM = '#F4EAD5', AMBER = '#E39B22', G
 // ---------- guests ----------
 const SUIT: Look = { name: 'Suit', skin: '#E9C2A2', skinShade: '#D4AB8B', hair: '#2B2B2E', hairStyle: 'crop', eyes: '#3A4A5A',
   jacket: '#22283A', jacketTrim: '#1A1F2C', top: '#F2F2F2', legs: '#22283A', shoes: '#1A1A1A', sole: '#111', height: 1.84, build: 1, collar: 'suit', chin: 0.3 };
+const BARMAN: Look = { name: 'Barman', skin: '#C99474', skinShade: '#B48060', hair: '#1E1A16', hairStyle: 'crop', eyes: '#3A2A20',
+  jacket: '#2A2A2E', jacketTrim: '#1A1A1E', top: '#EDE7DA', legs: '#2A2A2E', shoes: '#1A1A1A', sole: '#111', height: 1.8, build: 1.05, collar: 'cardigan' };
+const WORKER: Look = { name: 'Worker', skin: '#E0B08E', skinShade: '#CA9A78', hair: '#5A3E28', hairStyle: 'crop', eyes: '#3E5A6A',
+  jacket: '#F2C200', jacketTrim: '#C8C8C8', top: '#3B4A63', legs: '#2E3A55', shoes: '#3A2C22', sole: '#2A201A', height: 1.78, build: 1.08, collar: 'hoodie' };
+const FRIEND: Look = { name: 'Friend', skin: '#F0C7A8', skinShade: '#DDB094', hair: '#C8862E', hairStyle: 'quiff', eyes: '#4A6A3A',
+  jacket: '#8A2E3A', jacketTrim: '#6A2430', top: '#E8E2D6', legs: '#3A3E4A', shoes: '#EDEAE2', sole: '#D9D4C8', height: 1.74, build: 0.95, collar: 'harrington' };
 const DAD: Look = { name: 'Dad', skin: '#E3B496', skinShade: '#CE9E80', hair: '#B9B4AC', hairStyle: 'grey', eyes: '#4E5E4A',
   jacket: '#7A5A3A', jacketTrim: '#5E4530', top: '#D8CDB5', legs: '#4A4C55', shoes: '#3A2C22', sole: '#2A201A', height: 1.76, build: 1.12, collar: 'cardigan', belly: 0.7, glasses: true };
 
@@ -87,6 +93,11 @@ const Phone: React.FC = () => (
   </group>
 );
 const Pint: React.FC = () => <group position={[0, -0.02, 0.04]}><BeerGlass h={0.16} r={0.042} /></group>;
+const Wallet: React.FC<{ open?: number }> = ({ open = 1 }) => <group rotation={[0.3, 0, 0]}>
+  <mesh position={[-0.05, 0, 0]}><boxGeometry args={[0.1, 0.085, 0.012]} /><meshStandardMaterial color="#5A3520" roughness={0.7} /></mesh>
+  <group position={[0, 0, 0]} rotation={[0, -open * 2.6, 0]}><mesh position={[0.05, 0, 0]}><boxGeometry args={[0.1, 0.085, 0.012]} /><meshStandardMaterial color="#6A4028" roughness={0.7} /></mesh></group>
+  <mesh position={[-0.05, 0, 0.007]}><planeGeometry args={[0.085, 0.07]} /><meshStandardMaterial color="#3A2214" /></mesh>
+</group>;
 const Card: React.FC = () => <mesh rotation={[0, 0, 0.2]}><boxGeometry args={[0.085, 0.054, 0.004]} /><meshStandardMaterial color="#1E5BC6" roughness={0.4} /></mesh>;
 
 // ---------- the pub (original set): bar, back shelves, Christmas lights ----------
@@ -153,14 +164,14 @@ const shotA: Shot = {   // 1-2: the beer price as a glass rising out of the floo
     <group position={[BIG.x, 0, BIG.z]}><BeerGlass h={GLASS_H * prog(c.ts, T_PRICE - 0.7, T_PRICE + 0.1, 'out')} r={0.34} /></group>
     {c.ts > T_PRICE - 0.7 ? <mesh position={[BIG.x, GLASS_H * prog(c.ts, T_PRICE - 0.7, T_PRICE + 0.1, 'out') + 0.32, BIG.z]}><planeGeometry args={[0.8, 0.4]} /><meshBasicMaterial map={tag(`bp${Math.round(477 * prog(c.ts, T_PRICE - 0.7, T_PRICE + 0.1, 'out'))}`, `£${(4.77 * prog(c.ts, T_PRICE - 0.7, T_PRICE + 0.1, 'out')).toFixed(2)}`, 'A BEER · 2024', '#B8650A')} toneMapped={false} /></mesh> : null}
   </group>,
-  cast: [alfBar],
+  cast: [alfBar, { who: 'barman', look: BARMAN, seed: 5.2, mute: true, keys: [[0, { x: -0.9, z: -2.05, ry: 0.2, face: 'happy', shL: [50, 20], elL: 80, shR: [40, 10], elR: 70, handR: 'open' }], [1.2, { shL: [55, 25], elL: 60 }], [2.4, { shL: [50, 20], elL: 80 }]] }],
 };
 // 3-4: the 1997 glass pops up beside it; a 1997 payslip swings down
 const Slip: React.FC<{ ts: number; t0: number }> = ({ ts, t0 }) => {
   if (ts < t0 - 0.3) return null;
   const u = prog(ts, t0 - 0.3, t0 + 0.2, 'out'), sw = Math.sin((ts - t0) * 9) * Math.exp(-(ts - t0) * 3) * 0.25;
   const tx = textTexture('slip97', { w: 512, h: 300, bg: '#F6F1E4', lines: [{ text: 'PAYSLIP · 1997', x: 256, y: 70, size: 46, color: '#555', weight: 800 }, { text: '£7.83', x: 256, y: 180, size: 120, color: NAVY, weight: 900 }, { text: 'AN HOUR', x: 256, y: 262, size: 46, color: NAVY, weight: 800 }] });
-  return <group position={[-0.2, lerp(3.4, 2.35, u), 0.9]} rotation={[0, 0, sw]}><mesh><planeGeometry args={[0.95, 0.56]} /><meshStandardMaterial map={tx} roughness={0.8} side={THREE.DoubleSide} /></mesh></group>;
+  return <group position={[-0.55, lerp(3.0, 2.35, u), 1.5]} rotation={[0, 0.3, sw]}><mesh><planeGeometry args={[0.95, 0.56]} /><meshStandardMaterial map={tx} roughness={0.8} side={THREE.DoubleSide} /></mesh></group>;
 };
 const alfMid = (t0: number) => actor('lead', [
   [0, { x: 0, z: 0.55, ry: 0, face: 'disbelief', headTurn: 25, headNod: -12, turnY: 0.25, ...ARMS }],
@@ -181,7 +192,7 @@ const shotB: Shot = {
       {up > 0.5 ? <mesh position={[SMALL.x, SMALL_H * up + 0.32, SMALL.z]}><planeGeometry args={[0.8, 0.4]} /><meshBasicMaterial map={tag('bp181', '£1.81', 'A BEER · 1997', NAVY)} toneMapped={false} /></mesh> : null}
       <Slip ts={tt} t0={T_PAY} />
     </group>; },
-  cast: [alfMid(S(3) - 0.05)],
+  cast: [alfMid(S(3) - 0.05), { who: 'worker', look: WORKER, seed: 6.1, mute: true, keys: [[0, { x: -0.95, z: 1.45, ry: 0.3, vis: 0, face: 'happy', shL: [10, 8], elL: 20, shR: [100, 20], elR: 30, handR: 'open' }], [T_PAY - 0.45 - (S(3) - 0.05), { vis: 1 }], [T_PAY - (S(3) - 0.05), { shR: [140, 15], elR: 15 }, 'out']] }],
 };
 // 5-7: each glass crumbles into minutes of work; 14 against 15
 const shotC: Shot = {
@@ -200,7 +211,8 @@ const shotD: Shot = {
   id: 'relief', t0: S(8) - 0.1, t1: S(9) - 0.05,
   cam: [[0, cam([0.1, 1.5, 2.9], [0.05, 1.42, 0.55], 38)], [E(8) - S(8) + 0.3, cam([0.1, 1.48, 2.6], [0.05, 1.42, 0.55], 38), 'lin']],
   set: (c) => <group><Pub t={c.t} /></group>,
-  cast: [actor('lead', [[0, { x: 0, z: 0.55, face: 'thinking', ...ARMS, shR: [45, 10], elR: 80 }], [0.5, { face: 'happy', shR: [20, 30], elR: 60, headTilt: 8 }], [1.4, { shR: [8, 8], elR: 15, face: 'smug' }]], { heldR: (ts) => ts < 1.2 ? <Card /> : null })],
+  cast: [actor('lead', [[0, { x: 0, z: 0.55, face: 'sad', ...ARMS, shR: [55, 10], elR: 95, headNod: 18, shrug: 0.6 }], [at(8, 'broke') - S(8) + 0.1, { face: 'disbelief', shrug: 0 }], [at(8, 'broke') - S(8) + 0.7, { face: 'happy', headNod: 0, headTilt: 8, shR: [20, 30], elR: 60 }]],
+    { heldR: (ts) => ts < at(8, 'broke') - S(8) + 0.6 ? <group scale={2.4} position={[0, 0.05, 0.08]}><Wallet open={prog(ts, 0.1, 0.5, 'out')} /></group> : null })],
 };
 // 9-13: whip to the street; the approved towers
 const A = { x: -0.88, z: 0.95 }, Bt = { x: 1.08, z: 0.95 };
@@ -221,7 +233,9 @@ const shotE: Shot = {
   id: 'towers', t0: S(9) - 0.05, t1: S(14) - 0.05,
   cam: [[0, cam([-2.6, 1.3, 5.2], [-3.5, 1.2, 1.0], 50)], [0.45, cam([0.2, 1.1, 6.0], [0.1, 1.2, 1.0], 52), 'out'], [S(12) - S(9), cam([0.35, 0.85, 6.1], [0.12, 1.3, 1.0], 55), 'lin'],
     [S(13) - S(9), cam([0.35, 0.85, 6.1], [0.12, 1.3, 1.0], 55)], [S(14) - S(9), cam([0.6, 2.6, 5.4], [0.6, 2.4, 1.0], 55), 'io']],
-  set: (c) => <group><Street t={c.t} night={0.3} />{towers(c.t)}</group>,
+  set: (c) => <group><Street t={c.t} night={0.3} />{towers(c.t)}
+    {Array.from({ length: 18 }).map((_, i) => { const t0 = S(13) - 0.1 + i * 0.12, u = prog(c.t, t0, t0 + 0.9, 'io'); return c.t > t0 && u < 1 ? <FallingNote key={i} from={[0.15 + (i % 3) * 0.08, 1.15, 1.75]} to={[Bt.x + ((i % 5) - 2) * 0.08, 7.6 * 0.3 + 0.15, Bt.z]} u={u} spin={1 + (i % 4)} s={2.2} /> : null; })}
+  </group>,
   cast: [alfStreet(S(9) - 0.05)],
 };
 // Nan on her doorstep
@@ -243,16 +257,16 @@ const alfPhone = (t0: number) => actor('lead', [
 ], { heldR: (ts) => ts < S(16) - t0 ? <Pint /> : <Phone /> });
 const PhoneCharts: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   if (t < at) return null; const k = prog(t, at, at + 0.25, 'back');
-  const bar = (h: number, c: string, lab: string, v: string) => <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', width: 120 }}>
-    <div style={{ fontSize: 30, fontWeight: 900, color: c }}>{v}</div>
-    <div style={{ width: 80, height: h * k, background: c, borderRadius: 6 }} /><div style={{ fontSize: 24, fontWeight: 800, color: '#333', marginTop: 6 }}>{lab}</div></div>;
-  return <div style={{ position: 'absolute', left: 290, top: 560, width: 500, height: 900, background: '#111', borderRadius: 56, padding: 18, transform: `translateY(${(1 - k) * 600}px) rotate(${(1 - k) * 8}deg)`, boxShadow: '0 30px 60px rgba(0,0,0,.5)' }}>
+  const bar = (h: number, c: string, lab: string, v: string) => <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', width: 180 }}>
+    <div style={{ fontSize: 52, fontWeight: 900, color: c }}>{v}</div>
+    <div style={{ width: 120, height: h * 1.3 * k, background: c, borderRadius: 8 }} /><div style={{ fontSize: 40, fontWeight: 800, color: '#333', marginTop: 6 }}>{lab}</div></div>;
+  return <div style={{ position: 'absolute', left: 150, top: 380, width: 780, height: 1200, background: '#111', borderRadius: 56, padding: 18, transform: `translateY(${(1 - k) * 600}px) rotate(${(1 - k) * 8}deg)`, boxShadow: '0 30px 60px rgba(0,0,0,.5)' }}>
     <div style={{ background: '#F6F2E8', borderRadius: 40, width: '100%', height: '100%', fontFamily: 'Inter', padding: '40px 20px', boxSizing: 'border-box' }}>
-      <div style={{ fontSize: 34, fontWeight: 900, color: '#111', textAlign: 'center' }}>A BEER (minutes of work)</div>
-      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'flex-end', height: 230, gap: 30, marginTop: 10 }}>{bar(130, '#2F6B4F', '1997', '14')}{bar(140, '#2F6B4F', '2024', '15')}</div>
-      <div style={{ fontSize: 34, fontWeight: 900, color: '#111', textAlign: 'center', marginTop: 50 }}>A HOME (years of pay)</div>
-      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'flex-end', height: 330, gap: 30, marginTop: 10 }}>{bar(130, NAVY, '1997', '3.5')}{bar(282, RED, '2025', '7.6')}</div>
-      <div style={{ fontSize: 20, fontWeight: 700, color: '#666', textAlign: 'center', marginTop: 24 }}>Source: ONS</div>
+      <div style={{ fontSize: 54, fontWeight: 900, color: '#111', textAlign: 'center' }}>A BEER: minutes of work</div>
+      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'flex-end', height: 300, gap: 50, marginTop: 10 }}>{bar(130, '#2F6B4F', '1997', '14')}{bar(140, '#2F6B4F', '2024', '15')}</div>
+      <div style={{ fontSize: 54, fontWeight: 900, color: '#111', textAlign: 'center', marginTop: 40 }}>A HOME: years of pay</div>
+      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'flex-end', height: 470, gap: 50, marginTop: 10 }}>{bar(130, NAVY, '1997', '3.5')}{bar(282, RED, '2025', '7.6')}</div>
+      <div style={{ fontSize: 32, fontWeight: 700, color: '#666', textAlign: 'center', marginTop: 20 }}>Source: ONS</div>
     </div></div>;
 };
 const shotG: Shot = {
@@ -282,7 +296,7 @@ const shotI: Shot = {
   id: 'friends', t0: S(18) - 0.05, t1: S(20) - 0.05,
   cam: [[0, cam([0.0, 1.45, 4.6], [0, 1.25, 0.4], 42)], [S(19) - S(18), cam([0.0, 1.45, 4.3], [0, 1.25, 0.4], 42), 'lin'], [S(20) - S(18), cam([0.5, 1.55, 2.8], [0.55, 1.45, 0.45], 38), 'out']],
   set: (c) => <group><Pub t={c.t} /></group>,
-  cast: [mateMoan, actor('lead', [[0, { x: 0.5, z: 0.5, ry: -0.3, face: 'neutral', ...ARMS }], [S(19) - S(18), { face: 'smug', ry: 0, headTurn: 0, headTilt: 6 }]])],
+  cast: [mateMoan, { who: 'friend', look: FRIEND, seed: 7.3, mute: true, keys: [[0, { x: -0.62, z: 1.45, ry: 0.4, face: 'angry', shL: [8, 8], elL: 15, shR: [55, 15], elR: 75, handR: 'point' }], [0.5, { shR: [70, 15], elR: 45 }], [1.0, { shR: [55, 15], elR: 75 }], [1.5, { face: 'sad', shR: [10, 8], elR: 20 }]], heldL: () => <Pint /> }, actor('lead', [[0, { x: 0.5, z: 0.5, ry: -0.3, face: 'neutral', ...ARMS }], [S(19) - S(18), { face: 'smug', ry: 0, headTurn: 0, headTilt: 6 }]])],
 };
 // 20-21: send it to Dad; Dad's "in my day"; Alfie's eye-roll
 const ShareSheet: React.FC<{ t: number; at: number; pick: number }> = ({ t, at, pick }) => {
@@ -299,7 +313,15 @@ const shotJ: Shot = {
   cam: [[0, cam([0.2, 1.45, 2.9], [0.1, 1.3, 0.55], 40)], [S(21) - S(20), cam([0.2, 1.45, 2.7], [0.1, 1.3, 0.55], 40), 'lin']],
   set: (c) => <group><Pub t={c.t} /></group>,
   cast: [actor('lead', [[0, { x: 0, z: 0.55, face: 'happy', ...ARMS, shR: [70, 10], elR: 70, headNod: 14 }]], { heldR: () => <Phone /> })],
-  overlay: (c) => <ShareSheet t={c.t} at={S(20) + 0.2} pick={T_DAD} />,
+  overlay: (c) => <><ShareSheet t={c.t} at={S(20) + 0.2} pick={T_DAD} /><FollowPop t={c.t} at={at(20, 'follow')} /></>,
+};
+const FollowPop: React.FC<{ t: number; at: number }> = ({ t, at }) => {
+  if (t < at - 0.15) return null; const k = prog(t, at - 0.15, at + 0.1, 'back'), done = t > at + 0.35;
+  return <div style={{ position: 'absolute', left: 190, right: 190, top: 420, transform: `scale(${k})`, background: done ? '#2A2A30' : '#E8263A', borderRadius: 60, padding: '30px 0', textAlign: 'center', fontFamily: 'Inter', fontWeight: 900, fontSize: 70, color: '#fff', boxShadow: '0 14px 30px rgba(0,0,0,.45)' }}>{done ? 'Following ✓' : '+ Follow'}</div>;
+};
+const DadBubble: React.FC<{ t: number; at: number; until: number }> = ({ t, at, until }) => {
+  if (t < at || t > until) return null; const k = prog(t, at, at + 0.2, 'back');
+  return <div style={{ position: 'absolute', left: 80, top: 430, width: 560, transform: `scale(${k})`, transformOrigin: '20% 100%', background: '#fff', border: '6px solid #111', borderRadius: 40, padding: '26px 30px', fontFamily: 'Inter', fontWeight: 900, fontSize: 56, lineHeight: 1.1, color: '#111' }}>"In my day, a beer was £1.81!"</div>;
 };
 const EyeRoll: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   if (t < at) return null; const k = prog(t, at, at + 0.22, 'back'), sh = Math.sin((t - at) * 40) * Math.exp(-(t - at) * 6) * 10;
@@ -311,24 +333,26 @@ const shotK: Shot = {
   set: (c) => <group><Pub t={c.t} /></group>,
   cast: [{ who: 'dad', look: DAD, seed: 3.1, keys: [[0, { x: -0.5, z: 0.5, ry: 0.45, face: 'happy', shL: [50, 20], elL: 60, shR: [8, 8], elR: 30, handL: 'open' }], [0.5, { shL: [70, 30], elL: 40 }], [1.0, { shL: [50, 20], elL: 70 }], [1.5, { shL: [75, 30], elL: 35, face: 'smug' }]], heldR: () => <Pint /> },
     actor('lead', [[0, { x: 0.5, z: 0.55, ry: -0.4, face: 'neutral', ...ARMS }], [T_CLASSIC - S(21), { face: 'bored', headNod: -6, headTilt: 10 }]])],
-  overlay: (c) => <EyeRoll t={c.t} at={T_CLASSIC} />,
+  overlay: (c) => <><DadBubble t={c.t} at={S(21)} until={T_CLASSIC - 0.1} /><EyeRoll t={c.t} at={T_CLASSIC} /></>,
 };
 // 22: the rent letter slides under Nan's door
 const shotL: Shot = {
   id: 'rent', t0: S(22) - 0.05, t1: S(23) - 0.05,
-  cam: [[0, cam([0.25, 0.55, 1.9], [0.0, 0.15, 0.2], 40)], [S(23) - S(22), cam([0.2, 0.5, 1.6], [0.0, 0.12, 0.2], 40), 'lin']],
+  cam: [[0, cam([0.0, 0.7, 2.0], [0.0, 0.06, 0.6], 44)], [S(23) - S(22), cam([0.0, 0.66, 1.85], [0.03, 0.06, 0.55], 42), 'lin']],
   set: (c) => { const u = prog(c.ts, 0.2, 1.6, 'io');
     const lab = textTexture('rentlbl', { w: 256, h: 96, bg: '#E3D3A6', lines: [{ text: 'RENT', x: 128, y: 62, size: 64, color: RED, weight: 900 }] });
     return <group><Street t={c.t} night={0.3} />
-      <group position={[0, 0.06, lerp(0.9, 0.12, u)]} scale={2.2}><Envelope fat={0.3} />
+      <group position={[-0.12, 0.06, lerp(0.9, 0.3, u)]} scale={1.5}><Envelope fat={0.3} />
         <mesh position={[0, 0.03, 0.01]} rotation={[-PI / 2, 0, 0]}><planeGeometry args={[0.2, 0.075]} /><meshBasicMaterial map={lab} /></mesh></group>
+      <group position={[0.1, 0.06, lerp(1.1, 0.75, prog(c.ts, 0.4, 2.2, 'io'))]} scale={1.35}><Envelope fat={0.3} />
+        <mesh position={[0, 0.03, 0.01]} rotation={[-PI / 2, 0, 0]}><planeGeometry args={[0.2, 0.075]} /><meshBasicMaterial map={textTexture('paylbl', { w: 256, h: 96, bg: '#E3D3A6', lines: [{ text: 'PAY', x: 128, y: 62, size: 64, color: '#2F6B4F', weight: 900 }] })} /></mesh></group>
     </group>; },
   cast: [],
 };
 // 23: back at the bar, the glass starts to rise again (loops to the start)
 const shotM: Shot = {
   id: 'loop', t0: S(23) - 0.05, t1: TOTAL + 1, cam: camBar(0, 3),
-  set: (c) => <group><Pub t={c.t} /><group position={[BIG.x, 0, BIG.z]}><BeerGlass h={GLASS_H * 0.5 * prog(c.ts, 0.4, 1.8, 'in')} r={0.34} /></group></group>,
+  set: (c) => <group><Pub t={c.t} /><group position={[BIG.x, 0, BIG.z]}>{prog(c.ts, 0.4, 1.8, 'in') > 0.08 ? <BeerGlass h={GLASS_H * 0.5 * prog(c.ts, 0.4, 1.8, 'in')} r={0.34} /> : null}</group></group>,
   cast: [actor('lead', [[0, { x: 0, z: 0.55, face: 'happy', ...ARMS, shR: [55, 10], elR: 70, handR: 'open' }]], { heldR: () => <Card /> })],
 };
 
