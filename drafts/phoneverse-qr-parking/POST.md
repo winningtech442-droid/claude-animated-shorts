@@ -29,5 +29,5 @@ Real talk: have you ever scanned a parking code without reading the link first? 
 - Post: today, Wed 23 Dec, 12:00 ET (17:00 UK). Holiday travel means lots of street parking, and US lunch hour. Reply to every comment in the first hour.
 
 ## Before you hit post
-- The Texas police warnings are from 2021-22 reports. If you want only primary sources, cut the city names and keep "US police warnings".
+- I did not re-open the Texas police pages today. If you can't open one yourself, cut the city names and keep "US police warnings".
 - The ending teases the toll-text video. Make it next, or comments will ask for it.
