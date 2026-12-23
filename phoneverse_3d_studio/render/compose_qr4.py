@@ -160,7 +160,7 @@ def stopwatch(img, t):       # line 10, "takes ten seconds": a stopwatch counts 
     t0 = Wt("L10", "ten") - 0.2; t1 = S["L12"] + 0.5
     if not (t0 <= t < t1): return img
     k = clamp((t - t0) / 0.25); out = 1 - clamp((t - t1 + 0.25) / 0.25); left = 10 - 10 * clamp((t - t0 - 0.3) / (t1 - t0 - 0.6))
-    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay); r = int(120 * (0.6 + 0.4 * k)); cx, cy = W - 190, 420
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay); r = int(120 * (0.6 + 0.4 * k)); cx, cy = W - 170, 730
     a = int(255 * out)
     d.ellipse((cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14), fill=(20, 20, 26, a)); d.rectangle((cx - 18, cy - r - 46, cx + 18, cy - r - 12), fill=(20, 20, 26, a))
     d.pieslice((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * left / 10, fill=(30, 150, 80, a)); d.ellipse((cx - r + 26, cy - r + 26, cx + r - 26, cy + r - 26), fill=(255, 255, 255, a))
