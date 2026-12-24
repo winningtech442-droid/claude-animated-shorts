@@ -1,0 +1,211 @@
+[
+ {
+  "i": 1,
+  "speaker": "michael",
+  "text": "You buy a train ticket in Britain today, and it costs \u00a328.18!",
+  "start": 0.0,
+  "end": 4.66,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_michael.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "michael",
+  "text": "And you think, okay, everything got more expensive, right?",
+  "start": 4.81,
+  "end": 7.48,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/02_michael.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "michael",
+  "text": "But back in 1997, that same ticket was just \u00a310,",
+  "start": 7.68,
+  "end": 11.7,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_michael.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "michael",
+  "text": "and people earned \u00a37.83 an hour.",
+  "start": 11.8,
+  "end": 15.27,
+  "exaggeration": 0.65,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/04_michael.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "michael",
+  "text": "So that ticket took about 77 minutes of work.",
+  "start": 15.47,
+  "end": 18.88,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_michael.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "michael",
+  "text": "And today, people earn \u00a320.81 an hour,",
+  "start": 19.13,
+  "end": 22.79,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_michael.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "michael",
+  "text": "so it takes 81 minutes!",
+  "start": 22.89,
+  "end": 24.76,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/07_michael.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "alfie",
+  "text": "Four more minutes, for the same seat?!",
+  "start": 24.96,
+  "end": 26.87,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/08_alfie.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "michael",
+  "text": "Yep! Fares grew faster than pay, so the same trip eats more of your day.",
+  "start": 27.12,
+  "end": 31.63,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_michael.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "michael",
+  "text": "But wait, here's the twist!",
+  "start": 31.93,
+  "end": 33.82,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/10_michael.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "michael",
+  "text": "The capped tickets, like season tickets, actually grew slower than pay!",
+  "start": 34.07,
+  "end": 38.13,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/11_michael.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "michael",
+  "text": "It's the uncapped ones, like first class, that ran away!",
+  "start": 38.28,
+  "end": 41.37,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/12_michael.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "michael",
+  "text": "First class costs four times what it did!",
+  "start": 41.52,
+  "end": 43.81,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/13_michael.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "nan",
+  "text": "In my day, love, we just walked.",
+  "start": 43.96,
+  "end": 46.2,
+  "exaggeration": 0.7,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/14_nan.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "michael",
+  "text": "So book early, grab the off-peak ticket, and leave first class to the show-offs!",
+  "start": 46.5,
+  "end": 51.43,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_michael.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "michael",
+  "text": "Send this to your friend with the season ticket, and tell them to follow me!",
+  "start": 51.63,
+  "end": 55.17,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_michael.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "michael",
+  "text": "And tell them the train is still late. That part never changed!",
+  "start": 55.32,
+  "end": 58.65,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/17_michael.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "michael",
+  "text": "Next, shrinkflation: same price, smaller snack.",
+  "start": 58.85,
+  "end": 62.28,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/18_michael.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "michael",
+  "text": "Next time you buy a train ticket,",
+  "start": 62.53,
+  "end": 64.45,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_michael.wav"
+ }
+]

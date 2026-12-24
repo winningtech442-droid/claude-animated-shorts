@@ -1,0 +1,20 @@
+# EP25 Ticket Minutes v1: narrator michael (US); Alfie and Nan British. Chatterbox, with feeling.
+michael|0.8|0.4|0.15|You buy a train ticket in Britain today, and it costs {£28.18|twenty-eight pounds eighteen}!
+michael|0.85|0.35|0.2|And you think, okay, everything got more expensive, right?
+michael|0.75|0.4|0.1|But back in {1997|nineteen ninety-seven}, that same ticket was just {£10|ten pounds},
+michael|0.65|0.45|0.2|and people earned {£7.83|seven pounds eighty-three} an hour.
+michael|0.75|0.4|0.25|So that ticket took about {77|seventy-seven} minutes of work.
+michael|0.8|0.4|0.1|And today, people earn {£20.81|twenty pounds eighty-one} an hour,
+michael|0.95|0.35|0.2|so it takes {81|eighty-one} minutes!
+alfie|1.2|0.3|0.25|Four more minutes, for the same seat?!
+michael|0.8|0.4|0.3|Yep! Fares grew faster than pay, so the same trip eats more of your day.
+michael|1.0|0.3|0.25|But wait, here's the twist!
+michael|0.7|0.4|0.15|The capped tickets, like season tickets, actually grew slower than pay!
+michael|0.9|0.35|0.15|It's the uncapped ones, like first class, that ran away!
+michael|1.0|0.3|0.15|First class costs four times what it did!
+nan|0.7|0.45|0.3|In my day, love, we just walked.
+michael|0.8|0.4|0.2|So book early, grab the off-peak ticket, and leave first class to the show-offs!
+michael|0.8|0.4|0.15|Send this to your friend with the season ticket, and tell them to follow me!
+michael|0.95|0.35|0.2|And tell them the train is still late. That part never changed!
+michael|0.8|0.4|0.25|Next, shrinkflation: same price, smaller snack.
+michael|0.8|0.4|0|Next time you buy a train ticket,

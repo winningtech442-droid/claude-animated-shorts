@@ -18,6 +18,7 @@ export type Look = {
   chin?: number; // 0 .. 1 double chin and jowls
   glassesSize?: number; // 1 = v2 frames; Nan's are huge
   headset?: 'boom' | 'phones'; // the producer's talkback headset, the narrator's studio headphones
+  headExtra?: React.ReactNode; // era accessories drawn in head space (moustache, flat cap, beehive): time-travel looks
 };
 
 export type Face = {
@@ -379,6 +380,7 @@ const Head: React.FC<{ look: Look; f: Face }> = ({ look, f }) => {
           ) : null}
         </group>
       ) : null}
+      {look.headExtra ?? null}
       {look.glasses ? (
         <group position={[0, 0.03, 0.135]} scale={look.glassesSize ?? 1}>
           {[-1, 1].map((s) => (
