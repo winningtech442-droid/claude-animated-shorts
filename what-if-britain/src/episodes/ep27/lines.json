@@ -1,0 +1,200 @@
+[
+ {
+  "i": 1,
+  "speaker": "michael",
+  "text": "You open your council tax bill, and it says \u00a32,392!",
+  "start": 0.0,
+  "end": 4.17,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_michael.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "michael",
+  "text": "And you think, wait, what am I even paying for?",
+  "start": 4.37,
+  "end": 7.32,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/02_michael.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "michael",
+  "text": "But back in 1993, when council tax started, that same bill was just \u00a3568!",
+  "start": 7.57,
+  "end": 14.08,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_michael.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "nan",
+  "text": "Five hundred and sixty-eight? Lovely!",
+  "start": 14.18,
+  "end": 16.26,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/04_nan.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "michael",
+  "text": "That's about \u00a347 a month.",
+  "start": 16.51,
+  "end": 18.2,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_michael.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "michael",
+  "text": "And today? About \u00a3199 a month!",
+  "start": 18.4,
+  "end": 21.25,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/06_michael.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "michael",
+  "text": "That's more than four times as much!",
+  "start": 21.45,
+  "end": 23.28,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/07_michael.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "alfie",
+  "text": "Four times?!",
+  "start": 23.48,
+  "end": 24.87,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/08_alfie.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "michael",
+  "text": "And it didn't creep up slowly, it jumped.",
+  "start": 25.12,
+  "end": 27.35,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_michael.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "michael",
+  "text": "In 2003 alone, it went up almost 13%!",
+  "start": 27.45,
+  "end": 30.65,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/10_michael.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "michael",
+  "text": "And this year, it went up another \u00a3111!",
+  "start": 30.9,
+  "end": 34.7,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/11_michael.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "michael",
+  "text": "So that money is gone from your wallet before you buy a single thing.",
+  "start": 34.95,
+  "end": 38.68,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_michael.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "mate",
+  "text": "So what do I even get for it?",
+  "start": 38.93,
+  "end": 40.37,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/13_mate.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "michael",
+  "text": "Bins, roads, street lights, and a special top-up for care that's \u00a335 on its own!",
+  "start": 40.57,
+  "end": 46.7,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_michael.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "michael",
+  "text": "Send this to your nan who still pays it in cash at the post office, and tell her to follow me!",
+  "start": 47.0,
+  "end": 52.16,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_michael.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "michael",
+  "text": "She paid \u00a3568 once, and she's never forgiven them. Classic nan!",
+  "start": 52.31,
+  "end": 56.94,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/16_michael.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "michael",
+  "text": "Next, what a pound bought in your birth year.",
+  "start": 57.29,
+  "end": 59.84,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_michael.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "michael",
+  "text": "So next time you open your council tax bill,",
+  "start": 60.09,
+  "end": 62.71,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/18_michael.wav"
+ }
+]

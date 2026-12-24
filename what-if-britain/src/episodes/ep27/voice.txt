@@ -1,0 +1,19 @@
+# EP27 Council Tax Since 1993: narrator michael (US), Nan, Alfie and Mate British. Performed by Chatterbox, with feeling.
+michael|0.8|0.4|0.2|You open your council tax bill, and it says {£2,392|two thousand, three hundred and ninety-two pounds}!
+michael|0.85|0.35|0.25|And you think, wait, what am I even paying for?
+michael|0.75|0.4|0.1|But back in {1993|nineteen ninety-three}, when council tax started, that same bill was just {£568|five hundred and sixty-eight pounds}!
+nan|0.9|0.4|0.25|Five hundred and sixty-eight? Lovely!
+michael|0.7|0.4|0.2|That's about {£47|forty-seven pounds} a month.
+michael|0.85|0.35|0.2|And today? About {£199|a hundred and ninety-nine pounds} a month!
+michael|0.95|0.35|0.2|That's more than four times as much!
+alfie|1.2|0.3|0.25|Four times?!
+michael|0.8|0.4|0.1|And it didn't creep up slowly, it jumped.
+michael|0.85|0.35|0.25|In {2003|two thousand and three} alone, it went up almost {13%|thirteen percent}!
+michael|0.9|0.35|0.25|And this year, it went up another {£111|a hundred and eleven pounds}!
+michael|0.75|0.4|0.25|So that money is gone from your wallet before you buy a single thing.
+mate|1.0|0.35|0.2|So what do I even get for it?
+michael|0.8|0.4|0.3|Bins, roads, street lights, and a special top-up for care that's {£35|thirty-five pounds} on its own!
+michael|0.85|0.4|0.15|Send this to your nan who still pays it in cash at the post office, and tell her to follow me!
+michael|0.95|0.35|0.35|She paid {£568|five hundred and sixty-eight} once, and she's never forgiven them. Classic nan!
+michael|0.8|0.4|0.25|Next, what a pound bought in your birth year.
+michael|0.8|0.4|0|So next time you open your council tax bill,

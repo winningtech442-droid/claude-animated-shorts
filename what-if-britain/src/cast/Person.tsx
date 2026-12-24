@@ -18,6 +18,7 @@ export type Look = {
   chin?: number; // 0 .. 1 double chin and jowls
   glassesSize?: number; // 1 = v2 frames; Nan's are huge
   headset?: 'boom' | 'phones'; // the producer's talkback headset, the narrator's studio headphones
+  headProp?: React.ReactNode; // era accessories (beehive, moustache, flat cap...) drawn in head space: R = 0.118, face toward +z
 };
 
 export type Face = {
@@ -539,6 +540,7 @@ export const Person: React.FC<{
         </mesh>
         <group position={[0, shoulderY + 0.074 + 0.176 * hs, 0.01 + 0.03 * st]} rotation={[d2r(b.headNod), d2r(b.headTurn), d2r(b.headTilt)]} scale={1.38 * hs}>
           <Head look={look} f={face} />
+          {look.headProp ?? null}
         </group>
         </group>
       </group>
