@@ -234,9 +234,9 @@ const shotE: Shot = {
 // Alfie's line, still in 2023
 const shotF: Shot = {
   id: 'alfie2023', t0: S(9) - 0.05, t1: S(10) - 0.05,
-  cam: [[0, streetCam([1.0, 1.45, 3.7], [1.0, 1.38, 1.3], 40)], [S(10) - S(9), streetCam([1.0, 1.45, 3.5], [1.0, 1.38, 1.3], 40), 'lin']],
+  cam: [[0, streetCam([1.9, 1.45, 3.7], [1.9, 1.38, 1.3], 40)], [S(10) - S(9), streetCam([1.9, 1.45, 3.5], [1.9, 1.38, 1.3], 40), 'lin']],
   set: (c) => <group><St c={c} />{lateTowers(99, true).node}</group>,
-  cast: [actor('lead', [[0, { x: 1.0, z: 1.3, ry: 0, face: 'shock', shL: [60, 30], elL: 90, shR: [60, 30], elR: 90, twL: 50, twR: 50, spine: -6 }], [0.5, { headNod: -10 }], [0.9, { headNod: 4 }]], { look: ALF23, seed: 1.3 })],
+  cast: [actor('lead', [[0, { x: 1.9, z: 1.3, ry: 0, face: 'shock', shL: [60, 30], elL: 90, shR: [60, 30], elR: 90, twL: 50, twR: 50, spine: -6 }], [0.5, { headNod: -10 }], [0.9, { headNod: 4 }]], { look: ALF23, seed: 1.3 })],
 };
 // 10-11: FF back to today (colour). 3.6% vs 3.4%; four "RENT WON" badges, 2023 to 2026
 const T_36 = at(10, '3.6%'), T_34 = at(10, '3.4%'), T_FOUR = at(11, 'four');
