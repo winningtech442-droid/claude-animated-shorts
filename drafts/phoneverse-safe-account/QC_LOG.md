@@ -8,3 +8,7 @@
 - NB2 Female_Adult_08 has no facial rig -> Female_Adult_15.
 - Mix: -14.1 LUFS integrated, true peak -1.9 dB, 47 cues synced (worst 0.0 ms).
 - Rough comp f0-84: chips at the top band, centred captions readable. Some captions are 3 words ("and your money", "is in danger") because of the filler rule. A 2-word split would end a caption on a filler word, which is the harder rule, so they stay. The caption sits over the phone's status bar in the ring shot: minor, accepted.
+
+## Render pass 1 (frames 0-648)
+- FAIL: "reverse" shot start (f492-520) camera inside her head, luma 25-28, brown blur. c_phone 0.36->0.28 changed to 0.22->0.20. Test frames at 4 samples: luma 125, the screen fills the frame. The 65 reverse frames were deleted so they re-render.
+- The hood is still a grey blob in the over-the-shoulder scammer shot (accepted weak spot).
