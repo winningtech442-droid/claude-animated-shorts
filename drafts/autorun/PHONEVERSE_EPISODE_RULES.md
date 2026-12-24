@@ -1,4 +1,4 @@
-Make five Phoneverse episodes from start to finish, one after another, with no approval stops. The user has approved everything in advance. After each finished episode, send the MP4 and its post package to chat, then start the next episode without waiting. Episodes to make this session: EP_RANGE = 1-5 (if the user wrote another range, such as 1-2 or 3-5, make only those).
+Make ONE Phoneverse episode from start to finish: the episode named in this session's first message (EP = 1, 2, 3, 4 or 5; its topic is in section 3). There are no approval stops; the user has approved everything in advance. Other sessions are making the other episodes at the same time, so work only in your own folders: `drafts/phoneverse-<slug>/`, `render/<slug>_*.py`, and `build/<slug>*`.
 
 ## 0. Set up first (fresh container)
 - Repo: winningtech442-droid/claude-animated-shorts. The latest work is on branch `claude/sharp-ritchie-5744u1`, not the default branch. First run `git fetch origin claude/sharp-ritchie-5744u1 && git merge --no-edit FETCH_HEAD` on this session's own branch. Commit and push to the branch this session's instructions name. Never open a PR. Never put model names in commits.
@@ -32,6 +32,17 @@ Make five Phoneverse episodes from start to finish, one after another, with no a
 - **Music and fonts:** no ripped or copyrighted music. Use `music_pluck.py` or the studio's synth beds.
 - **Weak spots the user said to leave alone:** the boxy car, arm blur, the striped polo.
 
+## 2c. Already fixed on QR Parking v2: don't regress
+- The voice was flat. Now it's Chatterbox Puck at exaggeration 0.7–1.2, with exclamations; each line is fitted to its slot at no more than 1.25x.
+- Every mentioned thing had to be shown: the thief holding the bank card, a 10-second stopwatch on "ten seconds", Mom liking and following on her own phone, the scammers' Christmas party set, a card lost in snow for "last year", a toll gantry, an account draining to $0.
+- Compose silently reused old frames. Always pass `--redo`, or clear `build/<slug>_comp`.
+- A stopwatch overlapped a chip. Keep overlays below the chip band (y > 600 on 1080x1920) and away from the caption at the centre.
+- The 🤦 emoji lingered into the next shot. Emoji pops end at their shot cut.
+- A camera inside geometry gave dark frames. Check mean luma on every test still.
+- Set dressing was hidden behind the subject (the tree). Place set pieces relative to the camera's view direction, then verify on the still.
+- Captions: "$12" and "reportfraud.ftc.gov" show in display form; long words shrink to fit; no chunk ends on a filler word.
+- The cover is a raw render frame (no burned caption) plus a 2-line hook bar.
+
 ## 3. Episodes (US audience)
 In order:
 1. **Toll road text that empties accounts.** The QR Parking video promised this one. Sources: FTC and FBI IC3 alerts on unpaid-toll smishing.
@@ -40,7 +51,7 @@ In order:
 4. **"Your bank's fraud team" call that asks you to move money to a "safe account".** Source: FTC bank impersonation guidance.
 5. **"Pay with gift cards" holiday scam.** Source: FTC, "only scammers ask for gift cards".
 
-Each episode teases the next one at its end. If a topic's facts can't be sourced, swap it for another FTC-documented phone scam and say why.
+Each episode teases the next one on this list at its end (EP5 teases "Next: the fake charity text"). If your topic's facts can't be sourced, keep the theme, change the angle, and say why. Don't take another session's topic.
 
 ## 4. Pipeline per episode
 1. **Script:** 22–26 lines. Save `drafts/phoneverse-<slug>/SCRIPT.md` and `audio/voice.txt` (puck rows, with `{display|spoken}` tokens for numbers and URLs).
@@ -102,6 +113,6 @@ Log each pass in `drafts/<slug>/QC_LOG.md` as a list of what was found, what was
   - posting time in ET and UK
 - Commit and push: scripts, JSON files, MP4, cover and POST.md. Large regenerable WAVs and build frames go in .gitignore.
 - Send the MP4 and cover with SendUserFile, and paste the post package in chat. Keep chat short and brutal: what's good, what's still weak, and one line on current demand and supply in phone-scam content.
-- Then start the next episode.
+- Done.
 
 Never post anything to social accounts. Never touch the What If Britain accounts or data. Push only to this session's branch.

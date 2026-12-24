@@ -1,4 +1,4 @@
-Make five What If Britain episodes from start to finish, one after another, with no approval stops. The user has approved everything in advance. After each finished episode, send the MP4 and its post package to chat, then start the next episode without waiting. Episodes to make this session: EP_RANGE = 23-27 (if the user wrote another range, make only those).
+Make ONE What If Britain episode from start to finish: the episode named in this session's first message (EP = 23, 24, 25, 26 or 27; its topic is in section 3). There are no approval stops; the user has approved everything in advance. Other sessions are making the other episodes at the same time, so touch only your own episode's files (plus one line each in Root.tsx and ORDER.txt).
 
 ## 0. Set up first (fresh container)
 - Repo: winningtech442-droid/claude-animated-shorts. The latest work is on branch `claude/sharp-ritchie-5744u1`, not the default branch. First run `git fetch origin claude/sharp-ritchie-5744u1 && git merge --no-edit FETCH_HEAD` on this session's own branch. Commit and push to the branch this session's instructions name. Never open a PR. Never put model names in commits.
@@ -40,6 +40,37 @@ Make five What If Britain episodes from start to finish, one after another, with
   - If a number can't be sourced, change the line.
 - **Music and fonts:** no ripped or copyrighted music. Use `music_pluck.py` (PLUCK_PROG=wib) or the studio's synth.
 
+## 2b. The time-travel spice (new; required whenever a past year is said)
+Every time a line takes us back in time ("back in 1997", "in 1993", "in my day", "when your nan was young"), do this. Keep it short and fun, not a long effect:
+1. **Rewind (about 0.6–0.9 s), starting just before the year word:**
+   - The picture plays BACKWARDS fast, like a VHS tape rewinding. Remap time so the last ~2 s of the shot run in reverse at about 3x.
+   - Add the tape look: horizontal tracking lines rolling up, slight RGB split, a little jitter, and a "◀◀ REWIND" OSD in the corner in a VCR-style font.
+   - Sound: a synthesized tape-rewind whirr plus a click at the end. Make it yourself with numpy or ffmpeg; nothing ripped.
+2. **The past:**
+   - From the year word until the line goes back to "today", that scene is black and white: grayscale with a light film grain, a soft vignette, and a faint flicker.
+   - Chart objects and labels can keep their colour so the numbers still pop. Decide per shot, and keep it readable.
+3. **Funny old versions of the characters while in the past:** a small, comic change suited to the era, not a new character. For example:
+   - Alfie with a big moustache, a flat cap or bowl haircut, and big glasses
+   - Nan younger, with a beehive
+   - Dad with sideburns and wide lapels
+   - Mate with a shell suit or curtains haircut for the 90s
+   Add these as accessory props or look overrides in the Person/Look system; don't swap the rig.
+4. **Back to today:** a quick fast-forward (▶▶ FF, about 0.4 s, colour snapping back) when the script returns to "today" or "now".
+5. **Build it once and reuse it:** put it in a shared module (for example `src/ep/kit/timeTravel.tsx`) with a single call, such as `pastRanges: [[tStart, tEnd, 'rewind']]`.
+   - If another session already pushed one, merge and reuse it; otherwise write your own inside your episode folder, so parallel sessions don't conflict.
+   - Captions stay in colour and stay readable throughout.
+   - Add "rewind plays, B&W holds, old look visible, FF back" as a row in the show audit and in the QC loop.
+
+## 2c. Already fixed on EP22: don't regress
+- Voices were flat. Now Chatterbox uses exaggeration 0.6–1.2, with exclamations; the narrator is Michael (US) from `voices/michael.wav`; characters stay British.
+- Every mentioned thing had to be shown: worker with payslip, empty wallet, money pouring into the house, both friends, Dad's speech bubble, Follow pop, RENT vs PAY letters.
+- The phone chart card was too small. It's now about 780 px wide, with 52 px values and 54 px titles.
+- A glass scaled to 0 left an orange disc. Hide anything below 0.05 scale.
+- A friend was cut by the frame edge, and the rent letters were cut off. Check every guest's x position against the camera width.
+- Caption colour: map speaker `michael` to `narrator`. `lines.json` uses the key `i`.
+- The cover needs a solid bar so the burned-in caption doesn't show through.
+- Stated geography: house-price ratios are England and Wales; chart years must match the source release.
+
 ## 3. Episodes
 In order:
 - **EP23: Why your rent goes up faster than your pay.** EP22 promised this one. Sources: ONS Price Index of Private Rents, and ONS average weekly earnings.
@@ -48,7 +79,7 @@ In order:
 - **EP26: Shrinkflation: same price, smaller snack.** Use ONS shrinkflation analysis. Use generic snacks, never brands.
 - **EP27: Council tax since 1993.** Source: gov.uk average Band D council tax statistics.
 
-Each episode teases the next one at its end. If a topic can't be sourced or repeats an earlier episode (check ORDER.txt and the `src/episodes` folders), swap it and say why.
+Each episode teases the next one on this list at its end (EP27 teases "Next: what a pound bought in your birth year"). If your topic can't be sourced, keep the theme, change the angle, and say why. Don't take another session's topic.
 
 ## 4. Pipeline per episode
 1. **Script:** `SCRIPT.md` and `voice.txt`, with rows `speaker|exaggeration|cfg|pause|text` and `{display|spoken}` tokens for numbers and £.
@@ -88,6 +119,7 @@ Find these flaws, fix them, and check again:
   - chart years and values match `facts.md`
   - the geography is stated correctly
 - **Words:** no UK slang in narration.
+- **Time travel:** each past year said gets a rewind that starts within 0.15 s of the year word, B&W that holds through the past section, old looks that are visible and funny at 360 px, and an FF back to colour on "today". Captions stay readable, and chart numbers stay legible in B&W. The rewind never runs longer than 0.9 s.
 
 Log each pass in `src/episodes/<ep>/QC_LOG.md` as a list of what was found, what was fixed, and what is still open. After 3 passes, ship anyway and list the remaining flaws honestly.
 
@@ -105,6 +137,6 @@ Log each pass in `src/episodes/<ep>/QC_LOG.md` as a list of what was found, what
   - posting time in UK time
 - Commit and push the episode code, JSON files, `facts.md`, `SHOW_AUDIT.md`, `QC_LOG.md`, MP4, cover and POST.md. Large regenerable WAVs and chunks go in .gitignore.
 - Send the MP4 and cover with SendUserFile, and paste the post package in chat. Keep chat short and brutal: what's good, what's still weak, and one line on current demand and supply in UK money-explainer content.
-- Then start the next episode.
+- Done. Merge conflicts in Root.tsx or ORDER.txt are expected later, when the 5 branches are combined; keep both sides' lines.
 
 Never post anything to social accounts. Never touch the Phoneverse accounts or data. Push only to this session's branch.
