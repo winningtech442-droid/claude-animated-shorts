@@ -1,0 +1,1388 @@
+[
+{
+"text": "You",
+"start": 0.0,
+"end": 0.36,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "buy",
+"start": 0.36,
+"end": 0.68,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "your",
+"start": 0.68,
+"end": 0.85,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "favourite",
+"start": 0.85,
+"end": 1.3,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "chocolate",
+"start": 1.3,
+"end": 1.68,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "bar,",
+"start": 1.68,
+"end": 2.06,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "it",
+"start": 2.31,
+"end": 2.43,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "costs",
+"start": 2.43,
+"end": 2.81,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "the",
+"start": 2.81,
+"end": 2.89,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "same",
+"start": 2.89,
+"end": 3.3,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "as",
+"start": 3.3,
+"end": 3.43,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "always,",
+"start": 3.43,
+"end": 3.93,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "but",
+"start": 4.12,
+"end": 4.38,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "it",
+"start": 4.38,
+"end": 4.47,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "looks",
+"start": 4.47,
+"end": 4.83,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "smaller,",
+"start": 4.83,
+"end": 5.33,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "right?!",
+"start": 5.33,
+"end": 5.79,
+"speaker": "michael",
+"line": 1
+},
+{
+"text": "It's",
+"start": 5.93,
+"end": 6.077,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "called",
+"start": 6.077,
+"end": 6.372,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "shrinkflation,",
+"start": 6.372,
+"end": 6.814,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "and",
+"start": 6.814,
+"end": 6.961,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "here's",
+"start": 6.961,
+"end": 7.255,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "the",
+"start": 7.255,
+"end": 7.403,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "trick.",
+"start": 7.403,
+"end": 7.55,
+"speaker": "michael",
+"line": 2
+},
+{
+"text": "The",
+"start": 7.77,
+"end": 7.947,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "bar",
+"start": 7.947,
+"end": 8.125,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "goes",
+"start": 8.125,
+"end": 8.302,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "from",
+"start": 8.302,
+"end": 8.48,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "85g",
+"start": 8.48,
+"end": 9.367,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "to",
+"start": 9.367,
+"end": 9.545,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "80g,",
+"start": 9.545,
+"end": 10.077,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "but",
+"start": 10.077,
+"end": 10.255,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "the",
+"start": 10.255,
+"end": 10.432,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "price",
+"start": 10.432,
+"end": 10.787,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "stays",
+"start": 10.787,
+"end": 10.965,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "exactly",
+"start": 10.965,
+"end": 11.497,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "the",
+"start": 11.497,
+"end": 11.675,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "same,",
+"start": 11.675,
+"end": 12.03,
+"speaker": "michael",
+"line": 3
+},
+{
+"text": "so",
+"start": 12.17,
+"end": 12.32,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "you",
+"start": 12.32,
+"end": 12.51,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "just",
+"start": 12.51,
+"end": 12.71,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "paid",
+"start": 12.71,
+"end": 13.12,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "about",
+"start": 13.27,
+"end": 13.47,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "6%",
+"start": 13.47,
+"end": 14.11,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "more,",
+"start": 14.11,
+"end": 14.48,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "and",
+"start": 14.66,
+"end": 14.9,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "nobody",
+"start": 14.9,
+"end": 15.31,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "told",
+"start": 15.31,
+"end": 15.69,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "you!",
+"start": 15.69,
+"end": 16.05,
+"speaker": "michael",
+"line": 4
+},
+{
+"text": "Six",
+"start": 16.29,
+"end": 16.91,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "percent?!",
+"start": 16.91,
+"end": 18.01,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "For",
+"start": 18.28,
+"end": 18.7,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "less",
+"start": 18.7,
+"end": 19.02,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "chocolate?!",
+"start": 19.02,
+"end": 19.72,
+"speaker": "alfie",
+"line": 5
+},
+{
+"text": "But",
+"start": 19.83,
+"end": 19.98,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "back",
+"start": 19.98,
+"end": 20.26,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "in",
+"start": 20.26,
+"end": 20.35,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "2015,",
+"start": 20.35,
+"end": 21.21,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "the",
+"start": 21.44,
+"end": 21.53,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "government's",
+"start": 21.53,
+"end": 22.05,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "price",
+"start": 22.05,
+"end": 22.41,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "checkers",
+"start": 22.41,
+"end": 22.8,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "went",
+"start": 22.8,
+"end": 23.0,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "hunting,",
+"start": 23.0,
+"end": 23.55,
+"speaker": "michael",
+"line": 6
+},
+{
+"text": "and",
+"start": 23.61,
+"end": 23.75,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "they",
+"start": 23.75,
+"end": 23.87,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "found",
+"start": 23.87,
+"end": 24.24,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "206",
+"start": 24.24,
+"end": 25.12,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "products",
+"start": 25.12,
+"end": 25.5,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "that",
+"start": 25.5,
+"end": 25.64,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "got",
+"start": 25.64,
+"end": 25.76,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "smaller,",
+"start": 25.76,
+"end": 26.34,
+"speaker": "michael",
+"line": 7
+},
+{
+"text": "and",
+"start": 26.44,
+"end": 26.607,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "only",
+"start": 26.607,
+"end": 26.94,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "79",
+"start": 26.94,
+"end": 27.773,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "that",
+"start": 27.773,
+"end": 27.94,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "got",
+"start": 27.94,
+"end": 28.107,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "bigger!",
+"start": 28.107,
+"end": 28.44,
+"speaker": "michael",
+"line": 8
+},
+{
+"text": "That's",
+"start": 28.8,
+"end": 29.07,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "2.6",
+"start": 29.07,
+"end": 29.97,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "times",
+"start": 29.97,
+"end": 30.38,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "more",
+"start": 30.38,
+"end": 30.57,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "shrinking",
+"start": 30.57,
+"end": 31.01,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "than",
+"start": 31.01,
+"end": 31.14,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "growing!",
+"start": 31.14,
+"end": 31.62,
+"speaker": "michael",
+"line": 9
+},
+{
+"text": "And",
+"start": 31.73,
+"end": 31.88,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "the",
+"start": 31.88,
+"end": 31.94,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "worst",
+"start": 31.94,
+"end": 32.38,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "aisle?",
+"start": 32.38,
+"end": 32.72,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "Chocolate",
+"start": 33.09,
+"end": 33.66,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "and",
+"start": 33.66,
+"end": 33.75,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "sweets!",
+"start": 33.75,
+"end": 34.33,
+"speaker": "michael",
+"line": 10
+},
+{
+"text": "Over",
+"start": 34.67,
+"end": 34.9,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "five",
+"start": 34.9,
+"end": 35.31,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "years,",
+"start": 35.31,
+"end": 35.72,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "smaller",
+"start": 35.87,
+"end": 36.25,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "packs",
+"start": 36.25,
+"end": 36.62,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "added",
+"start": 36.62,
+"end": 36.87,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "about",
+"start": 36.87,
+"end": 37.04,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "1.2%",
+"start": 37.04,
+"end": 38.16,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "to",
+"start": 38.16,
+"end": 38.28,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "their",
+"start": 38.28,
+"end": 38.4,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "real",
+"start": 38.4,
+"end": 38.66,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "price.",
+"start": 38.66,
+"end": 39.1,
+"speaker": "michael",
+"line": 11
+},
+{
+"text": "So",
+"start": 39.29,
+"end": 39.52,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "today,",
+"start": 39.52,
+"end": 40.13,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "ignore",
+"start": 40.28,
+"end": 40.77,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "the",
+"start": 40.77,
+"end": 40.88,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "big",
+"start": 40.88,
+"end": 41.12,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "price,",
+"start": 41.12,
+"end": 41.64,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "and",
+"start": 41.64,
+"end": 41.93,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "check",
+"start": 41.93,
+"end": 42.2,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "the",
+"start": 42.2,
+"end": 42.28,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "tiny",
+"start": 42.28,
+"end": 42.67,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "price",
+"start": 42.67,
+"end": 42.99,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "per",
+"start": 42.99,
+"end": 43.11,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "100g",
+"start": 43.11,
+"end": 43.94,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "on",
+"start": 43.94,
+"end": 44.07,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "the",
+"start": 44.07,
+"end": 44.13,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "label!",
+"start": 44.13,
+"end": 44.61,
+"speaker": "michael",
+"line": 12
+},
+{
+"text": "The",
+"start": 44.67,
+"end": 44.77,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "pack",
+"start": 44.77,
+"end": 45.06,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "can",
+"start": 45.06,
+"end": 45.2,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "shrink,",
+"start": 45.2,
+"end": 45.69,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "but",
+"start": 45.83,
+"end": 45.99,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "that",
+"start": 45.99,
+"end": 46.18,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "number",
+"start": 46.18,
+"end": 46.49,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "can't",
+"start": 46.49,
+"end": 46.8,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "hide!",
+"start": 46.8,
+"end": 47.4,
+"speaker": "michael",
+"line": 13
+},
+{
+"text": "I",
+"start": 47.51,
+"end": 47.82,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "knew",
+"start": 47.82,
+"end": 48.18,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "those",
+"start": 48.18,
+"end": 48.5,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "biscuits",
+"start": 48.5,
+"end": 49.01,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "were",
+"start": 49.01,
+"end": 49.09,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "getting",
+"start": 49.09,
+"end": 49.47,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "thinner,",
+"start": 49.47,
+"end": 49.84,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "love.",
+"start": 50.07,
+"end": 50.51,
+"speaker": "nan",
+"line": 14
+},
+{
+"text": "So",
+"start": 50.69,
+"end": 50.81,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "my",
+"start": 50.81,
+"end": 50.92,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "crisps",
+"start": 50.92,
+"end": 51.54,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "aren't",
+"start": 51.7,
+"end": 51.88,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "vanishing",
+"start": 51.88,
+"end": 52.47,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "just",
+"start": 52.67,
+"end": 52.84,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "because",
+"start": 52.84,
+"end": 53.1,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "of",
+"start": 53.1,
+"end": 53.2,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "me?",
+"start": 53.2,
+"end": 53.6,
+"speaker": "mate",
+"line": 15
+},
+{
+"text": "Nope.",
+"start": 53.71,
+"end": 54.19,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "Mostly,",
+"start": 54.34,
+"end": 54.9,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "it's",
+"start": 54.9,
+"end": 55.08,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "you!",
+"start": 55.08,
+"end": 55.45,
+"speaker": "michael",
+"line": 16
+},
+{
+"text": "Send",
+"start": 55.61,
+"end": 55.96,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "this",
+"start": 55.96,
+"end": 56.1,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "to",
+"start": 56.1,
+"end": 56.22,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "your",
+"start": 56.22,
+"end": 56.35,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "mum",
+"start": 56.35,
+"end": 56.68,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "who",
+"start": 56.68,
+"end": 56.78,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "swears",
+"start": 56.78,
+"end": 57.14,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "the",
+"start": 57.14,
+"end": 57.21,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "snacks",
+"start": 57.21,
+"end": 57.69,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "used",
+"start": 57.69,
+"end": 57.99,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "to",
+"start": 57.99,
+"end": 58.05,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "be",
+"start": 58.05,
+"end": 58.19,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "bigger,",
+"start": 58.19,
+"end": 58.58,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "and",
+"start": 58.75,
+"end": 58.95,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "tell",
+"start": 58.95,
+"end": 59.14,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "her",
+"start": 59.14,
+"end": 59.24,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "to",
+"start": 59.24,
+"end": 59.3,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "follow",
+"start": 59.3,
+"end": 59.61,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "me!",
+"start": 59.61,
+"end": 59.95,
+"speaker": "michael",
+"line": 17
+},
+{
+"text": "She's",
+"start": 60.01,
+"end": 60.33,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "right",
+"start": 60.33,
+"end": 60.59,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "about",
+"start": 60.59,
+"end": 60.84,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "the",
+"start": 60.84,
+"end": 60.94,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "snacks,",
+"start": 60.94,
+"end": 61.36,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "and",
+"start": 61.36,
+"end": 61.62,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "wrong",
+"start": 61.62,
+"end": 61.94,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "about",
+"start": 61.94,
+"end": 62.24,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "who",
+"start": 62.24,
+"end": 62.42,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "ate",
+"start": 62.42,
+"end": 62.57,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "them.",
+"start": 62.57,
+"end": 62.74,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "Classic",
+"start": 62.93,
+"end": 63.42,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "mum!",
+"start": 63.42,
+"end": 63.82,
+"speaker": "michael",
+"line": 18
+},
+{
+"text": "Next,",
+"start": 64.06,
+"end": 64.46,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "why",
+"start": 64.46,
+"end": 64.9,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "your",
+"start": 64.9,
+"end": 65.07,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "council",
+"start": 65.07,
+"end": 65.55,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "tax",
+"start": 65.55,
+"end": 65.9,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "keeps",
+"start": 65.9,
+"end": 66.15,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "going",
+"start": 66.15,
+"end": 66.53,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "up.",
+"start": 66.53,
+"end": 66.82,
+"speaker": "michael",
+"line": 19
+},
+{
+"text": "Next",
+"start": 67.15,
+"end": 67.45,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "time",
+"start": 67.45,
+"end": 67.75,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "you",
+"start": 67.75,
+"end": 67.87,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "buy",
+"start": 67.87,
+"end": 68.12,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "your",
+"start": 68.12,
+"end": 68.26,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "favourite",
+"start": 68.26,
+"end": 68.62,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "chocolate",
+"start": 68.62,
+"end": 68.98,
+"speaker": "michael",
+"line": 20
+},
+{
+"text": "bar,",
+"start": 68.98,
+"end": 69.35,
+"speaker": "michael",
+"line": 20
+}
+]

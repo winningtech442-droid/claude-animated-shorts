@@ -1,0 +1,224 @@
+[
+ {
+  "i": 1,
+  "speaker": "michael",
+  "text": "You buy your favourite chocolate bar, it costs the same as always, but it looks smaller, right?!",
+  "start": 0.0,
+  "end": 5.8,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_michael.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "michael",
+  "text": "It's called shrinkflation, and here's the trick.",
+  "start": 5.9,
+  "end": 7.63,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/02_michael.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "michael",
+  "text": "The bar goes from 85g to 80g, but the price stays exactly the same,",
+  "start": 7.73,
+  "end": 12.12,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_michael.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "michael",
+  "text": "so you just paid about 6% more, and nobody told you!",
+  "start": 12.17,
+  "end": 16.14,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/04_michael.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "alfie",
+  "text": "Six percent?! For less chocolate?!",
+  "start": 16.29,
+  "end": 19.73,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/05_alfie.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "michael",
+  "text": "But back in 2015, the government's price checkers went hunting,",
+  "start": 19.83,
+  "end": 23.56,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_michael.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "michael",
+  "text": "and they found 206 products that got smaller,",
+  "start": 23.61,
+  "end": 26.35,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/07_michael.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "michael",
+  "text": "and only 79 that got bigger!",
+  "start": 26.4,
+  "end": 28.53,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/08_michael.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "michael",
+  "text": "That's 2.6 times more shrinking than growing!",
+  "start": 28.61,
+  "end": 31.63,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/09_michael.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "michael",
+  "text": "And the worst aisle? Chocolate and sweets!",
+  "start": 31.73,
+  "end": 34.34,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/10_michael.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "michael",
+  "text": "Over five years, smaller packs added about 1.2% to their real price.",
+  "start": 34.39,
+  "end": 39.19,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/11_michael.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "michael",
+  "text": "So today, ignore the big price, and check the tiny price per 100g on the label!",
+  "start": 39.29,
+  "end": 44.62,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/12_michael.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "michael",
+  "text": "The pack can shrink, but that number can't hide!",
+  "start": 44.67,
+  "end": 47.41,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/13_michael.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "nan",
+  "text": "I knew those biscuits were getting thinner, love.",
+  "start": 47.51,
+  "end": 50.59,
+  "exaggeration": 0.6,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/14_nan.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "mate",
+  "text": "So my crisps aren't vanishing just because of me?",
+  "start": 50.69,
+  "end": 53.61,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/15_mate.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "michael",
+  "text": "Nope. Mostly, it's you!",
+  "start": 53.71,
+  "end": 55.46,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/16_michael.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "michael",
+  "text": "Send this to your mum who swears the snacks used to be bigger, and tell her to follow me!",
+  "start": 55.61,
+  "end": 59.96,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_michael.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "michael",
+  "text": "She's right about the snacks, and wrong about who ate them. Classic mum!",
+  "start": 60.01,
+  "end": 63.91,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/18_michael.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "michael",
+  "text": "Next, why your council tax keeps going up.",
+  "start": 64.06,
+  "end": 66.83,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_michael.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "michael",
+  "text": "Next time you buy your favourite chocolate bar,",
+  "start": 66.98,
+  "end": 69.36,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/20_michael.wav"
+ }
+]

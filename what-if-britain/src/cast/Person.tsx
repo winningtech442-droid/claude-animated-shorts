@@ -401,7 +401,8 @@ const Head: React.FC<{ look: Look; f: Face }> = ({ look, f }) => {
 export const Person: React.FC<{
   look: Look; face: Face; body?: Partial<Body>; position?: [number, number, number]; rotationY?: number; scale?: number; pinGlow?: number;
   heldL?: React.ReactNode; heldR?: React.ReactNode; // props in the hands (clipboard, walking stick, envelope...)
-}> = ({ look, face, body = {}, position = [0, 0, 0], rotationY = 0, scale = 1, pinGlow = 0, heldL, heldR }) => {
+  headProp?: React.ReactNode; // worn on the head in head space (era moustache, cap, wig): accessories without a new rig
+}> = ({ look, face, body = {}, position = [0, 0, 0], rotationY = 0, scale = 1, pinGlow = 0, heldL, heldR, headProp }) => {
   const b: Body = { ...BODY, ...body };
   // stoop: bent back, rounded shoulders, the head lifted so the face still looks ahead, knees a little soft
   const st = look.stoop ?? 0;
@@ -539,6 +540,7 @@ export const Person: React.FC<{
         </mesh>
         <group position={[0, shoulderY + 0.074 + 0.176 * hs, 0.01 + 0.03 * st]} rotation={[d2r(b.headNod), d2r(b.headTurn), d2r(b.headTilt)]} scale={1.38 * hs}>
           <Head look={look} f={face} />
+          {headProp}
         </group>
         </group>
       </group>

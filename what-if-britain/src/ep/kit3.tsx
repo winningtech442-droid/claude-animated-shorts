@@ -24,6 +24,7 @@ export type Actor = {
   keys: Key3[];
   pin?: (ts: number) => number; // pin glow
   heldL?: (ts: number) => React.ReactNode; heldR?: (ts: number) => React.ReactNode;
+  headProp?: (ts: number) => React.ReactNode; // worn on the head (era moustache, wig, cap)
   seed?: number; noBreath?: boolean;
   mute?: boolean; // no lip flap (e.g. the speaker's mouth is hidden or the line is a voice in their head)
 };
@@ -55,7 +56,7 @@ export const ActorView: React.FC<{ a: Actor; ts: number; t: number; talk?: numbe
   return (
     <group position={[body.x ?? 0, root.y, root.z]} rotation={[root.rx, root.ry, root.rz]} scale={root.scale}>
       <Person look={look} face={face} body={body} rotationY={body.turnY ?? 0}
-        pinGlow={a.pin ? a.pin(ts) : 0} heldL={a.heldL?.(ts)} heldR={a.heldR?.(ts)} />
+        pinGlow={a.pin ? a.pin(ts) : 0} heldL={a.heldL?.(ts)} heldR={a.heldR?.(ts)} headProp={a.headProp?.(ts)} />
     </group>
   );
 };
@@ -126,6 +127,7 @@ export const makeEpisode3 = (cfg: {
   hook?: { node: React.ReactNode; until: number };
   title?: { at: number; until: number };
   blackAt?: number; // the hard cut to black after the cliffhanger: pure black, no captions, to the end
+  noCaps?: boolean; // the episode draws its own captions (e.g. outside a time-remap or a grade)
   caps?: 'lower' | 'centre'; // centre (proposal, 20 Dec 2026): mid-screen, 1-2 words a page, each page fades up blurred to sharp
 }) => {
   const centre = cfg.caps === 'centre';
@@ -189,7 +191,7 @@ export const makeEpisode3 = (cfg: {
           );
         })() : null}
 
-        {page ? (
+        {page && !cfg.noCaps ? (
           <div style={centre ? { position: 'absolute', left: 40, right: 40, top: H / 2 - 70, textAlign: 'center', filter: `blur(${10 * (1 - prog(t, page.start - 0.04, page.start + 0.12, 'out'))}px)`, opacity: prog(t, page.start - 0.04, page.start + 0.1), transform: `translateY(${24 * (1 - prog(t, page.start - 0.04, page.start + 0.14, 'out'))}px)` }
             : { position: 'absolute', left: 50, right: 50, top: 1300, textAlign: 'center' }}>
             {page.words.map((wi, k) => {

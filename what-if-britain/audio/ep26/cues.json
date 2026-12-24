@@ -1,0 +1,529 @@
+[
+ {
+  "type": "bed",
+  "file": "WIB Bed",
+  "at": 0,
+  "to": 69.56,
+  "db": -4,
+  "fade_in": 0.05,
+  "fade_out": 0.2,
+  "env": [
+   [
+    20.200000000000003,
+    0
+   ],
+   [
+    21.000000000000004,
+    -9
+   ],
+   [
+    39.470000000000006,
+    -9
+   ],
+   [
+    39.870000000000005,
+    0
+   ]
+  ]
+ },
+ {
+  "at": 0.0,
+  "file": "Whoosh 3",
+  "db": -15,
+  "align": "start"
+ },
+ {
+  "at": 4.73,
+  "file": "Pop",
+  "db": -15,
+  "align": "peak",
+  "pitch": 1.3
+ },
+ {
+  "at": 2.89,
+  "file": "Tick",
+  "db": -16,
+  "align": "peak",
+  "pitch": 1.1
+ },
+ {
+  "at": 6.272,
+  "file": "Soft Hit",
+  "db": -11,
+  "align": "peak"
+ },
+ {
+  "at": 6.272,
+  "file": "Shutter",
+  "db": -15,
+  "align": "peak",
+  "pitch": 0.6
+ },
+ {
+  "at": 7.680000000000001,
+  "file": "Whoosh 2",
+  "db": -16,
+  "align": "start"
+ },
+ {
+  "at": 8.280000000000001,
+  "file": "Pop",
+  "db": -16,
+  "align": "peak",
+  "pitch": 0.9
+ },
+ {
+  "at": 9.045,
+  "file": "Riser",
+  "db": -24,
+  "align": "end"
+ },
+ {
+  "at": 9.645,
+  "file": "Tick",
+  "db": -14,
+  "align": "peak",
+  "pitch": 0.8
+ },
+ {
+  "at": 11.675,
+  "file": "Tick",
+  "db": -16,
+  "align": "peak",
+  "pitch": 1.2
+ },
+ {
+  "at": 13.47,
+  "file": "Soft Hit",
+  "db": -12,
+  "align": "peak",
+  "pitch": 1.1
+ },
+ {
+  "at": 13.47,
+  "file": "Pop",
+  "db": -14,
+  "align": "peak",
+  "pitch": 1.4
+ },
+ {
+  "at": 16.24,
+  "file": "Whoosh 1",
+  "db": -18,
+  "align": "start",
+  "pitch": 1.2
+ },
+ {
+  "at": 16.29,
+  "file": "Shutter",
+  "db": -14,
+  "align": "peak",
+  "pitch": 0.5
+ },
+ {
+  "at": 20.200000000000003,
+  "file": "Tape Rewind",
+  "db": -9,
+  "align": "start"
+ },
+ {
+  "at": 23.56,
+  "file": "Whoosh 1",
+  "db": -20,
+  "align": "start"
+ },
+ {
+  "at": 23.99,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 0.9
+ },
+ {
+  "at": 24.133999999999997,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 0.92
+ },
+ {
+  "at": 24.278,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 0.9400000000000001
+ },
+ {
+  "at": 24.421999999999997,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 0.96
+ },
+ {
+  "at": 24.566,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 0.98
+ },
+ {
+  "at": 24.709999999999997,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.0
+ },
+ {
+  "at": 24.854,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.02
+ },
+ {
+  "at": 24.997999999999998,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.04
+ },
+ {
+  "at": 25.142,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.06
+ },
+ {
+  "at": 25.285999999999998,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.08
+ },
+ {
+  "at": 25.43,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.1
+ },
+ {
+  "at": 25.573999999999998,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.12
+ },
+ {
+  "at": 25.718,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.1400000000000001
+ },
+ {
+  "at": 25.862,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.1600000000000001
+ },
+ {
+  "at": 26.006,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.1800000000000002
+ },
+ {
+  "at": 26.15,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.2
+ },
+ {
+  "at": 26.293999999999997,
+  "file": "Tick",
+  "db": -22,
+  "align": "peak",
+  "pitch": 1.22
+ },
+ {
+  "at": 26.69,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.2
+ },
+ {
+  "at": 26.834,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.22
+ },
+ {
+  "at": 26.978,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.24
+ },
+ {
+  "at": 27.122,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.26
+ },
+ {
+  "at": 27.266000000000002,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.28
+ },
+ {
+  "at": 27.41,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.3
+ },
+ {
+  "at": 27.554000000000002,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.3199999999999998
+ },
+ {
+  "at": 27.698,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.3399999999999999
+ },
+ {
+  "at": 27.842000000000002,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.3599999999999999
+ },
+ {
+  "at": 27.986,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 1.38
+ },
+ {
+  "at": 29.07,
+  "file": "Soft Hit",
+  "db": -12,
+  "align": "peak"
+ },
+ {
+  "at": 29.07,
+  "file": "Pop",
+  "db": -14,
+  "align": "peak",
+  "pitch": 0.8
+ },
+ {
+  "at": 31.68,
+  "file": "Whoosh 2",
+  "db": -18,
+  "align": "start",
+  "pitch": 0.9
+ },
+ {
+  "at": 32.99,
+  "file": "Soft Hit",
+  "db": -14,
+  "align": "peak",
+  "pitch": 0.8
+ },
+ {
+  "at": 34.54,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.7
+ },
+ {
+  "at": 34.72,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.73
+ },
+ {
+  "at": 34.9,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.76
+ },
+ {
+  "at": 35.08,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.7899999999999999
+ },
+ {
+  "at": 35.26,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.82
+ },
+ {
+  "at": 35.44,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.85
+ },
+ {
+  "at": 35.62,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.8799999999999999
+ },
+ {
+  "at": 35.8,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.9099999999999999
+ },
+ {
+  "at": 35.98,
+  "file": "Tick",
+  "db": -21,
+  "align": "peak",
+  "pitch": 0.94
+ },
+ {
+  "at": 36.89,
+  "file": "Pop",
+  "db": -13,
+  "align": "peak",
+  "pitch": 1.1
+ },
+ {
+  "at": 39.470000000000006,
+  "file": "Tape FF",
+  "db": -10,
+  "align": "start"
+ },
+ {
+  "at": 40.38,
+  "file": "Whoosh 1",
+  "db": -18,
+  "align": "start",
+  "pitch": 1.6
+ },
+ {
+  "at": 41.88,
+  "file": "Whoosh 1",
+  "db": -18,
+  "align": "end",
+  "pitch": 1.2
+ },
+ {
+  "at": 44.77,
+  "file": "Riser",
+  "db": -25,
+  "align": "start"
+ },
+ {
+  "at": 46.8,
+  "file": "Pop",
+  "db": -12,
+  "align": "peak",
+  "pitch": 1.3
+ },
+ {
+  "at": 47.46,
+  "file": "Whoosh 3",
+  "db": -20,
+  "align": "start",
+  "pitch": 0.8
+ },
+ {
+  "at": 50.64,
+  "file": "Whoosh 2",
+  "db": -19,
+  "align": "start"
+ },
+ {
+  "at": 54.24,
+  "file": "Soft Hit",
+  "db": -13,
+  "align": "peak",
+  "pitch": 1.2
+ },
+ {
+  "at": 54.24,
+  "file": "Pop",
+  "db": -15,
+  "align": "peak",
+  "pitch": 0.7
+ },
+ {
+  "at": 55.81,
+  "file": "Whoosh 1",
+  "db": -19,
+  "align": "start",
+  "pitch": 1.4
+ },
+ {
+  "at": 56.35,
+  "file": "Tick",
+  "db": -14,
+  "align": "peak",
+  "pitch": 1.2
+ },
+ {
+  "at": 59.3,
+  "file": "Pop",
+  "db": -14,
+  "align": "peak",
+  "pitch": 1.2
+ },
+ {
+  "at": 60.11,
+  "file": "Pop",
+  "db": -15,
+  "align": "peak",
+  "pitch": 1.0
+ },
+ {
+  "at": 62.93,
+  "file": "Pop",
+  "db": -12,
+  "align": "peak",
+  "pitch": 0.9
+ },
+ {
+  "at": 64.26,
+  "file": "Whoosh 2",
+  "db": -20,
+  "align": "start",
+  "pitch": 0.7
+ },
+ {
+  "at": 66.93,
+  "file": "Whoosh 3",
+  "db": -15,
+  "align": "end"
+ }
+]
