@@ -1,0 +1,186 @@
+[
+ {
+  "id": "L01",
+  "who": "NARR",
+  "text": "You're selling your couch for $150, and a buyer messages you in seconds!",
+  "start": 0.05,
+  "end": 4.314,
+  "lips": "OFF"
+ },
+ {
+  "id": "L02",
+  "who": "NARR",
+  "text": "But first, he wants to check that you're a real person!",
+  "start": 4.423,
+  "end": 6.995,
+  "lips": "OFF"
+ },
+ {
+  "id": "L03",
+  "who": "NARR",
+  "text": "So he sends a code to your phone, and asks you to read it back.",
+  "start": 7.105,
+  "end": 10.268,
+  "lips": "OFF"
+ },
+ {
+  "id": "L04",
+  "who": "NARR",
+  "text": "It feels harmless, so you send it!",
+  "start": 10.377,
+  "end": 12.159,
+  "lips": "OFF"
+ },
+ {
+  "id": "L05",
+  "who": "NARR",
+  "text": "And he never, ever comes to pick up the couch!",
+  "start": 12.268,
+  "end": 15.15,
+  "lips": "OFF"
+ },
+ {
+  "id": "L06",
+  "who": "NARR",
+  "text": "Because that code was never proof that you're real.",
+  "start": 15.286,
+  "end": 17.577,
+  "lips": "OFF"
+ },
+ {
+  "id": "L07",
+  "who": "NARR",
+  "text": "It was the key to set up a Google Voice number on your phone number!",
+  "start": 17.686,
+  "end": 20.795,
+  "lips": "OFF"
+ },
+ {
+  "id": "L08",
+  "who": "NARR",
+  "text": "Now a scammer has a phone number tied to yours,",
+  "start": 20.905,
+  "end": 23.459,
+  "lips": "OFF"
+ },
+ {
+  "id": "L09",
+  "who": "NARR",
+  "text": "and he uses it to scam other people while hiding behind you!",
+  "start": 23.568,
+  "end": 26.605,
+  "lips": "OFF"
+ },
+ {
+  "id": "L10",
+  "who": "NARR",
+  "text": "And with more of your info, he opens accounts in your name!",
+  "start": 26.714,
+  "end": 30.359,
+  "lips": "OFF"
+ },
+ {
+  "id": "L11",
+  "who": "NARR",
+  "text": "But wait. Stop!",
+  "start": 30.495,
+  "end": 31.705,
+  "lips": "OFF"
+ },
+ {
+  "id": "L12",
+  "who": "NARR",
+  "text": "A real buyer never needs a code to buy a couch.",
+  "start": 31.841,
+  "end": 34.741,
+  "lips": "OFF"
+ },
+ {
+  "id": "L13",
+  "who": "NARR",
+  "text": "That code is only for you, so if you didn't ask for it, don't share it. Ever!",
+  "start": 34.85,
+  "end": 39.068,
+  "lips": "OFF"
+ },
+ {
+  "id": "L14",
+  "who": "NARR",
+  "text": "The FTC says that's a scam, every time!",
+  "start": 39.177,
+  "end": 42.35,
+  "lips": "OFF"
+ },
+ {
+  "id": "L15",
+  "who": "NARR",
+  "text": "Already sent it? Use Google's steps to take your number back,",
+  "start": 42.486,
+  "end": 45.477,
+  "lips": "OFF"
+ },
+ {
+  "id": "L16",
+  "who": "NARR",
+  "text": "and report it at reportfraud.ftc.gov.",
+  "start": 45.586,
+  "end": 48.85,
+  "lips": "OFF"
+ },
+ {
+  "id": "L17",
+  "who": "NARR",
+  "text": "Your neighbors are still sending their codes.",
+  "start": 48.986,
+  "end": 50.886,
+  "lips": "OFF"
+ },
+ {
+  "id": "L18",
+  "who": "NARR",
+  "text": "You're not!",
+  "start": 50.995,
+  "end": 52.114,
+  "lips": "OFF"
+ },
+ {
+  "id": "L19",
+  "who": "NARR",
+  "text": "Do not send this to your mom. Tell her to like and follow me!",
+  "start": 52.25,
+  "end": 55.314,
+  "lips": "OFF"
+ },
+ {
+  "id": "L20",
+  "who": "NARR",
+  "text": "She's selling her bread maker this week,",
+  "start": 55.423,
+  "end": 57.395,
+  "lips": "OFF"
+ },
+ {
+  "id": "L21",
+  "who": "NARR",
+  "text": "and she reads codes to anyone who says please!",
+  "start": 57.505,
+  "end": 59.841,
+  "lips": "OFF"
+ },
+ {
+  "id": "L22",
+  "who": "NARR",
+  "text": "Me? I still can't sell my couch. Nobody wants it!",
+  "start": 59.977,
+  "end": 63.014,
+  "lips": "OFF"
+ },
+ {
+  "id": "L23",
+  "who": "NARR",
+  "text": "Next, the bank call that wants your money in a safe account!",
+  "start": 63.15,
+  "end": 66.759,
+  "lips": "OFF"
+ }
+]

@@ -1,0 +1,1930 @@
+[
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "You're",
+  "display": null,
+  "start": 0.05,
+  "end": 0.205
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "selling",
+  "display": null,
+  "start": 0.205,
+  "end": 0.514
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 0.514,
+  "end": 0.623
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "couch",
+  "display": null,
+  "start": 0.623,
+  "end": 0.941
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "for",
+  "display": null,
+  "start": 0.941,
+  "end": 1.114
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "a",
+  "display": "$150,",
+  "start": 1.114,
+  "end": 1.325
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "hundred",
+  "display": "$150,",
+  "start": 1.325,
+  "end": 1.535
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "and",
+  "display": "$150,",
+  "start": 1.535,
+  "end": 1.746
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "fifty",
+  "display": "$150,",
+  "start": 1.746,
+  "end": 1.957
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "dollars,",
+  "display": "$150,",
+  "start": 1.957,
+  "end": 2.168
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "and",
+  "display": null,
+  "start": 2.168,
+  "end": 2.268
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 2.268,
+  "end": 2.295
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "buyer",
+  "display": null,
+  "start": 2.295,
+  "end": 2.632
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "messages",
+  "display": null,
+  "start": 2.632,
+  "end": 3.086
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "you",
+  "display": null,
+  "start": 3.086,
+  "end": 3.295
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "in",
+  "display": null,
+  "start": 3.295,
+  "end": 3.477
+ },
+ {
+  "line": "L01",
+  "who": "NARR",
+  "word": "seconds!",
+  "display": null,
+  "start": 3.477,
+  "end": 4.241
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "But",
+  "display": null,
+  "start": 4.423,
+  "end": 4.55
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "first,",
+  "display": null,
+  "start": 4.55,
+  "end": 4.859
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "he",
+  "display": null,
+  "start": 4.859,
+  "end": 4.995
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "wants",
+  "display": null,
+  "start": 4.995,
+  "end": 5.205
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 5.205,
+  "end": 5.268
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "check",
+  "display": null,
+  "start": 5.268,
+  "end": 5.505
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "that",
+  "display": null,
+  "start": 5.505,
+  "end": 5.614
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "you're",
+  "display": null,
+  "start": 5.614,
+  "end": 5.932
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 5.932,
+  "end": 5.986
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "real",
+  "display": null,
+  "start": 5.986,
+  "end": 6.432
+ },
+ {
+  "line": "L02",
+  "who": "NARR",
+  "word": "person!",
+  "display": null,
+  "start": 6.432,
+  "end": 6.986
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "So",
+  "display": null,
+  "start": 7.105,
+  "end": 7.259
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "he",
+  "display": null,
+  "start": 7.259,
+  "end": 7.368
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "sends",
+  "display": null,
+  "start": 7.368,
+  "end": 7.723
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 7.723,
+  "end": 7.768
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "code",
+  "display": null,
+  "start": 7.768,
+  "end": 8.15
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 8.15,
+  "end": 8.241
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 8.241,
+  "end": 8.495
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "phone,",
+  "display": null,
+  "start": 8.495,
+  "end": 8.868
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "and",
+  "display": null,
+  "start": 9.05,
+  "end": 9.186
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "asks",
+  "display": null,
+  "start": 9.186,
+  "end": 9.405
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "you",
+  "display": null,
+  "start": 9.405,
+  "end": 9.477
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 9.477,
+  "end": 9.532
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "read",
+  "display": null,
+  "start": 9.532,
+  "end": 9.75
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "it",
+  "display": null,
+  "start": 9.75,
+  "end": 9.841
+ },
+ {
+  "line": "L03",
+  "who": "NARR",
+  "word": "back.",
+  "display": null,
+  "start": 9.841,
+  "end": 10.259
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "It",
+  "display": null,
+  "start": 10.377,
+  "end": 10.55
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "feels",
+  "display": null,
+  "start": 10.55,
+  "end": 10.823
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "harmless,",
+  "display": null,
+  "start": 10.823,
+  "end": 11.323
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "so",
+  "display": null,
+  "start": 11.323,
+  "end": 11.405
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "you",
+  "display": null,
+  "start": 11.405,
+  "end": 11.568
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "send",
+  "display": null,
+  "start": 11.568,
+  "end": 11.932
+ },
+ {
+  "line": "L04",
+  "who": "NARR",
+  "word": "it!",
+  "display": null,
+  "start": 11.932,
+  "end": 12.15
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "And",
+  "display": null,
+  "start": 12.268,
+  "end": 12.395
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "he",
+  "display": null,
+  "start": 12.395,
+  "end": 12.495
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "never,",
+  "display": null,
+  "start": 12.495,
+  "end": 13.123
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "ever",
+  "display": null,
+  "start": 13.223,
+  "end": 13.695
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "comes",
+  "display": null,
+  "start": 13.695,
+  "end": 13.968
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 13.968,
+  "end": 14.05
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "pick",
+  "display": null,
+  "start": 14.05,
+  "end": 14.259
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "up",
+  "display": null,
+  "start": 14.259,
+  "end": 14.368
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "the",
+  "display": null,
+  "start": 14.368,
+  "end": 14.45
+ },
+ {
+  "line": "L05",
+  "who": "NARR",
+  "word": "couch!",
+  "display": null,
+  "start": 14.45,
+  "end": 15.077
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "Because",
+  "display": null,
+  "start": 15.286,
+  "end": 15.423
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "that",
+  "display": null,
+  "start": 15.423,
+  "end": 15.614
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "code",
+  "display": null,
+  "start": 15.614,
+  "end": 15.877
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "was",
+  "display": null,
+  "start": 15.877,
+  "end": 16.059
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "never",
+  "display": null,
+  "start": 16.059,
+  "end": 16.559
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "proof",
+  "display": null,
+  "start": 16.559,
+  "end": 16.959
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "that",
+  "display": null,
+  "start": 16.959,
+  "end": 17.086
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "you're",
+  "display": null,
+  "start": 17.086,
+  "end": 17.232
+ },
+ {
+  "line": "L06",
+  "who": "NARR",
+  "word": "real.",
+  "display": null,
+  "start": 17.232,
+  "end": 17.495
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "It",
+  "display": null,
+  "start": 17.686,
+  "end": 17.786
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "was",
+  "display": null,
+  "start": 17.786,
+  "end": 17.941
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "the",
+  "display": null,
+  "start": 17.941,
+  "end": 18.023
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "key",
+  "display": null,
+  "start": 18.023,
+  "end": 18.277
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 18.277,
+  "end": 18.35
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "set",
+  "display": null,
+  "start": 18.35,
+  "end": 18.577
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "up",
+  "display": null,
+  "start": 18.577,
+  "end": 18.705
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 18.705,
+  "end": 18.75
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "Google",
+  "display": null,
+  "start": 18.75,
+  "end": 19.077
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "Voice",
+  "display": null,
+  "start": 19.077,
+  "end": 19.386
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "number",
+  "display": null,
+  "start": 19.386,
+  "end": 19.65
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "on",
+  "display": null,
+  "start": 19.65,
+  "end": 19.805
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 19.805,
+  "end": 19.914
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "phone",
+  "display": null,
+  "start": 19.914,
+  "end": 20.295
+ },
+ {
+  "line": "L07",
+  "who": "NARR",
+  "word": "number!",
+  "display": null,
+  "start": 20.295,
+  "end": 20.786
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "Now",
+  "display": null,
+  "start": 20.905,
+  "end": 21.232
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 21.232,
+  "end": 21.295
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "scammer",
+  "display": null,
+  "start": 21.295,
+  "end": 21.741
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "has",
+  "display": null,
+  "start": 21.741,
+  "end": 21.895
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 21.895,
+  "end": 21.923
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "phone",
+  "display": null,
+  "start": 21.923,
+  "end": 22.186
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "number",
+  "display": null,
+  "start": 22.186,
+  "end": 22.514
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "tied",
+  "display": null,
+  "start": 22.632,
+  "end": 22.923
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 22.923,
+  "end": 23.014
+ },
+ {
+  "line": "L08",
+  "who": "NARR",
+  "word": "yours,",
+  "display": null,
+  "start": 23.014,
+  "end": 23.45
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "and",
+  "display": null,
+  "start": 23.568,
+  "end": 23.686
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "he",
+  "display": null,
+  "start": 23.686,
+  "end": 23.741
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "uses",
+  "display": null,
+  "start": 23.741,
+  "end": 24.168
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "it",
+  "display": null,
+  "start": 24.168,
+  "end": 24.25
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 24.25,
+  "end": 24.323
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "scam",
+  "display": null,
+  "start": 24.323,
+  "end": 24.805
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "other",
+  "display": null,
+  "start": 24.805,
+  "end": 24.932
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "people",
+  "display": null,
+  "start": 24.932,
+  "end": 25.305
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "while",
+  "display": null,
+  "start": 25.414,
+  "end": 25.559
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "hiding",
+  "display": null,
+  "start": 25.559,
+  "end": 25.932
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "behind",
+  "display": null,
+  "start": 25.932,
+  "end": 26.332
+ },
+ {
+  "line": "L09",
+  "who": "NARR",
+  "word": "you!",
+  "display": null,
+  "start": 26.332,
+  "end": 26.595
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "And",
+  "display": null,
+  "start": 26.714,
+  "end": 26.877
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "with",
+  "display": null,
+  "start": 26.877,
+  "end": 27.014
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "more",
+  "display": null,
+  "start": 27.014,
+  "end": 27.25
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "of",
+  "display": null,
+  "start": 27.25,
+  "end": 27.323
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 27.323,
+  "end": 27.486
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "info,",
+  "display": null,
+  "start": 27.486,
+  "end": 27.841
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "he",
+  "display": null,
+  "start": 28.014,
+  "end": 28.195
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "opens",
+  "display": null,
+  "start": 28.195,
+  "end": 28.55
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "accounts",
+  "display": null,
+  "start": 28.55,
+  "end": 29.059
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "in",
+  "display": null,
+  "start": 29.159,
+  "end": 29.423
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 29.423,
+  "end": 29.723
+ },
+ {
+  "line": "L10",
+  "who": "NARR",
+  "word": "name!",
+  "display": null,
+  "start": 29.723,
+  "end": 30.35
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "But",
+  "display": null,
+  "start": 30.495,
+  "end": 30.595
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "wait.",
+  "display": null,
+  "start": 30.595,
+  "end": 31.05
+ },
+ {
+  "line": "L11",
+  "who": "NARR",
+  "word": "Stop!",
+  "display": null,
+  "start": 31.159,
+  "end": 31.695
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "A",
+  "display": null,
+  "start": 31.841,
+  "end": 31.968
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "real",
+  "display": null,
+  "start": 31.968,
+  "end": 32.395
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "buyer",
+  "display": null,
+  "start": 32.395,
+  "end": 32.85
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "never",
+  "display": null,
+  "start": 32.85,
+  "end": 33.186
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "needs",
+  "display": null,
+  "start": 33.186,
+  "end": 33.423
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 33.423,
+  "end": 33.459
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "code",
+  "display": null,
+  "start": 33.459,
+  "end": 33.805
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 33.805,
+  "end": 33.868
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "buy",
+  "display": null,
+  "start": 33.868,
+  "end": 34.105
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 34.105,
+  "end": 34.15
+ },
+ {
+  "line": "L12",
+  "who": "NARR",
+  "word": "couch.",
+  "display": null,
+  "start": 34.15,
+  "end": 34.677
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "That",
+  "display": null,
+  "start": 34.85,
+  "end": 35.005
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "code",
+  "display": null,
+  "start": 35.005,
+  "end": 35.277
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "is",
+  "display": null,
+  "start": 35.277,
+  "end": 35.441
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "only",
+  "display": null,
+  "start": 35.441,
+  "end": 35.741
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "for",
+  "display": null,
+  "start": 35.741,
+  "end": 35.914
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "you,",
+  "display": null,
+  "start": 35.914,
+  "end": 36.259
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "so",
+  "display": null,
+  "start": 36.259,
+  "end": 36.459
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "if",
+  "display": null,
+  "start": 36.459,
+  "end": 36.541
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "you",
+  "display": null,
+  "start": 36.541,
+  "end": 36.714
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "didn't",
+  "display": null,
+  "start": 36.714,
+  "end": 36.877
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "ask",
+  "display": null,
+  "start": 36.877,
+  "end": 37.195
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "for",
+  "display": null,
+  "start": 37.195,
+  "end": 37.377
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "it,",
+  "display": null,
+  "start": 37.377,
+  "end": 37.45
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "don't",
+  "display": null,
+  "start": 37.45,
+  "end": 37.768
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "share",
+  "display": null,
+  "start": 37.768,
+  "end": 38.186
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "it.",
+  "display": null,
+  "start": 38.186,
+  "end": 38.332
+ },
+ {
+  "line": "L13",
+  "who": "NARR",
+  "word": "Ever!",
+  "display": null,
+  "start": 38.541,
+  "end": 39.059
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "The",
+  "display": null,
+  "start": 39.177,
+  "end": 39.386
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "FTC",
+  "display": null,
+  "start": 39.668,
+  "end": 40.114
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "says",
+  "display": null,
+  "start": 40.114,
+  "end": 40.468
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "that's",
+  "display": null,
+  "start": 40.686,
+  "end": 41.023
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 41.023,
+  "end": 41.068
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "scam,",
+  "display": null,
+  "start": 41.068,
+  "end": 41.505
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "every",
+  "display": null,
+  "start": 41.505,
+  "end": 41.877
+ },
+ {
+  "line": "L14",
+  "who": "NARR",
+  "word": "time!",
+  "display": null,
+  "start": 41.877,
+  "end": 42.277
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "Already",
+  "display": null,
+  "start": 42.486,
+  "end": 42.932
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "sent",
+  "display": null,
+  "start": 42.932,
+  "end": 43.314
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "it?",
+  "display": null,
+  "start": 43.314,
+  "end": 43.514
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "Use",
+  "display": null,
+  "start": 43.668,
+  "end": 43.932
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "Google's",
+  "display": null,
+  "start": 43.932,
+  "end": 44.277
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "steps",
+  "display": null,
+  "start": 44.277,
+  "end": 44.532
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 44.532,
+  "end": 44.614
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "take",
+  "display": null,
+  "start": 44.614,
+  "end": 44.832
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 44.832,
+  "end": 44.932
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "number",
+  "display": null,
+  "start": 44.932,
+  "end": 45.186
+ },
+ {
+  "line": "L15",
+  "who": "NARR",
+  "word": "back,",
+  "display": null,
+  "start": 45.186,
+  "end": 45.468
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "and",
+  "display": null,
+  "start": 45.586,
+  "end": 45.732
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "report",
+  "display": null,
+  "start": 45.732,
+  "end": 46.095
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "it",
+  "display": null,
+  "start": 46.095,
+  "end": 46.214
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "at",
+  "display": null,
+  "start": 46.214,
+  "end": 46.386
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "report",
+  "display": "reportfraud.ftc.gov.",
+  "start": 46.386,
+  "end": 46.684
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "fraud",
+  "display": "reportfraud.ftc.gov.",
+  "start": 46.684,
+  "end": 46.982
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "dot",
+  "display": "reportfraud.ftc.gov.",
+  "start": 46.982,
+  "end": 47.28
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "F",
+  "display": "reportfraud.ftc.gov.",
+  "start": 47.28,
+  "end": 47.577
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "T",
+  "display": "reportfraud.ftc.gov.",
+  "start": 47.577,
+  "end": 47.875
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "C",
+  "display": "reportfraud.ftc.gov.",
+  "start": 47.875,
+  "end": 48.173
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "dot",
+  "display": "reportfraud.ftc.gov.",
+  "start": 48.173,
+  "end": 48.47
+ },
+ {
+  "line": "L16",
+  "who": "NARR",
+  "word": "gov.",
+  "display": "reportfraud.ftc.gov.",
+  "start": 48.47,
+  "end": 48.768
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "Your",
+  "display": null,
+  "start": 48.986,
+  "end": 49.132
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "neighbors",
+  "display": null,
+  "start": 49.132,
+  "end": 49.586
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "are",
+  "display": null,
+  "start": 49.586,
+  "end": 49.614
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "still",
+  "display": null,
+  "start": 49.614,
+  "end": 49.832
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "sending",
+  "display": null,
+  "start": 49.832,
+  "end": 50.141
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "their",
+  "display": null,
+  "start": 50.141,
+  "end": 50.259
+ },
+ {
+  "line": "L17",
+  "who": "NARR",
+  "word": "codes.",
+  "display": null,
+  "start": 50.259,
+  "end": 50.814
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "You're",
+  "display": null,
+  "start": 50.995,
+  "end": 51.259
+ },
+ {
+  "line": "L18",
+  "who": "NARR",
+  "word": "not!",
+  "display": null,
+  "start": 51.259,
+  "end": 51.832
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "Do",
+  "display": null,
+  "start": 52.25,
+  "end": 52.386
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "not",
+  "display": null,
+  "start": 52.386,
+  "end": 52.732
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "send",
+  "display": null,
+  "start": 52.732,
+  "end": 53.059
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "this",
+  "display": null,
+  "start": 53.059,
+  "end": 53.205
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 53.205,
+  "end": 53.305
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 53.305,
+  "end": 53.405
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "mom.",
+  "display": null,
+  "start": 53.405,
+  "end": 53.659
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "Tell",
+  "display": null,
+  "start": 53.659,
+  "end": 53.877
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "her",
+  "display": null,
+  "start": 53.877,
+  "end": 53.95
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 53.95,
+  "end": 54.005
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "like",
+  "display": null,
+  "start": 54.005,
+  "end": 54.386
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "and",
+  "display": null,
+  "start": 54.386,
+  "end": 54.541
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "follow",
+  "display": null,
+  "start": 54.541,
+  "end": 54.914
+ },
+ {
+  "line": "L19",
+  "who": "NARR",
+  "word": "me!",
+  "display": null,
+  "start": 54.914,
+  "end": 55.305
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "She's",
+  "display": null,
+  "start": 55.423,
+  "end": 55.65
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "selling",
+  "display": null,
+  "start": 55.65,
+  "end": 56.05
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "her",
+  "display": null,
+  "start": 56.05,
+  "end": 56.195
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "bread",
+  "display": null,
+  "start": 56.195,
+  "end": 56.505
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "maker",
+  "display": null,
+  "start": 56.505,
+  "end": 56.786
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "this",
+  "display": null,
+  "start": 56.786,
+  "end": 56.986
+ },
+ {
+  "line": "L20",
+  "who": "NARR",
+  "word": "week,",
+  "display": null,
+  "start": 56.986,
+  "end": 57.386
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "and",
+  "display": null,
+  "start": 57.505,
+  "end": 57.595
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "she",
+  "display": null,
+  "start": 57.595,
+  "end": 57.732
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "reads",
+  "display": null,
+  "start": 57.732,
+  "end": 57.941
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "codes",
+  "display": null,
+  "start": 57.941,
+  "end": 58.25
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "to",
+  "display": null,
+  "start": 58.25,
+  "end": 58.359
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "anyone",
+  "display": null,
+  "start": 58.359,
+  "end": 58.677
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "who",
+  "display": null,
+  "start": 58.677,
+  "end": 58.786
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "says",
+  "display": null,
+  "start": 58.786,
+  "end": 59.077
+ },
+ {
+  "line": "L21",
+  "who": "NARR",
+  "word": "please!",
+  "display": null,
+  "start": 59.077,
+  "end": 59.777
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "Me?",
+  "display": null,
+  "start": 59.977,
+  "end": 60.459
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "I",
+  "display": null,
+  "start": 60.55,
+  "end": 60.65
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "still",
+  "display": null,
+  "start": 60.65,
+  "end": 60.977
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "can't",
+  "display": null,
+  "start": 60.977,
+  "end": 61.214
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "sell",
+  "display": null,
+  "start": 61.214,
+  "end": 61.386
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "my",
+  "display": null,
+  "start": 61.386,
+  "end": 61.505
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "couch.",
+  "display": null,
+  "start": 61.505,
+  "end": 61.823
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "Nobody",
+  "display": null,
+  "start": 61.932,
+  "end": 62.368
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "wants",
+  "display": null,
+  "start": 62.368,
+  "end": 62.786
+ },
+ {
+  "line": "L22",
+  "who": "NARR",
+  "word": "it!",
+  "display": null,
+  "start": 62.786,
+  "end": 63.005
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "Next,",
+  "display": null,
+  "start": 63.15,
+  "end": 63.632
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "the",
+  "display": null,
+  "start": 63.632,
+  "end": 63.968
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "bank",
+  "display": null,
+  "start": 63.968,
+  "end": 64.405
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "call",
+  "display": null,
+  "start": 64.405,
+  "end": 64.65
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "that",
+  "display": null,
+  "start": 64.65,
+  "end": 64.786
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "wants",
+  "display": null,
+  "start": 64.786,
+  "end": 65.141
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "your",
+  "display": null,
+  "start": 65.141,
+  "end": 65.25
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "money",
+  "display": null,
+  "start": 65.25,
+  "end": 65.65
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "in",
+  "display": null,
+  "start": 65.65,
+  "end": 65.75
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "a",
+  "display": null,
+  "start": 65.75,
+  "end": 65.832
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "safe",
+  "display": null,
+  "start": 65.832,
+  "end": 66.25
+ },
+ {
+  "line": "L23",
+  "who": "NARR",
+  "word": "account!",
+  "display": null,
+  "start": 66.25,
+  "end": 66.75
+ }
+]

@@ -1,0 +1,24 @@
+# Phoneverse EP3 "The Code Sale": Puck (US), Chatterbox, exaggeration 0.7-1.2. Source: FTC consumer alert, 27 Oct 2021.
+puck|0.8|0.4|0.12|You're selling your couch for {$150|a hundred and fifty dollars}, and a buyer messages you in seconds!
+puck|0.85|0.4|0.12|But first, he wants to check that you're a real person!
+puck|0.75|0.45|0.12|So he sends a code to your phone, and asks you to read it back.
+puck|0.8|0.4|0.12|It feels harmless, so you send it!
+puck|1.0|0.35|0.15|And he never, ever comes to pick up the couch!
+puck|0.8|0.4|0.12|Because that code was never proof that you're real.
+puck|0.9|0.4|0.12|It was the key to set up a Google Voice number on your phone number!
+puck|0.8|0.4|0.12|Now a scammer has a phone number tied to yours,
+puck|1.1|0.3|0.12|and he uses it to scam other people while hiding behind you!
+puck|0.95|0.35|0.15|And with more of your info, he opens accounts in your name!
+puck|1.2|0.3|0.15|But wait. Stop!
+puck|1.0|0.35|0.12|A real buyer never needs a code to buy a couch.
+puck|0.95|0.35|0.12|That code is only for you, so if you didn't ask for it, don't share it. Ever!
+puck|0.9|0.4|0.15|The FTC says that's a scam, every time!
+puck|0.85|0.4|0.12|Already sent it? Use Google's steps to take your number back,
+puck|0.7|0.45|0.15|and report it at {reportfraud.ftc.gov|report fraud dot F T C dot gov}.
+puck|0.85|0.4|0.12|Your neighbors are still sending their codes.
+puck|1.1|0.3|0.15|You're not!
+puck|0.9|0.4|0.12|Do not send this to your mom. Tell her to like and follow me!
+puck|0.9|0.4|0.12|She's selling her bread maker this week,
+puck|1.0|0.35|0.15|and she reads codes to anyone who says please!
+puck|1.1|0.35|0.15|Me? I still can't sell my couch. Nobody wants it!
+puck|0.9|0.4|0.0|Next, the bank call that wants your money in a safe account!
