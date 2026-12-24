@@ -1,0 +1,279 @@
+[
+ {
+  "i": 1,
+  "speaker": "puck",
+  "text": "Your bank's fraud team is calling, and your money is in danger!",
+  "start": 0.0,
+  "end": 3.43,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/01_puck.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "puck",
+  "text": "And the caller ID even shows your bank's name!",
+  "start": 3.43,
+  "end": 6.22,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/02_puck.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "puck",
+  "text": "They say a hacker is inside your account right now,",
+  "start": 6.22,
+  "end": 8.42,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_puck.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "puck",
+  "text": "so you have to move every dollar to a safe account, fast!",
+  "start": 8.42,
+  "end": 12.02,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/04_puck.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "puck",
+  "text": "And stay on the phone, and don't tell anyone!",
+  "start": 12.02,
+  "end": 14.44,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_puck.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "puck",
+  "text": "But that safe account belongs to the scammer!",
+  "start": 14.44,
+  "end": 17.13,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/06_puck.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "puck",
+  "text": "And the caller ID? He faked it on his laptop!",
+  "start": 17.13,
+  "end": 19.85,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/07_puck.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "puck",
+  "text": "Bank transfers are really hard to reverse,",
+  "start": 19.85,
+  "end": 22.5,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_puck.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "puck",
+  "text": "so once you hit send, your money is gone!",
+  "start": 22.5,
+  "end": 25.02,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/09_puck.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "puck",
+  "text": "But wait. Stop!",
+  "start": 25.02,
+  "end": 26.35,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/10_puck.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "puck",
+  "text": "Your real bank will never tell you to move money to protect it.",
+  "start": 26.35,
+  "end": 29.37,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/11_puck.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "puck",
+  "text": "Only scammers ask for a safe account!",
+  "start": 29.37,
+  "end": 31.5,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/12_puck.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "puck",
+  "text": "So when a caller rushes you, just hang up!",
+  "start": 31.5,
+  "end": 33.67,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/13_puck.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "puck",
+  "text": "Then flip your bank card over,",
+  "start": 33.67,
+  "end": 35.36,
+  "exaggeration": 0.75,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/14_puck.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "puck",
+  "text": "and call the number on the back yourself.",
+  "start": 35.36,
+  "end": 37.16,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_puck.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "puck",
+  "text": "Your real bank will tell you the truth!",
+  "start": 37.16,
+  "end": 39.53,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_puck.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "puck",
+  "text": "Already sent money? Call your bank right away!",
+  "start": 39.53,
+  "end": 42.17,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_puck.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "puck",
+  "text": "And report it at reportfraud.ftc.gov.",
+  "start": 42.17,
+  "end": 45.47,
+  "exaggeration": 0.7,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/18_puck.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "puck",
+  "text": "Same call, same fake name, same story, every day.",
+  "start": 45.47,
+  "end": 48.66,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_puck.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "puck",
+  "text": "Your neighbors are still picking up.",
+  "start": 48.66,
+  "end": 50.38,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/20_puck.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "puck",
+  "text": "You're not!",
+  "start": 50.38,
+  "end": 51.61,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/21_puck.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "puck",
+  "text": "Do not send this to your mom. Tell her to like and follow me!",
+  "start": 51.61,
+  "end": 54.98,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/22_puck.wav"
+ },
+ {
+  "i": 23,
+  "speaker": "puck",
+  "text": "The scammers want her savings for their holiday shopping too!",
+  "start": 54.98,
+  "end": 58.19,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/23_puck.wav"
+ },
+ {
+  "i": 24,
+  "speaker": "puck",
+  "text": "Honestly, my only safe account is a piggy bank!",
+  "start": 58.19,
+  "end": 61.17,
+  "exaggeration": 1.1,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/24_puck.wav"
+ },
+ {
+  "i": 25,
+  "speaker": "puck",
+  "text": "Next, the holiday scam that wants gift cards!",
+  "start": 61.17,
+  "end": 64.08,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/25_puck.wav"
+ }
+]

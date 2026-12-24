@@ -1,0 +1,202 @@
+[
+ {
+  "id": "L01",
+  "who": "NARR",
+  "text": "Your bank's fraud team is calling, and your money is in danger!",
+  "start": 0.1,
+  "end": 3.479,
+  "lips": "OFF"
+ },
+ {
+  "id": "L02",
+  "who": "NARR",
+  "text": "And the caller ID even shows your bank's name!",
+  "start": 3.599,
+  "end": 6.339,
+  "lips": "OFF"
+ },
+ {
+  "id": "L03",
+  "who": "NARR",
+  "text": "They say a hacker is inside your account right now,",
+  "start": 6.459,
+  "end": 8.612,
+  "lips": "OFF"
+ },
+ {
+  "id": "L04",
+  "who": "NARR",
+  "text": "so you have to move every dollar to a safe account, fast!",
+  "start": 8.732,
+  "end": 12.299,
+  "lips": "OFF"
+ },
+ {
+  "id": "L05",
+  "who": "NARR",
+  "text": "And stay on the phone, and don't tell anyone!",
+  "start": 12.419,
+  "end": 14.787,
+  "lips": "OFF"
+ },
+ {
+  "id": "L06",
+  "who": "NARR",
+  "text": "But that safe account belongs to the scammer!",
+  "start": 14.907,
+  "end": 17.557,
+  "lips": "OFF"
+ },
+ {
+  "id": "L07",
+  "who": "NARR",
+  "text": "And the caller ID? He faked it on his laptop!",
+  "start": 17.677,
+  "end": 20.34,
+  "lips": "OFF"
+ },
+ {
+  "id": "L08",
+  "who": "NARR",
+  "text": "Bank transfers are really hard to reverse,",
+  "start": 20.46,
+  "end": 23.031,
+  "lips": "OFF"
+ },
+ {
+  "id": "L09",
+  "who": "NARR",
+  "text": "so once you hit send, your money is gone!",
+  "start": 23.151,
+  "end": 25.628,
+  "lips": "OFF"
+ },
+ {
+  "id": "L10",
+  "who": "NARR",
+  "text": "But wait. Stop!",
+  "start": 25.748,
+  "end": 27.059,
+  "lips": "OFF"
+ },
+ {
+  "id": "L11",
+  "who": "NARR",
+  "text": "Your real bank will never tell you to move money to protect it.",
+  "start": 27.179,
+  "end": 30.151,
+  "lips": "OFF"
+ },
+ {
+  "id": "L12",
+  "who": "NARR",
+  "text": "Only scammers ask for a safe account!",
+  "start": 30.271,
+  "end": 32.361,
+  "lips": "OFF"
+ },
+ {
+  "id": "L13",
+  "who": "NARR",
+  "text": "So when a caller rushes you, just hang up!",
+  "start": 32.481,
+  "end": 34.614,
+  "lips": "OFF"
+ },
+ {
+  "id": "L14",
+  "who": "NARR",
+  "text": "Then flip your bank card over,",
+  "start": 34.734,
+  "end": 36.373,
+  "lips": "OFF"
+ },
+ {
+  "id": "L15",
+  "who": "NARR",
+  "text": "and call the number on the back yourself.",
+  "start": 36.493,
+  "end": 38.257,
+  "lips": "OFF"
+ },
+ {
+  "id": "L16",
+  "who": "NARR",
+  "text": "Your real bank will tell you the truth!",
+  "start": 38.377,
+  "end": 40.71,
+  "lips": "OFF"
+ },
+ {
+  "id": "L17",
+  "who": "NARR",
+  "text": "Already sent money? Call your bank right away!",
+  "start": 40.83,
+  "end": 43.434,
+  "lips": "OFF"
+ },
+ {
+  "id": "L18",
+  "who": "NARR",
+  "text": "And report it at reportfraud.ftc.gov.",
+  "start": 43.554,
+  "end": 46.839,
+  "lips": "OFF"
+ },
+ {
+  "id": "L19",
+  "who": "NARR",
+  "text": "Same call, same fake name, same story, every day.",
+  "start": 46.959,
+  "end": 50.11,
+  "lips": "OFF"
+ },
+ {
+  "id": "L20",
+  "who": "NARR",
+  "text": "Your neighbors are still picking up.",
+  "start": 50.23,
+  "end": 51.897,
+  "lips": "OFF"
+ },
+ {
+  "id": "L21",
+  "who": "NARR",
+  "text": "You're not!",
+  "start": 52.017,
+  "end": 53.212,
+  "lips": "OFF"
+ },
+ {
+  "id": "L22",
+  "who": "NARR",
+  "text": "Do not send this to your mom. Tell her to like and follow me!",
+  "start": 53.332,
+  "end": 56.649,
+  "lips": "OFF"
+ },
+ {
+  "id": "L23",
+  "who": "NARR",
+  "text": "The scammers want her savings for their holiday shopping too!",
+  "start": 56.769,
+  "end": 59.933,
+  "lips": "OFF"
+ },
+ {
+  "id": "L24",
+  "who": "NARR",
+  "text": "Honestly, my only safe account is a piggy bank!",
+  "start": 60.053,
+  "end": 62.989,
+  "lips": "OFF"
+ },
+ {
+  "id": "L25",
+  "who": "NARR",
+  "text": "Next, the holiday scam that wants gift cards!",
+  "start": 63.109,
+  "end": 65.973,
+  "lips": "OFF"
+ }
+]

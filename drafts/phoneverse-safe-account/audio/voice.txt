@@ -1,0 +1,26 @@
+# Safe Account (EP4): Puck (US) performed by Chatterbox with feeling. One row per line L01..L25.
+puck|0.9|0.35|0|Your bank's fraud team is calling, and your money is in danger!
+puck|0.85|0.4|0|And the caller ID even shows your bank's name!
+puck|0.85|0.4|0|They say a hacker is inside your account right now,
+puck|1.0|0.35|0|so you have to move every dollar to a safe account, fast!
+puck|0.8|0.4|0|And stay on the phone, and don't tell anyone!
+puck|1.0|0.35|0|But that safe account belongs to the scammer!
+puck|0.9|0.35|0|And the caller ID? He faked it on his laptop!
+puck|0.8|0.4|0|Bank transfers are really hard to reverse,
+puck|0.95|0.35|0|so once you hit send, your money is gone!|take=2
+puck|1.2|0.3|0|But wait. Stop!
+puck|0.85|0.4|0|Your real bank will never tell you to move money to protect it.
+puck|1.0|0.35|0|Only scammers ask for a safe account!
+puck|0.9|0.35|0|So when a caller rushes you, just hang up!
+puck|0.75|0.45|0|Then flip your bank card over,
+puck|0.8|0.4|0|and call the number on the back yourself.
+puck|0.9|0.4|0|Your real bank will tell you the truth!
+puck|0.9|0.4|0|Already sent money? Call your bank right away!
+puck|0.7|0.45|0|And report it at {reportfraud.ftc.gov|report fraud dot F T C dot gov}.
+puck|0.8|0.4|0|Same call, same fake name, same story, every day.
+puck|0.85|0.4|0|Your neighbors are still picking up.
+puck|1.1|0.3|0|You're not!
+puck|0.9|0.4|0|Do not send this to your mom. Tell her to like and follow me!
+puck|0.95|0.35|0|The scammers want her savings for their holiday shopping too!
+puck|1.1|0.35|0|Honestly, my only safe account is a piggy bank!
+puck|0.9|0.4|0|Next, the holiday scam that wants gift cards!
