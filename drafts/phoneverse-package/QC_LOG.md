@@ -22,3 +22,16 @@ Still open (accepted):
 - Her right hand sits under the phone rather than gripping it in close phone shots (rig limit; "arm blur" class of weak spot).
 - The scammer's hood reads as a dark beanie; striped polo left alone per the user.
 - Neighbor shot: You is not visible behind him (the audit row only needs the neighbour tapping).
+
+## Pass 2: show audit on the composited frames (25% and 75% of every line, L01-L23)
+- Each of the 46 frames shows what the line says: tag + text (L01), form typed (L03-L04), the scammer at his phone (L04-L05), night charges at 23:58 (L06), the van (L08), the store app / typing the site / forward to 7726 (L11-L13), the report form with reportfraud.ftc.gov (L16), all over town (L17), neighbour tapping (L18), share to Mom (L20), the box on the porch (L21), the Marketplace code tease (L22), Save this (L23).
+- Chips never collide with captions (chip y=470, caption centre); the facepalm emoji ends 0.1 s before L22.
+- Nothing to fix. Weak: the L22 Marketplace screen is near-blank for its first second (fades in).
+
+## Pass 3: measured, final encode package_v1.mp4
+- Duration: video 66.38 s, audio 66.41 s (61-68 OK; streams within 0.04 s).
+- Loudness: -14.0 LUFS integrated, true peak -1.7 dBFS, LRA 3.4 LU.
+- blackdetect: 0 events. Per-frame mean luma: min 96.5, 0 of 1593 frames below 25.
+- SFX sync: 46 cues, worst offset 0.0 ms.
+- Opening: van with MAIL crosses frames 1-3, camera dollies forward through frame 12.
+Verdict: ship.
