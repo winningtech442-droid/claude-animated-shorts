@@ -152,7 +152,8 @@ const Cap: React.FC<{ glow?: number }> = ({ glow = 0 }) => (
   <group scale={1.6}>
     <mesh position={[0, 0, 0]}><sphereGeometry args={[0.16, 24, 14, 0, PI * 2, 0, PI / 2]} /><M c="#1F2F4F" r={0.7} e={GOLD} ei={glow} /></mesh>
     <mesh position={[0, 0.005, 0.2]} rotation={[-0.15, 0, 0]} scale={[1, 0.12, 0.75]}><cylinderGeometry args={[0.15, 0.15, 0.08, 24]} /><M c="#16223A" /></mesh>
-    <mesh position={[0, 0.075, 0.137]} rotation={[-0.6, 0, 0]}><planeGeometry args={[0.2, 0.075]} /><meshBasicMaterial map={capTex()} toneMapped={false} /></mesh>
+    {/* label wrapped on the crown (a flat plane cut into the dome and read "PRI CAP") */}
+    <mesh><sphereGeometry args={[0.164, 32, 8, PI / 2 - 0.78, 1.56, 0.92, 0.5]} /><meshBasicMaterial map={capTex()} toneMapped={false} side={THREE.DoubleSide} /></mesh>
     <mesh position={[0, 0.16, 0]}><sphereGeometry args={[0.018, 8, 8]} /><M c="#16223A" /></mesh>
   </group>
 );

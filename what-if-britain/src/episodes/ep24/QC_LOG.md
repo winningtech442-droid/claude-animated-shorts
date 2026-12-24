@@ -54,8 +54,13 @@ Fixed:
 - tsc clean.
 
 ## Still open (minor, not blocking)
-- The "PRICE CAP" text on the cap wraps around the crown and reads "PRI CAP" at a glance.
 - Nan's blanket reads as a blob at phone size.
 - The FF OSD sits near the £3,549 tag for about 0.3 s.
 - Mate's close-up (shot K) is very large in frame.
 - The Flame component in ep24.tsx is unused (replaced by the Fire overlays).
+
+## v2: PRICE CAP label fix
+- Cause: the flat label plane sat inside the dome's curve (sphere radius 0.141 m at label height vs plane z 0.137), so the crown poked through the middle of the text: "PRI◆CAP".
+- Fix: the label is now a curved sphere patch (r 0.164) wrapped just outside the crown.
+- Checked in stills at 12.5 s (2019), 18.5 s (2022) and 35 s (wide shot): reads "PRICE CAP" in full.
+- v2 re-measured after render (see below).

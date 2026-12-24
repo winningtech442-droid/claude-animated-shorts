@@ -1,6 +1,6 @@
-# EP24 Energy Bill Then vs Now v1: posting pack (What If Britain account only)
+# EP24 Energy Bill Then vs Now v2: posting pack (What If Britain account only)
 
-File: `wib_ep24_energy_bill_v1.mp4` (68.7 s). Cover: `wib_ep24_cover.png`.
+File: `wib_ep24_energy_bill_v2.mp4` (68.7 s). Cover: `wib_ep24_cover.png`.
 
 ## Caption (paste as is)
 On January first, the typical energy bill in Britain jumps to £2,166 a year!
