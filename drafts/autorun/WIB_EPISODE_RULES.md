@@ -1,6 +1,7 @@
 Make ONE What If Britain episode from start to finish: the episode named in this session's first message (EP = 23, 24, 25, 26 or 27; its topic is in section 3). There are no approval stops; the user has approved everything in advance. Other sessions are making the other episodes at the same time, so touch only your own episode's files (plus one line each in Root.tsx and ORDER.txt).
 
 ## 0. Set up first (fresh container)
+- Permissions: the user granted every permission for this whole run. Never stop to ask, never wait for approval, and never end your turn with a question. If one approach is blocked, take the next-best one, note it in QC_LOG.md, and keep going until the episode is shipped. (`.claude/settings.json` pre-allows the tools.)
 - Repo: winningtech442-droid/claude-animated-shorts. The latest work is on branch `claude/sharp-ritchie-5744u1`, not the default branch. First run `git fetch origin claude/sharp-ritchie-5744u1 && git merge --no-edit FETCH_HEAD` on this session's own branch. Commit and push to the branch this session's instructions name. Never open a PR. Never put model names in commits.
 - In `what-if-britain/`: run `npm ci`.
 - For the voice: `bash phoneverse_3d_studio/tools/setup_studio.sh` (only the `.venv_cb` part is needed; it's fine if the rest also installs). Then:

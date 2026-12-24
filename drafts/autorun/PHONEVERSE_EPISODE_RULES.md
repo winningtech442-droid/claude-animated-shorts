@@ -1,6 +1,7 @@
 Make ONE Phoneverse episode from start to finish: the episode named in this session's first message (EP = 1, 2, 3, 4 or 5; its topic is in section 3). There are no approval stops; the user has approved everything in advance. Other sessions are making the other episodes at the same time, so work only in your own folders: `drafts/phoneverse-<slug>/`, `render/<slug>_*.py`, and `build/<slug>*`.
 
 ## 0. Set up first (fresh container)
+- Permissions: the user granted every permission for this whole run. Never stop to ask, never wait for approval, and never end your turn with a question. If one approach is blocked, take the next-best one, note it in QC_LOG.md, and keep going until the episode is shipped. (`.claude/settings.json` pre-allows the tools.)
 - Repo: winningtech442-droid/claude-animated-shorts. The latest work is on branch `claude/sharp-ritchie-5744u1`, not the default branch. First run `git fetch origin claude/sharp-ritchie-5744u1 && git merge --no-edit FETCH_HEAD` on this session's own branch. Commit and push to the branch this session's instructions name. Never open a PR. Never put model names in commits.
 - `bash phoneverse_3d_studio/tools/setup_studio.sh` (Blender bpy venv, Chatterbox venv, Rocketbox characters). Use `HF_HUB_DISABLE_XET=1` for anything from Hugging Face.
 - `ln -sfn "$PWD/phoneverse_3d_studio/.venv_cb" /root/cb-venv && uv pip install --python phoneverse_3d_studio/.venv_cb/bin/python pyloudnorm pocketsphinx`
