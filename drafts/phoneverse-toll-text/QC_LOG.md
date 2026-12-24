@@ -17,3 +17,19 @@ Open:
 - Eight chunks are 3 words, where two short function words lead into a content word ("in your card", "for a road", "to your mom"). Splitting them would end a chunk on a filler word, which is the harder rule, so they stay.
 - Centred captions cover the sender line of the phone texts in the close-ups. The message body stays visible.
 - No automated test for a flat line. Every line was performed at exaggeration 0.75-1.2. A listen is still needed.
+
+## Pass 2: the final MP4 (toll_text_v1.mp4, full render at 16 samples)
+Measured:
+- Length 64.58 s (video) and 64.61 s (audio). The gap is under one frame.
+- Loudness -13.8 LUFS integrated, true peak -1.2 dBTP.
+- Blackdetect found 0 black spans. The darkest frame has mean luma 76.8, frame by frame across all 1550; no frame is under 25.
+- SFX: 47 cues, worst offset 0 ms.
+- Opening: the rush shot (a dolly onto You, buzzing) moves from frame 1, then cuts at 1.35 s to a close-up of the text that pushes in. No hold of 1 s or more in the first 5 s.
+Show audit (one frame at the midpoint of each line, as a 6x2 sheet at 270 px): each line's nouns and actions are on screen. Chips are in the band, the counter sits below it at y 620-830 and stays clear of the caption, and captions are centred.
+Found:
+- L24 `nextwide`: the camera framed You from the chest down, so her head was cropped for the whole 1.7 s end shot.
+Fixed:
+- `c_next` pulled back (from 2.1 m to 2.6 m) and re-aimed higher. You (head to toe), the phone, the package and the TOLL ROAD gantry are all in frame. Re-rendered frames 1518-1558 and re-composed with --redo.
+Accepted (logged, not fixed):
+- In L14, L21 and L22 the phone faces away from camera, so its grey back shows. That's how a held phone looks in those shots; the screen content is carried by the close-ups either side.
+- The centred caption still covers the sender line or form header in some close-ups (L01, L03, L04, L13). The fact the line is about stays visible every time.

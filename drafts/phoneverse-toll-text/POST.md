@@ -1,6 +1,6 @@
 # The Toll Road Text: posting pack (Phoneverse account only)
 
-File: `toll_text_v1.mp4` (64.9 s). Cover: `toll_text_cover.png`.
+File: `toll_text_v1.mp4` (64.6 s, -13.8 LUFS). Cover: `toll_text_cover.png`.
 
 ## Caption (paste as is)
 This text says you owe $12.51 in tolls!
