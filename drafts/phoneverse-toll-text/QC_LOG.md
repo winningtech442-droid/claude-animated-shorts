@@ -33,3 +33,9 @@ Fixed:
 Accepted (logged, not fixed):
 - In L14, L21 and L22 the phone faces away from camera, so its grey back shows. That's how a held phone looks in those shots; the screen content is carried by the close-ups either side.
 - The centred caption still covers the sender line or form header in some close-ups (L01, L03, L04, L13). The fact the line is about stays visible every time.
+
+## Pass 3: the end shot again
+Found:
+- After the pass 2 fix, the "NEXT: THE MISSED PACKAGE TEXT" chip covered You's face in `nextwide`.
+Fixed:
+- `c_next` aim moved (lerp 0.33 toward the package, +0.1 m) so her head sits between the chip band and the centre caption. The package and gantry stay in frame. Re-rendered 1518-1558, re-composed with --redo, and re-measured.

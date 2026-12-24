@@ -325,7 +325,7 @@ def c_nb(t):        # the neighbor, his phone; the gantry and the toll road behi
     return cam_of(hd + F * lerp(1.5, 1.2, u) + R * 0.45 + Vector((0, 0, -0.05)), hd + Vector((0, 0, -0.25)) - R * 0.15, 26, hd)
 def c_next(t):      # pull back: You, the phone, the package at her feet
     u = ramp(t, W("L24", "package") - 0.1, T_END); hd = head_of(DRV); F, R = body_frame(DRV)
-    return cam_of(hd + F * lerp(2.1, 2.6, u) - R * 0.35 + Vector((0, 0, -0.45)), hd.lerp(PKG_AT, 0.42), 28, hd.lerp(PKG_AT, 0.35))   # QC2: head was cropped
+    return cam_of(hd + F * lerp(2.1, 2.6, u) - R * 0.35 + Vector((0, 0, -0.45)), hd.lerp(PKG_AT, 0.33) + Vector((0, 0, 0.1)), 28, hd.lerp(PKG_AT, 0.35))   # QC2/3: head cropped, then under the chip
 
 # ---------------------------------------------------------------- shots: (id, t0, t1, action, camera)
 def B(line, word=None, d=0.1): return (W(line, word) if word else S[line]) - d
