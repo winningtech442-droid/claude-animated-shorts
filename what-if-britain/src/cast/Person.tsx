@@ -18,7 +18,9 @@ export type Look = {
   chin?: number; // 0 .. 1 double chin and jowls
   glassesSize?: number; // 1 = v2 frames; Nan's are huge
   headset?: 'boom' | 'phones'; // the producer's talkback headset, the narrator's studio headphones
+  acc?: Acc[]; // era accessories for time-travel flashbacks (EP23+): props on the same rig, not a new character
 };
+export type Acc = 'flatcap' | 'moustache' | 'beehive' | 'bucket' | 'sideburns' | 'curtains';
 
 export type Face = {
   browL: number; browR: number; // raise, -1 (frown down) .. 1 (up)
@@ -251,6 +253,59 @@ const Mouth: React.FC<{ f: Face; skin: string; shade: string }> = ({ f }) => {
   );
 };
 
+
+// ---------- era accessories (time-travel flashbacks): big and comic so they read at phone size ----------
+const EraAcc: React.FC<{ acc: Acc[]; hair: string }> = ({ acc, hair }) => (
+  <group>
+    {acc.includes('moustache') ? (
+      <group position={[0, -0.03, 0.128]}>
+        {[-1, 1].map((s) => (
+          <mesh key={s} position={[s * 0.026, -0.004, 0]} rotation={[0, 0, s * -0.35]} scale={[1.7, 0.75, 0.8]}>
+            <sphereGeometry args={[0.02, 14, 10]} />
+            <Mat c="#3A2414" r={0.95} />
+          </mesh>
+        ))}
+      </group>
+    ) : null}
+    {acc.includes('sideburns') ? [-1, 1].map((s) => (
+      <mesh key={`sb${s}`} position={[s * 0.1, -0.02, 0.04]} scale={[0.35, 1.2, 0.6]}>
+        <sphereGeometry args={[0.04, 12, 10]} />
+        <Mat c={hair} r={0.95} />
+      </mesh>
+    )) : null}
+    {acc.includes('flatcap') ? (
+      <group position={[0, 0.098, 0.01]} rotation={[-0.18, 0, 0]}>
+        <mesh scale={[1.08, 0.42, 1.12]}>
+          <sphereGeometry args={[0.122, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2]} />
+          <Mat c="#6B5A44" r={0.95} />
+        </mesh>
+        <mesh position={[0, 0.004, 0.118]} rotation={[0.12, 0, 0]} scale={[1, 0.14, 0.62]}>
+          <cylinderGeometry args={[0.1, 0.1, 0.06, 24, 1, false, -Math.PI / 2, Math.PI]} />
+          <Mat c="#5A4A36" r={0.95} />
+        </mesh>
+      </group>
+    ) : null}
+    {acc.includes('bucket') ? (
+      <group position={[0, 0.1, 0]}>
+        <mesh><cylinderGeometry args={[0.1, 0.125, 0.09, 24]} /><Mat c="#3E6E8E" r={0.9} /></mesh>
+        <mesh position={[0, -0.045, 0]} rotation={[0.1, 0, 0]}><cylinderGeometry args={[0.17, 0.17, 0.008, 28]} /><Mat c="#35607C" r={0.9} /></mesh>
+      </group>
+    ) : null}
+    {acc.includes('beehive') ? (
+      <mesh position={[0, 0.17, -0.02]} scale={[0.85, 1.45, 0.85]}>
+        <sphereGeometry args={[0.11, 24, 18]} />
+        <Mat c={hair} r={0.9} />
+      </mesh>
+    ) : null}
+    {acc.includes('curtains') ? [-1, 1].map((s) => (
+      <mesh key={`cu${s}`} position={[s * 0.06, 0.07, 0.09]} rotation={[0.3, 0, s * 0.5]} scale={[0.7, 0.35, 0.5]}>
+        <sphereGeometry args={[0.07, 14, 10]} />
+        <Mat c={hair} r={0.9} />
+      </mesh>
+    )) : null}
+  </group>
+);
+
 const Head: React.FC<{ look: Look; f: Face }> = ({ look, f }) => {
   const R = 0.118;
   const chin = look.chin ?? 0;
@@ -379,6 +434,7 @@ const Head: React.FC<{ look: Look; f: Face }> = ({ look, f }) => {
           ) : null}
         </group>
       ) : null}
+      {look.acc?.length ? <EraAcc acc={look.acc} hair={look.hairStyle === 'grey' ? '#B9B5AE' : look.hair} /> : null}
       {look.glasses ? (
         <group position={[0, 0.03, 0.135]} scale={look.glassesSize ?? 1}>
           {[-1, 1].map((s) => (

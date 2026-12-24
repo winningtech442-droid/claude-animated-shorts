@@ -8,6 +8,7 @@ import { ep20 } from './ep/ep20';
 import { ep21 } from './ep/ep21/ep21';
 import { sample } from './ep/sample/houseYears';
 import { ep22 } from './ep/ep22/ep22';
+import { ep23 } from './ep/ep23/ep23';
 import { waitFonts } from './kit/fonts';
 import { ActingTest } from './tests/ActingTest';
 import { PoseLab } from './tests/PoseLab';
@@ -27,6 +28,7 @@ export const Root: React.FC = () => {
       <Composition id="ActingTest" component={ActingTest} durationInFrames={Math.round(ACT_LEN * 30)} fps={30} width={1080} height={1920} />
       <Composition id="sample" component={sample.Comp} durationInFrames={sample.frames} fps={30} width={1080} height={1920} />
       <Composition id="ep22" component={ep22.Comp} durationInFrames={ep22.frames} fps={30} width={1080} height={1920} />
+      <Composition id="ep23" component={ep23.Comp} durationInFrames={ep23.frames} fps={30} width={1080} height={1920} />
       <Composition id="ep21" component={ep21.Comp} durationInFrames={ep21.frames} fps={30} width={1080} height={1920} />
       <Composition id="ep20" component={ep20.Comp} durationInFrames={ep20.frames} fps={30} width={1080} height={1920} />
       {ENGINE_EXAMPLES.map(({ ep, Comp, frames }) => (

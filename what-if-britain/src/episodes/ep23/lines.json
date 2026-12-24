@@ -1,0 +1,228 @@
+[
+ {
+  "i": 1,
+  "speaker": "michael",
+  "text": "Your landlord just put the rent up again, and your pay rise didn't even cover it!",
+  "start": 0.0,
+  "end": 3.59,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_michael.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "michael",
+  "text": "The average rent in the UK is now \u00a31,415 a month!",
+  "start": 3.74,
+  "end": 8.02,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/02_michael.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "michael",
+  "text": "But here's the weird part. It wasn't always like this!",
+  "start": 8.17,
+  "end": 11.23,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/03_michael.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "michael",
+  "text": "Back in 2016, your pay was winning,",
+  "start": 11.35,
+  "end": 14.16,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/04_michael.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "michael",
+  "text": "it went up about three percent a year, and rent went up less than two!",
+  "start": 14.26,
+  "end": 17.83,
+  "exaggeration": 0.65,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/05_michael.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "michael",
+  "text": "So renters were slowly getting ahead!",
+  "start": 17.98,
+  "end": 19.98,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/06_michael.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "michael",
+  "text": "Then 2023 came, and everything flipped!",
+  "start": 20.13,
+  "end": 22.82,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/07_michael.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "michael",
+  "text": "Rent jumped over eight percent, two years in a row, and pay only rose about six!",
+  "start": 22.92,
+  "end": 27.04,
+  "exaggeration": 0.8,
+  "cfg": 0.35,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/08_michael.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "alfie",
+  "text": "Two years in a row?!",
+  "start": 27.16,
+  "end": 28.52,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/09_alfie.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "michael",
+  "text": "And today? Rent is still rising faster, 3.6% against 3.4% for pay!",
+  "start": 28.67,
+  "end": 34.43,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/10_michael.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "michael",
+  "text": "That's four years in a row where your rent beat your pay!",
+  "start": 34.53,
+  "end": 37.13,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/11_michael.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "michael",
+  "text": "So every year, a bigger slice of your pay goes to your landlord!",
+  "start": 37.28,
+  "end": 41.0,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_michael.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "nan",
+  "text": "Told you, love. Should've stayed at mine.",
+  "start": 41.12,
+  "end": 43.5,
+  "exaggeration": 0.65,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/13_nan.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "michael",
+  "text": "The good news? It's slowing down, from nine percent to under four,",
+  "start": 43.7,
+  "end": 48.09,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_michael.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "michael",
+  "text": "so your pay is almost catching up!",
+  "start": 48.19,
+  "end": 50.27,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/15_michael.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "michael",
+  "text": "Your landlord is still winning, and he still hasn't fixed the boiler!",
+  "start": 50.42,
+  "end": 53.73,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/16_michael.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "michael",
+  "text": "Send this to your flatmate who thinks a pay rise means you're rich, and tell them to follow me!",
+  "start": 53.93,
+  "end": 58.74,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_michael.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "michael",
+  "text": "The pay rise is real. It just goes straight to the landlord, classic!",
+  "start": 58.89,
+  "end": 62.82,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/18_michael.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "michael",
+  "text": "Next, your energy bill, then versus now.",
+  "start": 63.02,
+  "end": 66.01,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_michael.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "michael",
+  "text": "So the next time the rent goes up,",
+  "start": 66.16,
+  "end": 67.74,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/20_michael.wav"
+ }
+]
