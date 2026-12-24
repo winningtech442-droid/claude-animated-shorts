@@ -1,0 +1,18 @@
+# EP24 Energy Bill Then vs Now v1: narrator michael (US), Alfie and Nan British. Chatterbox, with feeling (0.6-1.2).
+michael|0.85|0.35|0.12|On January first, the typical energy bill in Britain jumps to {£2,166|twenty-one sixty-six} a year!
+michael|0.95|0.35|0.12|That's up {26%|twenty-six percent} overnight, right in the middle of winter!
+michael|0.7|0.4|0.12|But back in {2019|twenty nineteen}, when the price cap started, a typical home paid just {£1,137|eleven hundred and thirty-seven pounds}.|tempo=1.06
+michael|1.0|0.3|0.12|Then in {2022|twenty twenty-two}, gas prices exploded, and the cap shot up to {£3,549|three thousand five hundred and forty-nine}!|tempo=1.06
+michael|0.75|0.4|0.12|So the government had to step in and pay part of everyone's bill.
+alfie|1.1|0.35|0.12|So we're fine now, right?
+michael|1.0|0.3|0.12|Not quite! Today it's {£1,723|seventeen twenty-three}, and in January, {£2,166|twenty-one sixty-six}!|tempo=1.06
+michael|1.2|0.3|0.12|Whoa! That's almost DOUBLE what it was when the cap started!|take=3
+michael|0.8|0.4|0.12|And here's the crazy part. The typical home now uses less energy, about {17%|seventeen percent} less gas!|tempo=1.06
+michael|1.0|0.3|0.12|So you use less, and you still pay more!
+nan|0.65|0.45|0.12|Heating's been off since October, love.
+michael|0.75|0.4|0.12|Because gas prices have roughly tripled since the conflict in the Middle East began.|tempo=1.06
+michael|0.85|0.35|0.12|There's {£100|a hundred pounds} of help coming in January, but the jump is {£443|four hundred and forty-three}!
+michael|0.85|0.4|0.12|Send this to your mate who leaves the heating on all day, and tell him to follow me!
+michael|1.1|0.3|0.2|He calls it cosy. His bank calls it a crime!
+michael|0.8|0.4|0.12|Next, the train ticket that grew faster than your wages.
+michael|0.85|0.4|0|So remember, on January first,

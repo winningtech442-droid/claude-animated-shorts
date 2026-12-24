@@ -1,0 +1,201 @@
+[
+ {
+  "i": 1,
+  "speaker": "michael",
+  "text": "On January first, the typical energy bill in Britain jumps to \u00a32,166 a year!",
+  "start": 0.0,
+  "end": 5.46,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/01_michael.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "michael",
+  "text": "That's up 26% overnight, right in the middle of winter!",
+  "start": 5.58,
+  "end": 9.14,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/02_michael.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "michael",
+  "text": "But back in 2019, when the price cap started, a typical home paid just \u00a31,137.",
+  "start": 9.26,
+  "end": 15.348,
+  "exaggeration": 0.7,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.06"
+  },
+  "file": "voice/03_michael.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "michael",
+  "text": "Then in 2022, gas prices exploded, and the cap shot up to \u00a33,549!",
+  "start": 15.468,
+  "end": 21.103,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {
+   "tempo": "1.06"
+  },
+  "file": "voice/04_michael.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "michael",
+  "text": "So the government had to step in and pay part of everyone's bill.",
+  "start": 21.223,
+  "end": 24.723,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_michael.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "alfie",
+  "text": "So we're fine now, right?",
+  "start": 24.843,
+  "end": 26.503,
+  "exaggeration": 1.1,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/06_alfie.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "michael",
+  "text": "Not quite! Today it's \u00a31,723, and in January, \u00a32,166!",
+  "start": 26.623,
+  "end": 32.001,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {
+   "tempo": "1.06"
+  },
+  "file": "voice/07_michael.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "michael",
+  "text": "Whoa! That's almost DOUBLE what it was when the cap started!",
+  "start": 32.121,
+  "end": 35.241,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {
+   "take": "3"
+  },
+  "file": "voice/08_michael.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "michael",
+  "text": "And here's the crazy part. The typical home now uses less energy, about 17% less gas!",
+  "start": 35.361,
+  "end": 40.374,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.06"
+  },
+  "file": "voice/09_michael.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "michael",
+  "text": "So you use less, and you still pay more!",
+  "start": 40.494,
+  "end": 43.274,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/10_michael.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "nan",
+  "text": "Heating's been off since October, love.",
+  "start": 43.394,
+  "end": 45.594,
+  "exaggeration": 0.65,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/11_nan.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "michael",
+  "text": "Because gas prices have roughly tripled since the conflict in the Middle East began.",
+  "start": 45.714,
+  "end": 50.225,
+  "exaggeration": 0.75,
+  "cfg": 0.4,
+  "fx": {
+   "tempo": "1.06"
+  },
+  "file": "voice/12_michael.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "michael",
+  "text": "There's \u00a3100 of help coming in January, but the jump is \u00a3443!",
+  "start": 50.345,
+  "end": 54.845,
+  "exaggeration": 0.85,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/13_michael.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "michael",
+  "text": "Send this to your mate who leaves the heating on all day, and tell him to follow me!",
+  "start": 54.965,
+  "end": 58.955,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_michael.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "michael",
+  "text": "He calls it cosy. His bank calls it a crime!",
+  "start": 59.075,
+  "end": 63.265,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/15_michael.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "michael",
+  "text": "Next, the train ticket that grew faster than your wages.",
+  "start": 63.465,
+  "end": 66.325,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_michael.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "michael",
+  "text": "So remember, on January first,",
+  "start": 66.445,
+  "end": 68.515,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/17_michael.wav"
+ }
+]
