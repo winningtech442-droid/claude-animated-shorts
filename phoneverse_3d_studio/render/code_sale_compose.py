@@ -23,6 +23,8 @@ KEY = {"150", "couch", "real", "code", "send", "never", "key", "number", "scamme
        "ever", "ftc", "scam", "back", "reportfraudftcgov", "neighbors", "not", "mom", "please", "nobody", "safe"}
 FILLER = {"a", "an", "the", "to", "and", "it", "has", "of", "in", "at", "is", "your", "you", "with", "for", "so", "but", "her", "their", "before", "over",
           "off", "same", "that", "this", "me", "my", "i", "on", "he", "she", "if", "any", "who", "says", "was", "can", "more", "his", "its"}
+CONNECT = {"a", "an", "the", "to", "and", "of", "in", "at", "for", "with", "on", "your", "my", "her", "his", "their", "its", "but", "so", "if",
+           "that", "who", "he", "she", "i", "any"}   # a chunk may not END on one of these
 SUBS = [(["a", "hundred", "and", "fifty", "dollars"], "$150"), (["report", "fraud", "dot", "f", "t", "c", "dot", "gov"], "reportfraud.ftc.gov")]
 def display(ws):
     out, i = [], 0
@@ -83,15 +85,15 @@ def emo_sprite(ch, px):
     e = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); ImageDraw.Draw(e).text((80, 80), ch, font=F_EMO, embedded_color=True, anchor="mm")
     return e.resize((px, px), Image.LANCZOS)
 # emoji pops: (line, word after which it lands, emoji, hold seconds); each ends before the next shot
-EMOJI = [("L22", "it", "\U0001F629", 0.9)]
+EMOJI = [("L22", "nobody", "\U0001F629", 0.9)]   # pops on "Nobody", gone by the cut to the tease (S L23 - 0.1)
 def emoji_pop(img, t):
     for line, word, ch, hold in EMOJI:
-        t0 = Wt(line, word, True)
+        t0 = Wt(line, word); hold = min(hold, S["L23"] - 0.1 - t0)
         if t0 is None or not (t0 <= t < t0 + hold): continue
         k = min(1.0, (t - t0) / 0.2); sc = 0.4 + 0.6 * k + 0.25 * math.sin(k * math.pi)       # overshoot pop
         rot = 12 * math.sin((t - t0) * 9) * max(0.0, 1 - (t - t0) / 0.6)                        # a little shake, then still
         e = emo_sprite(ch, max(1, int(480 * sc))).rotate(rot, Image.BICUBIC, expand=True)
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay.paste(e, (int(W / 2 - e.width / 2), int(H / 2 + 300 - e.height / 2)), e)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay.paste(e, (int(W / 2 - e.width / 2), int(H / 2 + 380 - e.height / 2)), e)   # clear of the centre caption even at overshoot
         img = Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
     return img
 
@@ -102,19 +104,30 @@ def chunks():
         bare = lambda w: re.sub(r"[^a-z0-9]", "", w["word"].lower())
         punct = lambda w: re.search(r"[.,!?]$", w["word"])
         L = lambda g: len(" ".join(w["word"] for w in g))
+        filler = lambda w: bare(w) in CONNECT and not punct(w)
         groups, i = [], 0
-        while i < len(ws):          # greedy, 1-3 words; a chunk never ends on a filler ("to", "the", "has") unless the line does
+        while i < len(ws):          # 1-2 words; 3 only when 2 would end on a filler ("to your phone"); never ends on a filler mid-line
             g = [ws[i]]; i += 1
-            while i < len(ws) and not punct(g[-1]) and not g[-1]["word"].startswith("$") and not ws[i]["word"].startswith("$"):
+            while i < len(ws) and not punct(g[-1]):
                 nxt = g + [ws[i]]
-                if len(g) >= 3: break
-                if (bare(g[-1]) in FILLER and L(nxt) <= 17) or (len(g) < 2 and L(nxt) <= 13) or (bare(ws[i]) in FILLER and punct(ws[i]) and L(nxt) <= 16):
-                    g = nxt; i += 1
-                else: break
-            while len(g) > 1 and bare(g[-1]) in FILLER and not punct(g[-1]) and i < len(ws): g.pop(); i -= 1   # hand a trailing filler to the next chunk
-            if groups and len(g) == 1 and bare(g[0]) in FILLER and not punct(groups[-1][-1]) and L(groups[-1] + g) <= 14 and len(groups[-1]) < 3:
-                groups[-1] = groups[-1] + g      # a lone "it" / "this" / "for" joins the chunk before it
-            else: groups.append(g)
+                if len(g) < 2 and (L(nxt) <= 16 or filler(g[-1])): g = nxt; i += 1; continue
+                if len(g) == 2 and filler(g[-1]) and L(nxt) <= 20: g = nxt; i += 1; continue
+                break
+            while len(g) > 1 and filler(g[-1]) and i < len(ws): g.pop(); i -= 1
+            if len(g) == 2 and i < len(ws) and (i == len(ws) - 1 or punct(ws[i])) and not punct(g[-1]) and not filler(g[0]):
+                g.pop(); i -= 1      # never strand the last word of a phrase alone ("don't share | it.") -> "don't | share it."
+            groups.append(g)
+        k = 0
+        while k < len(groups) - 1:  # a chunk still ending on a filler (e.g. a lone "It") takes the next chunk's first word
+            g = groups[k]
+            if filler(g[-1]):
+                g.append(groups[k + 1].pop(0))
+                if not groups[k + 1]: groups.pop(k + 1)
+                continue
+            k += 1
+        for k in range(len(groups) - 1, 0, -1):   # a stranded tiny word ("it", "me") rejoins the chunk before it: "and report it"
+            g, pv = groups[k], groups[k - 1]
+            if len(g) == 1 and len(bare(g[0])) <= 3 and len(pv) <= 2 and not punct(pv[-1]): pv.append(groups.pop(k)[0])
         for g in groups:
             out.append(dict(words=[re.sub(r"[.,!?]+$", "", w["word"]) for w in g], times=[(w["start"], w["end"]) for w in g], t0=g[0]["start"], t1=g[-1]["end"] + 0.25))
     for c, nx in zip(out, out[1:]): c["t1"] = min(c["t1"], nx["t0"])

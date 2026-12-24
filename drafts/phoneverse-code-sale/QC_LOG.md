@@ -18,5 +18,13 @@ Tools: cast_voice needed soundfile/pyloudnorm/pocketsphinx in system python (ins
 - Open/accepted: the fake buyer's hood is a plain low-poly cap (face unseen on purpose); L19 share sheet phone is small in frame; pink phone backs (blank) in rush/stop are the case, not a missing screen.
 - Whisper: all 23 lines intelligible; "Google's steps" heard as "Google Steps" (minor, caption shows the right text). Lowest pitch SD L08 4.2 st (accepted: it's a setup line).
 
+## Pass 1b: compose smoke test on the test stills (scratch dir)
+Found → fixed:
+- Chunker (copied from QR4) allowed 3 words and left 7 mid-line chunks ending on fillers ("your couch for", lone "It", "And with more", "so", "and report it", "at", "send this") → rewritten: 1-2 words, never ends on a connector (articles, prepositions, conjunctions, determiners, subject pronouns); never strands a phrase's last word; tiny strays rejoin ("and report it"). Result: 110 chunks, 0 filler endings. 29 are 3 words, each forced (X + connector + noun, e.g. "to your phone", "in your name"): logged exception, since splitting would end on a connector.
+- All chunks fit: tightest margin 26 px ("Because that code", "at reportfraud.ftc.gov" shown in display form).
+- 😩 pop triggered on the END of "it" = 0.05 s before the cut → now pops on "Nobody", clipped at the cut to the tease; moved to y=H/2+380 so it clears the centre caption even at overshoot.
+- Mix: -13.9 LUFS integrated, true peak -1.5 dB, 42 SFX cues, worst offset 0 ms.
+- Cover script added (raw frame + 2-line red hook bar "A BUYER WANTS YOUR CODE / DON'T READ IT").
+
 ## Pass 2: full render + compose
 (filled after render)
