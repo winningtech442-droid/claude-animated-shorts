@@ -1,6 +1,6 @@
 # The Missed Package Text (Phoneverse EP2): posting pack (Phoneverse account only)
 
-File: `package_v1.mp4` (66.6 s). Cover: `package_cover.png`.
+File: `package_v1.mp4` (66.4 s). Cover: `package_cover.png`.
 
 ## Caption (paste as is)
 This text says your package is stuck, and it only wants $1.99!
