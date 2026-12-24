@@ -1,0 +1,209 @@
+[
+ {
+  "id": "L01",
+  "who": "NARR",
+  "text": "This text says your package is stuck, and it only wants one ninety nine!",
+  "caption": "This text says your package is stuck, and it only wants $1.99!",
+  "start": 0.15,
+  "end": 4.0,
+  "lips": "OFF"
+ },
+ {
+  "id": "L02",
+  "who": "NARR",
+  "text": "So you tap the link, and it looks just like the post office!",
+  "caption": "So you tap the link, and it looks just like the post office!",
+  "start": 4.05,
+  "end": 7.15,
+  "lips": "OFF"
+ },
+ {
+  "id": "L03",
+  "who": "NARR",
+  "text": "You type your card number, your address, everything!",
+  "caption": "You type your card number, your address, everything!",
+  "start": 7.2,
+  "end": 10.21,
+  "lips": "OFF"
+ },
+ {
+  "id": "L04",
+  "who": "NARR",
+  "text": "But that site was fake, and the text came from a scammer!",
+  "caption": "But that site was fake, and the text came from a scammer!",
+  "start": 10.26,
+  "end": 13.41,
+  "lips": "OFF"
+ },
+ {
+  "id": "L05",
+  "who": "NARR",
+  "text": "Now he has your card, and it's not one ninety nine anymore!",
+  "caption": "Now he has your card, and it's not $1.99 anymore!",
+  "start": 13.46,
+  "end": 17.13,
+  "lips": "OFF"
+ },
+ {
+  "id": "L06",
+  "who": "NARR",
+  "text": "Then the charges keep coming, all night long!",
+  "caption": "Then the charges keep coming, all night long!",
+  "start": 17.18,
+  "end": 19.61,
+  "lips": "OFF"
+ },
+ {
+  "id": "L07",
+  "who": "NARR",
+  "text": "But wait. Stop!",
+  "caption": "But wait. Stop!",
+  "start": 19.66,
+  "end": 20.99,
+  "lips": "OFF"
+ },
+ {
+  "id": "L08",
+  "who": "NARR",
+  "text": "The Postal Service won't text you unless you asked for tracking,",
+  "caption": "The Postal Service won't text you unless you asked for tracking,",
+  "start": 21.09,
+  "end": 23.89,
+  "lips": "OFF"
+ },
+ {
+  "id": "L09",
+  "who": "NARR",
+  "text": "and even then, the text won't have a link!",
+  "caption": "and even then, the text won't have a link!",
+  "start": 23.94,
+  "end": 26.25,
+  "lips": "OFF"
+ },
+ {
+  "id": "L10",
+  "who": "NARR",
+  "text": "So a link in a package text? That's the scam!",
+  "caption": "So a link in a package text? That's the scam!",
+  "start": 26.3,
+  "end": 29.67,
+  "lips": "OFF"
+ },
+ {
+  "id": "L11",
+  "who": "NARR",
+  "text": "Want to check your package? Open the store app you ordered from,",
+  "caption": "Want to check your package? Open the store app you ordered from,",
+  "start": 29.72,
+  "end": 32.65,
+  "lips": "OFF"
+ },
+ {
+  "id": "L12",
+  "who": "NARR",
+  "text": "or type the post office website yourself!",
+  "caption": "or type the post office website yourself!",
+  "start": 32.7,
+  "end": 34.75,
+  "lips": "OFF"
+ },
+ {
+  "id": "L13",
+  "who": "NARR",
+  "text": "Then forward the text to seven seven two six, and delete it!",
+  "caption": "Then forward the text to 7726, and delete it!",
+  "start": 34.8,
+  "end": 38.52,
+  "lips": "OFF"
+ },
+ {
+  "id": "L14",
+  "who": "NARR",
+  "text": "Already typed your card in? Call your bank tonight!",
+  "caption": "Already typed your card in? Call your bank tonight!",
+  "start": 38.57,
+  "end": 41.41,
+  "lips": "OFF"
+ },
+ {
+  "id": "L15",
+  "who": "NARR",
+  "text": "Even if you never pressed submit!",
+  "caption": "Even if you never pressed submit!",
+  "start": 41.46,
+  "end": 43.32,
+  "lips": "OFF"
+ },
+ {
+  "id": "L16",
+  "who": "NARR",
+  "text": "Report it at report fraud dot F T C dot gov.",
+  "caption": "Report it at reportfraud.ftc.gov.",
+  "start": 43.37,
+  "end": 46.36,
+  "lips": "OFF"
+ },
+ {
+  "id": "L17",
+  "who": "NARR",
+  "text": "Same text, same one ninety nine, all over town.",
+  "caption": "Same text, same $1.99, all over town.",
+  "start": 46.41,
+  "end": 49.68,
+  "lips": "OFF"
+ },
+ {
+  "id": "L18",
+  "who": "NARR",
+  "text": "Your neighbor just tapped it!",
+  "caption": "Your neighbor just tapped it!",
+  "start": 49.73,
+  "end": 51.2,
+  "lips": "OFF"
+ },
+ {
+  "id": "L19",
+  "who": "NARR",
+  "text": "You didn't!",
+  "caption": "You didn't!",
+  "start": 51.25,
+  "end": 52.15,
+  "lips": "OFF"
+ },
+ {
+  "id": "L20",
+  "who": "NARR",
+  "text": "Do not send this to your mom. Tell her to like and follow me!",
+  "caption": "Do not send this to your mom. Tell her to like and follow me!",
+  "start": 52.25,
+  "end": 56.23,
+  "lips": "OFF"
+ },
+ {
+  "id": "L21",
+  "who": "NARR",
+  "text": "Gosh, I once paid that fee for a box that was already on my porch!",
+  "caption": "Gosh, I once paid that fee for a box that was already on my porch!",
+  "start": 56.28,
+  "end": 59.68,
+  "lips": "OFF"
+ },
+ {
+  "id": "L22",
+  "who": "NARR",
+  "text": "Next, the Marketplace buyer who wants your verification code!",
+  "caption": "Next, the Marketplace buyer who wants your verification code!",
+  "start": 59.73,
+  "end": 64.54,
+  "lips": "OFF"
+ },
+ {
+  "id": "L23",
+  "who": "NARR",
+  "text": "Save this for the next time",
+  "caption": "Save this for the next time",
+  "start": 64.59,
+  "end": 66.31,
+  "lips": "OFF"
+ }
+]

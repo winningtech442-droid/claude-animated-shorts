@@ -1,0 +1,46 @@
+ 1 pitchSD  6.5st | This text says your package is stuck, and it only wants $1.99!
+    -> This text says your package is stuck and it only wants $1.99!
+ 2 pitchSD  4.9st | So you tap the link, and it looks just like the post office!
+    -> So you tap the link and it looks just like the post office.
+ 3 pitchSD  5.5st | You type your card number, your address, everything!
+    -> You type your card number, your address, everything!
+ 4 pitchSD  5.6st | But that site was fake, and the text came from a scammer!
+    -> But that site was fake, and the text came from a scammer!
+ 5 pitchSD  6.3st | Now he has your card, and it's not $1.99 anymore!
+    -> Now he has your card, and it's not $1.99 anymore!
+ 6 pitchSD  8.4st | Then the charges keep coming, all night long!
+    -> Then the charges keep coming, all night long!
+ 7 pitchSD  6.2st | But wait. Stop!
+    -> But wait, stop!
+ 8 pitchSD  4.3st | The Postal Service won't text you unless you asked for tracking,
+    -> The postal service won't text you unless you ask for tracking.
+ 9 pitchSD  4.0st | and even then, the text won't have a link!
+    -> And even then, the text won't have a link.
+10 pitchSD  7.2st | So a link in a package text? That's the scam!
+    -> So a link in a package text, that's the scam!
+11 pitchSD  4.4st | Want to check your package? Open the store app you ordered from,
+    -> Wanna check your package? Open the store app you ordered from.
+12 pitchSD  4.0st | or type the post office website yourself!
+    -> or type the post office website yourself.
+13 pitchSD  5.2st | Then forward the text to 7726, and delete it!
+    -> Then forward the text to 7726 and delete it.
+14 pitchSD  7.8st | Already typed your card in? Call your bank tonight!
+    -> already typed your card in, call your bank tonight!
+15 pitchSD  5.1st | Even if you never pressed submit!
+    -> even if you never press submit.
+16 pitchSD  6.4st | Report it at reportfraud.ftc.gov.
+    -> Report it at reportfraud.ftc.gov.
+17 pitchSD  4.8st | Same text, same $1.99, all over town.
+    -> Same text, same 199, all over town.
+18 pitchSD  4.5st | Your neighbor just tapped it!
+    -> Your neighbor just tapped it.
+19 pitchSD  4.5st | You didn't!
+    -> You didn't!
+20 pitchSD  6.2st | Do not send this to your mom. Tell her to like and follow me!
+    -> Do not send this to your mom, tell her to like and follow me!
+21 pitchSD  4.0st | Gosh, I once paid that fee for a box that was already on my porch!
+    -> Gosh, I once paid that fee for a box that was already on my porch.
+22 pitchSD  7.0st | Next, the Marketplace buyer who wants your verification code!
+    -> Next, the marketplace buyer who wants your verification code!
+23 pitchSD  5.0st | Save this for the next time
+    -> Save this for the next time.

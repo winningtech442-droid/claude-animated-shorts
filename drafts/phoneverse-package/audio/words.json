@@ -1,0 +1,1409 @@
+[
+{
+"text": "This",
+"start": 0.0,
+"end": 0.21,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "text",
+"start": 0.21,
+"end": 0.48,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "says",
+"start": 0.48,
+"end": 0.71,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "your",
+"start": 0.71,
+"end": 0.81,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "package",
+"start": 0.81,
+"end": 1.24,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "is",
+"start": 1.24,
+"end": 1.32,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "stuck,",
+"start": 1.32,
+"end": 1.64,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "and",
+"start": 1.64,
+"end": 1.75,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "it",
+"start": 1.75,
+"end": 1.86,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "only",
+"start": 1.86,
+"end": 2.05,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "wants",
+"start": 2.05,
+"end": 2.33,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "$1.99!",
+"start": 2.33,
+"end": 3.76,
+"speaker": "puck",
+"line": 1
+},
+{
+"text": "So",
+"start": 3.9,
+"end": 4.07,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "you",
+"start": 4.07,
+"end": 4.23,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "tap",
+"start": 4.23,
+"end": 4.53,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "the",
+"start": 4.53,
+"end": 4.6,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "link,",
+"start": 4.6,
+"end": 4.97,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "and",
+"start": 4.97,
+"end": 5.2,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "it",
+"start": 5.2,
+"end": 5.29,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "looks",
+"start": 5.29,
+"end": 5.56,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "just",
+"start": 5.56,
+"end": 5.87,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "like",
+"start": 5.87,
+"end": 6.03,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "the",
+"start": 6.03,
+"end": 6.1,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "post",
+"start": 6.1,
+"end": 6.47,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "office!",
+"start": 6.47,
+"end": 6.92,
+"speaker": "puck",
+"line": 2
+},
+{
+"text": "You",
+"start": 7.05,
+"end": 7.21,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "type",
+"start": 7.21,
+"end": 7.56,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "your",
+"start": 7.56,
+"end": 7.67,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "card",
+"start": 7.67,
+"end": 7.96,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "number,",
+"start": 7.96,
+"end": 8.23,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "your",
+"start": 8.23,
+"end": 8.44,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "address,",
+"start": 8.44,
+"end": 8.99,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "everything!",
+"start": 9.15,
+"end": 9.98,
+"speaker": "puck",
+"line": 3
+},
+{
+"text": "But",
+"start": 10.11,
+"end": 10.26,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "that",
+"start": 10.26,
+"end": 10.49,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "site",
+"start": 10.49,
+"end": 10.72,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "was",
+"start": 10.72,
+"end": 10.95,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "fake,",
+"start": 11.09,
+"end": 11.45,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "and",
+"start": 11.45,
+"end": 11.78,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "the",
+"start": 11.78,
+"end": 11.84,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "text",
+"start": 11.84,
+"end": 12.18,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "came",
+"start": 12.18,
+"end": 12.35,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "from",
+"start": 12.35,
+"end": 12.5,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "a",
+"start": 12.5,
+"end": 12.54,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "scammer!",
+"start": 12.54,
+"end": 13.25,
+"speaker": "puck",
+"line": 4
+},
+{
+"text": "Now",
+"start": 13.31,
+"end": 13.71,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "he",
+"start": 13.71,
+"end": 13.88,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "has",
+"start": 13.88,
+"end": 14.11,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "your",
+"start": 14.11,
+"end": 14.22,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "card,",
+"start": 14.22,
+"end": 14.61,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "and",
+"start": 14.85,
+"end": 15.0,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "it's",
+"start": 15.0,
+"end": 15.17,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "not",
+"start": 15.17,
+"end": 15.45,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "$1.99",
+"start": 15.45,
+"end": 16.36,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "anymore!",
+"start": 16.36,
+"end": 16.97,
+"speaker": "puck",
+"line": 5
+},
+{
+"text": "Then",
+"start": 17.03,
+"end": 17.23,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "the",
+"start": 17.23,
+"end": 17.3,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "charges",
+"start": 17.3,
+"end": 17.72,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "keep",
+"start": 17.72,
+"end": 17.89,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "coming,",
+"start": 17.89,
+"end": 18.15,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "all",
+"start": 18.29,
+"end": 18.57,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "night",
+"start": 18.57,
+"end": 18.83,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "long!",
+"start": 18.83,
+"end": 19.34,
+"speaker": "puck",
+"line": 6
+},
+{
+"text": "But",
+"start": 19.51,
+"end": 19.62,
+"speaker": "puck",
+"line": 7
+},
+{
+"text": "wait.",
+"start": 19.62,
+"end": 20.12,
+"speaker": "puck",
+"line": 7
+},
+{
+"text": "Stop!",
+"start": 20.24,
+"end": 20.83,
+"speaker": "puck",
+"line": 7
+},
+{
+"text": "The",
+"start": 20.94,
+"end": 21.03,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "Postal",
+"start": 21.03,
+"end": 21.37,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "Service",
+"start": 21.37,
+"end": 21.65,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "won't",
+"start": 21.65,
+"end": 21.86,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "text",
+"start": 21.86,
+"end": 22.12,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "you",
+"start": 22.12,
+"end": 22.27,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "unless",
+"start": 22.27,
+"end": 22.59,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "you",
+"start": 22.59,
+"end": 22.72,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "asked",
+"start": 22.72,
+"end": 22.93,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "for",
+"start": 22.93,
+"end": 23.03,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "tracking,",
+"start": 23.03,
+"end": 23.5,
+"speaker": "puck",
+"line": 8
+},
+{
+"text": "and",
+"start": 23.79,
+"end": 23.94,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "even",
+"start": 23.94,
+"end": 24.21,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "then,",
+"start": 24.21,
+"end": 24.49,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "the",
+"start": 24.67,
+"end": 24.76,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "text",
+"start": 24.76,
+"end": 25.17,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "won't",
+"start": 25.17,
+"end": 25.37,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "have",
+"start": 25.37,
+"end": 25.52,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "a",
+"start": 25.52,
+"end": 25.55,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "link!",
+"start": 25.55,
+"end": 26.03,
+"speaker": "puck",
+"line": 9
+},
+{
+"text": "So",
+"start": 26.15,
+"end": 26.37,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "a",
+"start": 26.37,
+"end": 26.4,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "link",
+"start": 26.4,
+"end": 26.78,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "in",
+"start": 26.78,
+"end": 26.94,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "a",
+"start": 26.94,
+"end": 27.0,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "package",
+"start": 27.0,
+"end": 27.48,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "text?",
+"start": 27.48,
+"end": 27.91,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "That's",
+"start": 28.26,
+"end": 28.7,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "the",
+"start": 28.7,
+"end": 28.84,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "scam!",
+"start": 28.84,
+"end": 29.51,
+"speaker": "puck",
+"line": 10
+},
+{
+"text": "Want",
+"start": 29.57,
+"end": 29.84,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "to",
+"start": 29.84,
+"end": 29.9,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "check",
+"start": 29.9,
+"end": 30.04,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "your",
+"start": 30.04,
+"end": 30.13,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "package?",
+"start": 30.13,
+"end": 30.58,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "Open",
+"start": 30.82,
+"end": 31.12,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "the",
+"start": 31.12,
+"end": 31.18,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "store",
+"start": 31.18,
+"end": 31.47,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "app",
+"start": 31.47,
+"end": 31.7,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "you",
+"start": 31.7,
+"end": 31.85,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "ordered",
+"start": 31.85,
+"end": 32.12,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "from,",
+"start": 32.12,
+"end": 32.43,
+"speaker": "puck",
+"line": 11
+},
+{
+"text": "or",
+"start": 32.55,
+"end": 32.72,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "type",
+"start": 32.72,
+"end": 32.99,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "the",
+"start": 32.99,
+"end": 33.07,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "post",
+"start": 33.07,
+"end": 33.35,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "office",
+"start": 33.35,
+"end": 33.6,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "website",
+"start": 33.6,
+"end": 33.99,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "yourself!",
+"start": 33.99,
+"end": 34.59,
+"speaker": "puck",
+"line": 12
+},
+{
+"text": "Then",
+"start": 34.65,
+"end": 34.86,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "forward",
+"start": 34.86,
+"end": 35.39,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "the",
+"start": 35.39,
+"end": 35.47,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "text",
+"start": 35.47,
+"end": 35.89,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "to",
+"start": 35.89,
+"end": 35.99,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "7726,",
+"start": 35.99,
+"end": 37.38,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "and",
+"start": 37.63,
+"end": 37.81,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "delete",
+"start": 37.81,
+"end": 38.14,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "it!",
+"start": 38.14,
+"end": 38.36,
+"speaker": "puck",
+"line": 13
+},
+{
+"text": "Already",
+"start": 38.42,
+"end": 38.78,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "typed",
+"start": 38.78,
+"end": 39.11,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "your",
+"start": 39.11,
+"end": 39.2,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "card",
+"start": 39.2,
+"end": 39.53,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "in?",
+"start": 39.53,
+"end": 39.72,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "Call",
+"start": 39.9,
+"end": 40.18,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "your",
+"start": 40.18,
+"end": 40.34,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "bank",
+"start": 40.34,
+"end": 40.64,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "tonight!",
+"start": 40.64,
+"end": 41.25,
+"speaker": "puck",
+"line": 14
+},
+{
+"text": "Even",
+"start": 41.31,
+"end": 41.66,
+"speaker": "puck",
+"line": 15
+},
+{
+"text": "if",
+"start": 41.66,
+"end": 41.78,
+"speaker": "puck",
+"line": 15
+},
+{
+"text": "you",
+"start": 41.78,
+"end": 41.95,
+"speaker": "puck",
+"line": 15
+},
+{
+"text": "never",
+"start": 41.95,
+"end": 42.41,
+"speaker": "puck",
+"line": 15
+},
+{
+"text": "pressed",
+"start": 42.41,
+"end": 42.78,
+"speaker": "puck",
+"line": 15
+},
+{
+"text": "submit!",
+"start": 42.78,
+"end": 43.16,
+"speaker": "puck",
+"line": 15
+},
+{
+"text": "Report",
+"start": 43.22,
+"end": 43.6,
+"speaker": "puck",
+"line": 16
+},
+{
+"text": "it",
+"start": 43.6,
+"end": 43.83,
+"speaker": "puck",
+"line": 16
+},
+{
+"text": "at",
+"start": 43.83,
+"end": 43.99,
+"speaker": "puck",
+"line": 16
+},
+{
+"text": "reportfraud.ftc.gov.",
+"start": 43.99,
+"end": 46.08,
+"speaker": "puck",
+"line": 16
+},
+{
+"text": "Same",
+"start": 46.26,
+"end": 46.69,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "text,",
+"start": 46.69,
+"end": 47.12,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "same",
+"start": 47.3,
+"end": 47.73,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "$1.99,",
+"start": 47.73,
+"end": 48.45,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "all",
+"start": 48.66,
+"end": 48.94,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "over",
+"start": 48.94,
+"end": 49.14,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "town.",
+"start": 49.14,
+"end": 49.43,
+"speaker": "puck",
+"line": 17
+},
+{
+"text": "Your",
+"start": 49.58,
+"end": 49.7,
+"speaker": "puck",
+"line": 18
+},
+{
+"text": "neighbor",
+"start": 49.7,
+"end": 50.06,
+"speaker": "puck",
+"line": 18
+},
+{
+"text": "just",
+"start": 50.06,
+"end": 50.33,
+"speaker": "puck",
+"line": 18
+},
+{
+"text": "tapped",
+"start": 50.33,
+"end": 50.82,
+"speaker": "puck",
+"line": 18
+},
+{
+"text": "it!",
+"start": 50.82,
+"end": 51.04,
+"speaker": "puck",
+"line": 18
+},
+{
+"text": "You",
+"start": 51.1,
+"end": 51.37,
+"speaker": "puck",
+"line": 19
+},
+{
+"text": "didn't!",
+"start": 51.44,
+"end": 51.99,
+"speaker": "puck",
+"line": 19
+},
+{
+"text": "Do",
+"start": 52.1,
+"end": 52.27,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "not",
+"start": 52.27,
+"end": 52.77,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "send",
+"start": 52.77,
+"end": 53.09,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "this",
+"start": 53.09,
+"end": 53.22,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "to",
+"start": 53.22,
+"end": 53.34,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "your",
+"start": 53.34,
+"end": 53.48,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "mom.",
+"start": 53.48,
+"end": 53.83,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "Tell",
+"start": 54.08,
+"end": 54.32,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "her",
+"start": 54.32,
+"end": 54.44,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "to",
+"start": 54.44,
+"end": 54.51,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "like",
+"start": 54.51,
+"end": 54.93,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "and",
+"start": 54.93,
+"end": 55.15,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "follow",
+"start": 55.15,
+"end": 55.66,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "me!",
+"start": 55.66,
+"end": 56.07,
+"speaker": "puck",
+"line": 20
+},
+{
+"text": "Gosh,",
+"start": 56.13,
+"end": 56.45,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "I",
+"start": 56.45,
+"end": 56.48,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "once",
+"start": 56.48,
+"end": 56.72,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "paid",
+"start": 56.72,
+"end": 56.93,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "that",
+"start": 56.93,
+"end": 57.09,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "fee",
+"start": 57.09,
+"end": 57.31,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "for",
+"start": 57.31,
+"end": 57.48,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "a",
+"start": 57.48,
+"end": 57.52,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "box",
+"start": 57.52,
+"end": 57.93,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "that",
+"start": 57.93,
+"end": 58.05,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "was",
+"start": 58.05,
+"end": 58.2,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "already",
+"start": 58.2,
+"end": 58.55,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "on",
+"start": 58.55,
+"end": 58.65,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "my",
+"start": 58.65,
+"end": 58.83,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "porch!",
+"start": 58.83,
+"end": 59.46,
+"speaker": "puck",
+"line": 21
+},
+{
+"text": "Next,",
+"start": 59.58,
+"end": 60.09,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "the",
+"start": 60.32,
+"end": 60.45,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "Marketplace",
+"start": 60.45,
+"end": 61.25,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "buyer",
+"start": 61.25,
+"end": 61.71,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "who",
+"start": 61.86,
+"end": 62.03,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "wants",
+"start": 62.03,
+"end": 62.45,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "your",
+"start": 62.45,
+"end": 62.78,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "verification",
+"start": 62.78,
+"end": 63.72,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "code!",
+"start": 63.72,
+"end": 64.38,
+"speaker": "puck",
+"line": 22
+},
+{
+"text": "Save",
+"start": 64.44,
+"end": 64.95,
+"speaker": "puck",
+"line": 23
+},
+{
+"text": "this",
+"start": 64.95,
+"end": 65.16,
+"speaker": "puck",
+"line": 23
+},
+{
+"text": "for",
+"start": 65.16,
+"end": 65.29,
+"speaker": "puck",
+"line": 23
+},
+{
+"text": "the",
+"start": 65.29,
+"end": 65.37,
+"speaker": "puck",
+"line": 23
+},
+{
+"text": "next",
+"start": 65.37,
+"end": 65.66,
+"speaker": "puck",
+"line": 23
+},
+{
+"text": "time",
+"start": 65.66,
+"end": 66.15,
+"speaker": "puck",
+"line": 23
+}
+]

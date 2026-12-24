@@ -1,0 +1,24 @@
+# Phoneverse EP2 "The Missed Package Text": Puck (US), Chatterbox, exaggeration 0.7-1.2. One row per line L01..L23.
+puck|0.85|0.4|0.05|This text says your package is stuck, and it only wants {$1.99|one ninety nine}!
+puck|0.85|0.4|0.05|So you tap the link, and it looks just like the post office!
+puck|0.9|0.4|0.05|You type your card number, your address, everything!
+puck|1.0|0.35|0.05|But that site was fake, and the text came from a scammer!
+puck|1.0|0.35|0.05|Now he has your card, and it's not {$1.99|one ninety nine} anymore!
+puck|1.05|0.35|0.05|Then the charges keep coming, all night long!|take=2
+puck|1.2|0.3|0.1|But wait. Stop!
+puck|0.8|0.4|0.05|The Postal Service won't text you unless you asked for tracking,
+puck|0.9|0.4|0.05|and even then, the text won't have a link!
+puck|0.95|0.35|0.05|So a link in a package text? That's the scam!
+puck|0.8|0.4|0.05|Want to check your package? Open the store app you ordered from,
+puck|0.9|0.4|0.05|or type the post office website yourself!|take=2
+puck|0.85|0.4|0.05|Then forward the text to {7726|seven seven two six}, and delete it!
+puck|0.95|0.35|0.05|Already typed your card in? Call your bank tonight!
+puck|1.0|0.35|0.05|Even if you never pressed submit!
+puck|0.75|0.45|0.05|Report it at {reportfraud.ftc.gov|report fraud dot F T C dot gov}.
+puck|1.0|0.4|0.05|Same text, same {$1.99|one ninety nine}, all over town.
+puck|0.95|0.35|0.05|Your neighbor just tapped it!
+puck|1.1|0.3|0.1|You didn't!
+puck|1.15|0.4|0.05|Do not send this to your mom. Tell her to like and follow me!
+puck|1.1|0.35|0.05|Gosh, I once paid that fee for a box that was already on my porch!
+puck|1.0|0.4|0.05|Next, the Marketplace buyer who wants your verification code!
+puck|0.85|0.4|0|Save this for the next time
