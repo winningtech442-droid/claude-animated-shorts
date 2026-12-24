@@ -1,0 +1,178 @@
+[
+ {
+  "id": "L01",
+  "who": "NARR",
+  "text": "You're buying $500 in gift cards, and the man on the phone says hurry!",
+  "start": 0.12,
+  "end": 3.459,
+  "lips": "OFF"
+ },
+ {
+  "id": "L02",
+  "who": "NARR",
+  "text": "He says he's the power company, and your lights go off in one hour!",
+  "start": 3.579,
+  "end": 6.809,
+  "lips": "OFF"
+ },
+ {
+  "id": "L03",
+  "who": "NARR",
+  "text": "So you scratch the back, and you read him the numbers!",
+  "start": 6.929,
+  "end": 9.701,
+  "lips": "OFF"
+ },
+ {
+  "id": "L04",
+  "who": "NARR",
+  "text": "And just like that, your $500 is gone!",
+  "start": 9.821,
+  "end": 12.808,
+  "lips": "OFF"
+ },
+ {
+  "id": "L05",
+  "who": "NARR",
+  "text": "You still hold the cards, but they're empty!",
+  "start": 12.928,
+  "end": 14.937,
+  "lips": "OFF"
+ },
+ {
+  "id": "L06",
+  "who": "NARR",
+  "text": "Because only scammers ask you to pay with gift cards!",
+  "start": 15.057,
+  "end": 17.736,
+  "lips": "OFF"
+ },
+ {
+  "id": "L07",
+  "who": "NARR",
+  "text": "Not the power company, not the tax office, and not tech support!",
+  "start": 17.856,
+  "end": 21.457,
+  "lips": "OFF"
+ },
+ {
+  "id": "L08",
+  "who": "NARR",
+  "text": "And when your grandson calls you crying about an emergency,",
+  "start": 21.577,
+  "end": 24.098,
+  "lips": "OFF"
+ },
+ {
+  "id": "L09",
+  "who": "NARR",
+  "text": "it might be a cloned voice that sounds just like him!",
+  "start": 24.218,
+  "end": 27.648,
+  "lips": "OFF"
+ },
+ {
+  "id": "L10",
+  "who": "NARR",
+  "text": "So hang up, and call him back on the number you already have!",
+  "start": 27.768,
+  "end": 30.415,
+  "lips": "OFF"
+ },
+ {
+  "id": "L11",
+  "who": "NARR",
+  "text": "They also send you to a store and stay on the phone the whole time!",
+  "start": 30.535,
+  "end": 33.31,
+  "lips": "OFF"
+ },
+ {
+  "id": "L12",
+  "who": "NARR",
+  "text": "Some even split it over several stores, so the cashier won't notice!",
+  "start": 33.43,
+  "end": 36.519,
+  "lips": "OFF"
+ },
+ {
+  "id": "L13",
+  "who": "NARR",
+  "text": "If someone is rushing you, slow down! It's a scam!",
+  "start": 36.639,
+  "end": 39.547,
+  "lips": "OFF"
+ },
+ {
+  "id": "L14",
+  "who": "NARR",
+  "text": "Already read out the numbers? Call the gift card company right away!",
+  "start": 39.667,
+  "end": 42.536,
+  "lips": "OFF"
+ },
+ {
+  "id": "L15",
+  "who": "NARR",
+  "text": "Keep the card and the receipt, and ask for your money back!",
+  "start": 42.656,
+  "end": 45.634,
+  "lips": "OFF"
+ },
+ {
+  "id": "L16",
+  "who": "NARR",
+  "text": "Then report it at reportfraud.ftc.gov!",
+  "start": 45.754,
+  "end": 49.17,
+  "lips": "OFF"
+ },
+ {
+  "id": "L17",
+  "who": "NARR",
+  "text": "Remember, gift cards are for gifts. Only gifts!",
+  "start": 49.29,
+  "end": 52.114,
+  "lips": "OFF"
+ },
+ {
+  "id": "L18",
+  "who": "NARR",
+  "text": "When a caller says pay in gift cards, say no!",
+  "start": 52.234,
+  "end": 54.247,
+  "lips": "OFF"
+ },
+ {
+  "id": "L19",
+  "who": "NARR",
+  "text": "Share this with your mom, and tell her to like and follow me!",
+  "start": 54.367,
+  "end": 57.173,
+  "lips": "OFF"
+ },
+ {
+  "id": "L20",
+  "who": "NARR",
+  "text": "Me? I only buy gift cards for my nephew,",
+  "start": 57.293,
+  "end": 59.935,
+  "lips": "OFF"
+ },
+ {
+  "id": "L21",
+  "who": "NARR",
+  "text": "and he still forgot to say thank you!",
+  "start": 60.055,
+  "end": 61.802,
+  "lips": "OFF"
+ },
+ {
+  "id": "L22",
+  "who": "NARR",
+  "text": "Next up, the fake charity text!",
+  "start": 61.922,
+  "end": 64.025,
+  "lips": "OFF"
+ }
+]

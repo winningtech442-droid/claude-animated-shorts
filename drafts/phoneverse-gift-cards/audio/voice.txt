@@ -1,0 +1,23 @@
+# Gift card scam (EP5): Puck (US) by Chatterbox, cloned from what-if-britain/voices/puck.wav
+puck|0.8|0.4|0|You're buying {$500|five hundred dollars} in gift cards, and the man on the phone says hurry!
+puck|0.9|0.35|0|He says he's the power company, and your lights go off in one hour!
+puck|0.8|0.4|0|So you scratch the back, and you read him the numbers!
+puck|1.0|0.35|0|And just like that, your {$500|five hundred dollars} is gone!
+puck|0.9|0.35|0|You still hold the cards, but they're empty!
+puck|1.05|0.3|0|Because only scammers ask you to pay with gift cards!
+puck|1.05|0.3|0|Not the power company, not the tax office, and not tech support!
+puck|0.8|0.4|0|And when your grandson calls you crying about an emergency,
+puck|0.95|0.35|0|it might be a cloned voice that sounds just like him!
+puck|1.0|0.3|0|So hang up, and call him back on the number you already have!
+puck|1.0|0.3|0|They also send you to a store and stay on the phone the whole time!
+puck|0.85|0.4|0|Some even split it over several stores, so the cashier won't notice!
+puck|1.2|0.3|0|If someone is rushing you, slow down! It's a scam!
+puck|0.85|0.4|0|Already read out the numbers? Call the gift card company right away!
+puck|1.0|0.3|0|Keep the card and the receipt, and ask for your money back!
+puck|0.7|0.45|0|Then report it at {reportfraud.ftc.gov|report fraud dot F T C dot gov}!
+puck|1.0|0.35|0|Remember, gift cards are for gifts. Only gifts!
+puck|0.9|0.35|0|When a caller says pay in gift cards, say no!
+puck|0.85|0.4|0|Share this with your mom, and tell her to like and follow me!|take=2
+puck|0.95|0.35|0|Me? I only buy gift cards for my nephew,
+puck|1.1|0.35|0|and he still forgot to say thank you!
+puck|1.0|0.4|0|Next up, the fake charity text!

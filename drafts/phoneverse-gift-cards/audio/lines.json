@@ -1,0 +1,246 @@
+[
+ {
+  "i": 1,
+  "speaker": "puck",
+  "text": "You're buying $500 in gift cards, and the man on the phone says hurry!",
+  "start": 0.0,
+  "end": 3.87,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_puck.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "puck",
+  "text": "He says he's the power company, and your lights go off in one hour!",
+  "start": 3.87,
+  "end": 7.64,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/02_puck.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "puck",
+  "text": "So you scratch the back, and you read him the numbers!",
+  "start": 7.64,
+  "end": 10.84,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_puck.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "puck",
+  "text": "And just like that, your $500 is gone!",
+  "start": 10.84,
+  "end": 14.33,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/04_puck.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "puck",
+  "text": "You still hold the cards, but they're empty!",
+  "start": 14.33,
+  "end": 16.65,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/05_puck.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "puck",
+  "text": "Because only scammers ask you to pay with gift cards!",
+  "start": 16.65,
+  "end": 19.78,
+  "exaggeration": 1.05,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/06_puck.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "puck",
+  "text": "Not the power company, not the tax office, and not tech support!",
+  "start": 19.78,
+  "end": 23.95,
+  "exaggeration": 1.05,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/07_puck.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "puck",
+  "text": "And when your grandson calls you crying about an emergency,",
+  "start": 23.95,
+  "end": 26.87,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_puck.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "puck",
+  "text": "it might be a cloned voice that sounds just like him!",
+  "start": 26.87,
+  "end": 30.84,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/09_puck.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "puck",
+  "text": "So hang up, and call him back on the number you already have!",
+  "start": 30.84,
+  "end": 33.9,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/10_puck.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "puck",
+  "text": "They also send you to a store and stay on the phone the whole time!",
+  "start": 33.9,
+  "end": 37.14,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/11_puck.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "puck",
+  "text": "Some even split it over several stores, so the cashier won't notice!",
+  "start": 37.14,
+  "end": 40.71,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_puck.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "puck",
+  "text": "If someone is rushing you, slow down! It's a scam!",
+  "start": 40.71,
+  "end": 44.08,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/13_puck.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "puck",
+  "text": "Already read out the numbers? Call the gift card company right away!",
+  "start": 44.08,
+  "end": 47.42,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/14_puck.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "puck",
+  "text": "Keep the card and the receipt, and ask for your money back!",
+  "start": 47.42,
+  "end": 50.86,
+  "exaggeration": 1.0,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/15_puck.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "puck",
+  "text": "Then report it at reportfraud.ftc.gov!",
+  "start": 50.86,
+  "end": 54.81,
+  "exaggeration": 0.7,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/16_puck.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "puck",
+  "text": "Remember, gift cards are for gifts. Only gifts!",
+  "start": 54.81,
+  "end": 58.08,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/17_puck.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "puck",
+  "text": "When a caller says pay in gift cards, say no!",
+  "start": 58.08,
+  "end": 60.4,
+  "exaggeration": 0.9,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/18_puck.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "puck",
+  "text": "Share this with your mom, and tell her to like and follow me!",
+  "start": 60.4,
+  "end": 63.65,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/19_puck.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "puck",
+  "text": "Me? I only buy gift cards for my nephew,",
+  "start": 63.65,
+  "end": 66.71,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/20_puck.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "puck",
+  "text": "and he still forgot to say thank you!",
+  "start": 66.71,
+  "end": 68.72,
+  "exaggeration": 1.1,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/21_puck.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "puck",
+  "text": "Next up, the fake charity text!",
+  "start": 68.72,
+  "end": 71.16,
+  "exaggeration": 1.0,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/22_puck.wav"
+ }
+]
