@@ -63,4 +63,4 @@ Fixed:
 - Cause: the flat label plane sat inside the dome's curve (sphere radius 0.141 m at label height vs plane z 0.137), so the crown poked through the middle of the text: "PRI◆CAP".
 - Fix: the label is now a curved sphere patch (r 0.164) wrapped just outside the crown.
 - Checked in stills at 12.5 s (2019), 18.5 s (2022) and 35 s (wide shot): reads "PRICE CAP" in full.
-- v2 re-measured after render (see below).
+- v2 measured: 68.73 s, -13.9 LUFS, true peak -1.2 dBFS, 0 black frames, 2062 frames: PASS. Cover rebuilt with the fixed cap.
