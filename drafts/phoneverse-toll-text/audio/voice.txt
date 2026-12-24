@@ -1,0 +1,25 @@
+# Toll Text (Phoneverse EP1): Puck (US) performed by Chatterbox. speaker|exaggeration|cfg|pause|text
+puck|0.9|0.4|0|This text says you owe {$12.51|twelve fifty one} in tolls!
+puck|0.95|0.35|0|Pay today, or there's a {$50|fifty dollar} late fee!
+puck|0.8|0.4|0|So you tap the link, and it looks like the toll site,
+puck|0.75|0.45|0|and you type in your card number.
+puck|0.9|0.4|0|Then it wants your driver's license too!
+puck|1.0|0.35|0|But that's not the toll company. That's a scammer,
+puck|1.0|0.35|0|and now he has your card and your license!
+puck|0.9|0.4|0|The FBI got over {2,000|two thousand} complaints in just a few weeks!
+puck|0.9|0.4|0|Scammers pretend to be toll agencies from coast to coast!
+puck|1.2|0.3|0|So stop! Don't tap the link!
+puck|0.85|0.4|0|It only pretends to be your state's toll site.
+puck|0.8|0.4|0|Open the toll website you already know instead,
+puck|0.8|0.4|0|or call the number on your real account.
+puck|0.95|0.35|0|{$0|Zero} owed? Then there was never a late fee!|take=2
+puck|0.85|0.4|0|Report it as junk, forward it to {7726|seven, seven, two, six}!
+puck|0.9|0.4|0|then delete it!
+puck|0.95|0.35|0|Already typed your card? Call your bank tonight!|take=2
+puck|0.8|0.4|0|And dispute any charge you don't know.
+puck|0.8|0.4|0|Then report it at {ic3.gov|I C three dot gov}.
+puck|0.9|0.4|0|Your neighbor just paid for a road he never drove!
+puck|1.1|0.3|0|You didn't!
+puck|0.9|0.4|0|Do not send this to your mom. Tell her to like and follow me!
+puck|1.05|0.35|0|My mom paid one once, for a road in a state she's never been to!
+puck|0.9|0.4|0|Next, the missed package text!|take=2

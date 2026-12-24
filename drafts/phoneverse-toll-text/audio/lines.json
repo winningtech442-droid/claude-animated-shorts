@@ -1,0 +1,272 @@
+[
+ {
+  "i": 1,
+  "speaker": "puck",
+  "text": "This text says you owe $12.51 in tolls!",
+  "start": 0.0,
+  "end": 3.51,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/01_puck.wav"
+ },
+ {
+  "i": 2,
+  "speaker": "puck",
+  "text": "Pay today, or there's a $50 late fee!",
+  "start": 3.51,
+  "end": 6.41,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/02_puck.wav"
+ },
+ {
+  "i": 3,
+  "speaker": "puck",
+  "text": "So you tap the link, and it looks like the toll site,",
+  "start": 6.41,
+  "end": 8.73,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/03_puck.wav"
+ },
+ {
+  "i": 4,
+  "speaker": "puck",
+  "text": "and you type in your card number.",
+  "start": 8.73,
+  "end": 10.25,
+  "exaggeration": 0.75,
+  "cfg": 0.45,
+  "fx": {},
+  "file": "voice/04_puck.wav"
+ },
+ {
+  "i": 5,
+  "speaker": "puck",
+  "text": "Then it wants your driver's license too!",
+  "start": 10.25,
+  "end": 12.1,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/05_puck.wav"
+ },
+ {
+  "i": 6,
+  "speaker": "puck",
+  "text": "But that's not the toll company. That's a scammer,",
+  "start": 12.1,
+  "end": 15.1,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/06_puck.wav"
+ },
+ {
+  "i": 7,
+  "speaker": "puck",
+  "text": "and now he has your card and your license!",
+  "start": 15.1,
+  "end": 17.93,
+  "exaggeration": 1.0,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/07_puck.wav"
+ },
+ {
+  "i": 8,
+  "speaker": "puck",
+  "text": "The FBI got over 2,000 complaints in just a few weeks!",
+  "start": 17.93,
+  "end": 22.18,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/08_puck.wav"
+ },
+ {
+  "i": 9,
+  "speaker": "puck",
+  "text": "Scammers pretend to be toll agencies from coast to coast!",
+  "start": 22.18,
+  "end": 25.67,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/09_puck.wav"
+ },
+ {
+  "i": 10,
+  "speaker": "puck",
+  "text": "So stop! Don't tap the link!",
+  "start": 25.67,
+  "end": 28.17,
+  "exaggeration": 1.2,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/10_puck.wav"
+ },
+ {
+  "i": 11,
+  "speaker": "puck",
+  "text": "It only pretends to be your state's toll site.",
+  "start": 28.17,
+  "end": 30.53,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/11_puck.wav"
+ },
+ {
+  "i": 12,
+  "speaker": "puck",
+  "text": "Open the toll website you already know instead,",
+  "start": 30.53,
+  "end": 33.29,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/12_puck.wav"
+ },
+ {
+  "i": 13,
+  "speaker": "puck",
+  "text": "or call the number on your real account.",
+  "start": 33.29,
+  "end": 35.63,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/13_puck.wav"
+ },
+ {
+  "i": 14,
+  "speaker": "puck",
+  "text": "$0 owed? Then there was never a late fee!",
+  "start": 35.63,
+  "end": 39.03,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/14_puck.wav"
+ },
+ {
+  "i": 15,
+  "speaker": "puck",
+  "text": "Report it as junk, forward it to 7726!",
+  "start": 39.03,
+  "end": 42.7,
+  "exaggeration": 0.85,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/15_puck.wav"
+ },
+ {
+  "i": 16,
+  "speaker": "puck",
+  "text": "then delete it!",
+  "start": 42.7,
+  "end": 43.49,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/16_puck.wav"
+ },
+ {
+  "i": 17,
+  "speaker": "puck",
+  "text": "Already typed your card? Call your bank tonight!",
+  "start": 43.49,
+  "end": 45.9,
+  "exaggeration": 0.95,
+  "cfg": 0.35,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/17_puck.wav"
+ },
+ {
+  "i": 18,
+  "speaker": "puck",
+  "text": "And dispute any charge you don't know.",
+  "start": 45.9,
+  "end": 48.19,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/18_puck.wav"
+ },
+ {
+  "i": 19,
+  "speaker": "puck",
+  "text": "Then report it at ic3.gov.",
+  "start": 48.19,
+  "end": 51.11,
+  "exaggeration": 0.8,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/19_puck.wav"
+ },
+ {
+  "i": 20,
+  "speaker": "puck",
+  "text": "Your neighbor just paid for a road he never drove!",
+  "start": 51.11,
+  "end": 54.34,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/20_puck.wav"
+ },
+ {
+  "i": 21,
+  "speaker": "puck",
+  "text": "You didn't!",
+  "start": 54.34,
+  "end": 55.24,
+  "exaggeration": 1.1,
+  "cfg": 0.3,
+  "fx": {},
+  "file": "voice/21_puck.wav"
+ },
+ {
+  "i": 22,
+  "speaker": "puck",
+  "text": "Do not send this to your mom. Tell her to like and follow me!",
+  "start": 55.24,
+  "end": 58.61,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {},
+  "file": "voice/22_puck.wav"
+ },
+ {
+  "i": 23,
+  "speaker": "puck",
+  "text": "My mom paid one once, for a road in a state she's never been to!",
+  "start": 58.61,
+  "end": 62.23,
+  "exaggeration": 1.05,
+  "cfg": 0.35,
+  "fx": {},
+  "file": "voice/23_puck.wav"
+ },
+ {
+  "i": 24,
+  "speaker": "puck",
+  "text": "Next, the missed package text!",
+  "start": 62.23,
+  "end": 64.51,
+  "exaggeration": 0.9,
+  "cfg": 0.4,
+  "fx": {
+   "take": "2"
+  },
+  "file": "voice/24_puck.wav"
+ }
+]

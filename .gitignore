@@ -5,3 +5,6 @@ what-if-britain/audio/ep22/bed.wav
 what-if-britain/audio/ep22/sfx.wav
 drafts/phoneverse-qr-parking/audio/v4/out/
 drafts/phoneverse-qr-parking/audio/v4/fit/vo_full.wav
+# Phoneverse EP1 toll text: regenerable audio (cast_voice.py + toll_fit.py)
+drafts/phoneverse-toll-text/audio/out/
+drafts/phoneverse-toll-text/audio/fit/*.wav
