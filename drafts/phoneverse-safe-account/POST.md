@@ -1,6 +1,6 @@
 # Safe Account Call (EP4): posting pack (Phoneverse account only)
 
-File: `safe_account_v1.mp4` (66.4 s). Cover: `safe_account_cover.png`.
+File: `safe_account_v1.mp4` (66.3 s). Cover: `safe_account_cover.png`.
 
 ## Caption (paste as is)
 Your bank's fraud team is calling, and your money is in danger!

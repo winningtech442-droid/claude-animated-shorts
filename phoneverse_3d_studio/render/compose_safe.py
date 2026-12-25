@@ -52,7 +52,7 @@ CHIPS = [
     (Wt("L13", "hang"), S["L14"] - 0.1, "HANG UP", GR),
     (S["L14"], S["L15"] - 0.1, "FLIP YOUR CARD", GR),
     (S["L15"], S["L16"] - 0.1, "CALL THE NUMBER ON THE BACK", GR),
-    (S["L16"], S["L17"] - 0.1, "YOUR MONEY IS SAFE", GR),
+    (S["L16"], S["L17"] - 0.1, "THE REAL BANK", GR),
     (S["L17"], S["L18"] - 0.1, "ALREADY SENT? CALL NOW", GR),
     (S["L18"], S["L19"] - 0.1, "REPORT IT", GR),
     (S["L19"], S["L20"] - 0.1, "SAME SCRIPT, EVERY DAY", RD),
@@ -118,6 +118,7 @@ def chunks():
 CH = chunks()
 F_CAP = ImageFont.truetype(BLACK, 128)
 
+LOW = [(17.55, 20.4), (47.48, 48.58)]   # laptop close-ups: the caption drops below the caller-ID fields
 def caption(img, t):
     c = next((c for c in CH if c["t0"] - 0.02 <= t < c["t1"]), None)
     if not c: return img
@@ -125,7 +126,7 @@ def caption(img, t):
     vis = [w for w, (a, b) in zip(c["words"], c["times"]) if t >= a - 0.02]
     FC = F_CAP; full = sum(d.textlength(w, font=F_CAP) for w in c["words"]) + 30 * (len(c["words"]) - 1)
     if full > W - 90: FC = ImageFont.truetype(BLACK, int(128 * (W - 90) / full))      # long chunks (the web address) shrink to fit
-    gap = 30; total = sum(d.textlength(w, font=FC) for w in vis) + gap * (len(vis) - 1); x = (W - total) / 2; y = H // 2
+    gap = 30; total = sum(d.textlength(w, font=FC) for w in vis) + gap * (len(vis) - 1); x = (W - total) / 2; y = int(H * 0.74) if any(a <= t < b for a, b in LOW) else H // 2
     for w, (a, b) in zip(c["words"], c["times"]):
         if t < a - 0.02: continue
         k = min(1.0, (t - a + 0.02) / 0.12)                               # 0.12 s from blurred to sharp, a small rise

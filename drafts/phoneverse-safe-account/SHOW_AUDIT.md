@@ -27,3 +27,5 @@
 | L23 | scammers, her savings, holiday shopping | shop: scammer in a Santa hat, shopping bags + tree, laptop HOLIDAY SHOPPING FUND from "safe accounts"; chip | yes |
 | L24 | my only safe account, piggy bank | piggy: You holding a pink piggy bank, a coin drops into the slot; 😅 pop | yes |
 | L25 | next, holiday scam, gift cards | gift: phone text "Pay the fee with GIFT CARDS", a fan of gift cards, NEXT EPISODE; chip NEXT: GIFT CARD SCAM | yes |
+
+Verified against the final cut's midpoint frames (build/safe_qc/midpoints.jpg), QC pass 1, 25 Dec 2026.
