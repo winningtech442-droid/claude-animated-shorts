@@ -58,7 +58,7 @@ CHIPS = [   # (t0, t1, text, colour)
     (S["L16"], S["L17"] - 0.1, "REPORT IT", GRN),
     (Wt("L17", "gifts"), S["L18"] - 0.1, "GIFTS ONLY", GRN),
     (Wt("L18", "no"), S["L19"] - 0.1, "SAY NO", GRN),
-    (S["L19"], T_LIKE, "SEND TO MOM", DRK),
+    (S["L19"], T_LIKE, "SEND TO MOM", DRK, H // 2 + 240),   # QC pass 1: y=470 sat on her face
     (T_LIKE, S["L20"] - 0.1, "MOM: LIKE + FOLLOW", GRN),
     (Wt("L20", "nephew"), S["L21"] - 0.1, "MY NEPHEW LEO", DRK),
     (Wt("L21", "thank"), S["L22"] - 0.1, "THANK YOU: NEVER", RED),
@@ -74,7 +74,8 @@ def chip(img, t):
     pd.rounded_rectangle((0, 0, w_ - 1, h_ - 1), 28, fill=c[3] + (240,), outline=(255, 255, 255, 255), width=4)
     pd.text((w_ / 2, h_ / 2 + 2), c[2], font=F_CHIP, fill=(255, 255, 255), anchor="mm")
     pill = pill.resize((max(1, int(w_ * s_)), max(1, int(h_ * s_))), Image.LANCZOS)
-    lay.paste(pill, (int(W / 2 - pill.width / 2), int(470 - pill.height / 2)), pill)
+    cy = c[4] if len(c) > 4 else 470
+    lay.paste(pill, (int(W / 2 - pill.width / 2), int(cy - pill.height / 2)), pill)
     return Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
 
 F_EMO = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)   # colour emoji font only renders at 109
@@ -126,6 +127,12 @@ def caption(img, t):
     FC = F_CAP; full = sum(d.textlength(w, font=F_CAP) for w in c["words"]) + 30 * (len(c["words"]) - 1)
     if full > W - 90: FC = ImageFont.truetype(BLACK, int(128 * (W - 90) / full))      # long chunks (the web address) shrink to fit
     gap = 30; total = sum(d.textlength(w, font=FC) for w in vis) + gap * (len(vis) - 1); x = (W - total) / 2; y = H // 2
+    # QC pass 1: soft dark halo behind the visible words, so captions separate from busy phone UI
+    halo = Image.new("RGBA", (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(halo); hx = x
+    for w in vis:
+        hd.text((hx, y), w, font=FC, fill=(0, 0, 0, 255), anchor="lm", stroke_width=34, stroke_fill=(0, 0, 0, 255)); hx += d.textlength(w, font=FC) + gap
+    halo = halo.filter(ImageFilter.GaussianBlur(22)); halo.putalpha(halo.getchannel("A").point(lambda v: int(v * 0.5)))
+    layer = Image.alpha_composite(layer, halo)
     for w, (a, b) in zip(c["words"], c["times"]):
         if t < a - 0.02: continue
         k = min(1.0, (t - a + 0.02) / 0.12)                               # 0.12 s from blurred to sharp, a small rise
