@@ -27,4 +27,6 @@ Found → fixed:
 - Cover script added (raw frame + 2-line red hook bar "A BUYER WANTS YOUR CODE / DON'T READ IT").
 
 ## Pass 2: full render + compose
-(filled after render)
+- Mid-render luma scan (frames 0-949, every 5th): frames 639-650 dark (luma 11-27, min 25). Cause: the `accounts` phone close-up on the fake buyer's phone opened before the phone was raised; the camera saw the unlit den wall for ~0.5 s.
+  Fix: new `den2` shot (den wide, fake buyer + phone, covers "he") from L10 start-0.1 to L10+0.45, then the phone close-up. Frames 639-651 moved aside and re-rendered after the main pass.
+- Rest of the 0-949 contact sheet OK: listing, chat, den, key, accounts list, real buyer.
