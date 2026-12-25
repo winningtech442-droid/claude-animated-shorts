@@ -15,4 +15,13 @@ Midpoint sheet found:
 Checked and fine: "$500 IN GIFT CARDS", "MY NEPHEW LEO", "THANK YOU: NEVER" chips clear of faces and captions; 🙄 ends at the L22 cut; no chunk ends on a filler.
 
 ## Pass 2 — v1 recompose (--redo)
-(see below)
+Measured: video 64.46 s / audio 64.48 s · -14.1 LUFS · TP -1.4 dB · blackdetect 0 · min luma 91.4 · 0 frames < 25 → all PASS.
+Midpoint sheet: "SEND TO MOM" now under the caption, clear of Mom's face; caption halo lifts L03/L10/L14/L16 off the phone UI. No new issues. **Shipped after pass 2** (pass 3 not needed).
+
+## Remaining flaws (honest list)
+- Scammer is only ever seen from behind; no face, no menace beyond the Santa hat.
+- "Cards: empty" shot: the held cards read as plain white; the chip does the work.
+- Laptop in scammer wide is small; card rows on it are barely legible at phone size.
+- Mom's shot: her phone shows a blank back; the "send to Mom" beat is carried by the chip.
+- Phone at her ear in the panic shots faces screen-out (also on the cover).
+- Tampered-card-on-the-rack angle (this week's news) is not covered — POST.md flags it.
