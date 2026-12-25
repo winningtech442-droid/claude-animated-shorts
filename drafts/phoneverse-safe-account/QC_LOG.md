@@ -12,3 +12,7 @@
 ## Render pass 1 (frames 0-648)
 - FAIL: "reverse" shot start (f492-520) camera inside her head, luma 25-28, brown blur. c_phone 0.36->0.28 changed to 0.22->0.20. Test frames at 4 samples: luma 125, the screen fills the frame. The 65 reverse frames were deleted so they re-render.
 - The hood is still a grey blob in the over-the-shoulder scammer shot (accepted weak spot).
+
+## Render pass 2 (frames 649-1309)
+- Luma scan, every 3rd frame: no frame < 45.
+- Weak, accepted: phone at her ear clips into her cheek (callnow/truth), from the arm/IK weak spot. In mom_face we see the plain blue back of Mom's phone; the next shot (mom_phone) shows its screen.
