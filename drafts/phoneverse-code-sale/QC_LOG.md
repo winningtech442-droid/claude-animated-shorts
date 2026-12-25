@@ -30,3 +30,10 @@ Found → fixed:
 - Mid-render luma scan (frames 0-949, every 5th): frames 639-650 dark (luma 11-27, min 25). Cause: the `accounts` phone close-up on the fake buyer's phone opened before the phone was raised; the camera saw the unlit den wall for ~0.5 s.
   Fix: new `den2` shot (den wide, fake buyer + phone, covers "he") from L10 start-0.1 to L10+0.45, then the phone close-up. Frames 639-651 moved aside and re-rendered after the main pass.
 - Rest of the 0-949 contact sheet OK: listing, chat, den, key, accounts list, real buyer.
+- Re-rendered 639-651: luma now 88-96 (den wide); the accounts close-up opens at luma 58 with the phone already in frame.
+- Frames 950-1614: every 3rd frame scanned, min luma 136. Contact sheet OK.
+- Final MP4 (1080x1920, 24 fps): 67.21 s; -14.0 LUFS; true peak -1.3 dBTP; blackdetect 0. Audio was 0.09 s short of the video, so it was padded and remuxed and both streams are now 67.208 s. 42 SFX cues, worst offset 0 ms.
+- Midpoints of all 23 lines checked against SHOW_AUDIT: every named noun is on screen, chips stay in the band, captions are centred. Lone "and"/"who" on two midpoint frames were mid-reveal of 3-word chunks (word-by-word build), not separate chunks. 109 chunks, none ending on a filler.
+- Known weak spots, shipped: reclaim screen is low-contrast at phone size; mom half out of frame in the bread shot; 540 render upscaled to 1080 is a bit soft.
+- Cover rebuilt from full-render frame 0198.
+- VERDICT: ship.
